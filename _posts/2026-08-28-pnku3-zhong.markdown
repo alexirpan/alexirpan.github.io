@@ -1176,7 +1176,7 @@ to a 3x, then you can Y-reverse to get a 1/3x, then you can 1/3x to get a 60 deg
 rotate."
 "Uhhhh, can you share your screen?"
 
-Going to a specific puzzle example, here is one, PLACEHOLDER.
+Going to a specific puzzle example, here is one, 彩来踩去.
 
 IMAGE
 
@@ -1194,7 +1194,7 @@ And need to understand how it's solvable this time.
 Another example would be PLACEHOLDER, which is based on finding a way to reach
 a target number in a ilmited number of moves.
 
-This was further elaborated on in one of my favorite puzzles, PLACEHOLDER.
+This was further elaborated on in one of my favorite puzzles, 恒成立.
 
 IMAGE
 
@@ -1258,6 +1258,42 @@ Unfortunately, starting here I will have much less to say. The solv process of t
 I can at least convey the idea of the round. We had actually unlocked the first half ot he round way earlier. This first half, 地上, transltes to "aboveground", and was
 made of 6 entirely blank puzzles.
 
-We took the 50 point canned hint of "are these puzzles really blank?", which was answered as "yes", and then moved on.
+We took the 50 point canned hint of "are these puzzles really blank?", which was answered as "yes". We tried some more ideas based on trying to reuse puzzles or metas from previous rounds, and then moved on.
 
-After making enough progress in other rounds, we unlocked the other half, 地下 (translation: "underground").
+After making enough progress elsewhere, we unlocked the other half of
+the round, 地下 (translation: "underground"). These were complete puzzles, and
+made things clearer.
+
+Each 地下 contained some number of sections surrounded by a dashed border. In
+each puzzle, some dashed sections are extraneous to the puzzle. Here's a more
+friendly example, 五子连珠 (translate: Five-in-a-row).
+
+IMAGES
+
+Given the title, we were very confident the middle image would be used, since it
+had 5 red circles. Then, the clues are a natural thing to search as well. On
+doing some clue solving, we found the clues could be solved such that they
+fit into the crossword grid formed by the middle image, 1 character per circle.
+Then, the top image is unused, and needs to be used in a 地上 puzzle. Due to
+time reasons, we took a 10000 point round structure hint, which told us that
+地下 had 12 puzzles, and every 地上 puzzle was made of the extra parts of 2
+地下 puzzles.
+
+A meaner example would be 变形术引论 (translation: Introduction to Transfiguration).
+This was made of an example of 12 clues.
+
+IMAGE
+
+Each color of arrow clues a different kind of transform. We never figured out
+the blue arrow, but the red arrow is based on pronunciation.
+自 is zi, 或 is huò, and 座 is zuò. The green arrow is similar, where
+🏆 is cluing champion, or 冠, which is a 多音字. This is the name for Chinese
+characters with multiple pronunciations. 冠 can be pronounced like 观 (guān)
+or 贯 (guàn).
+
+From this, we tried solving the rest, but had trouble getting a workable
+answer. The thing we didn't figure out was that *the red example was
+supposed to be removed*. The true red mechanic was based on combining
+strokes (门+口→问).
+
+
