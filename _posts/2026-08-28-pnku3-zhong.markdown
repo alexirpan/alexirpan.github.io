@@ -1296,4 +1296,146 @@ answer. The thing we didn't figure out was that *the red example was
 supposed to be removed*. The true red mechanic was based on combining
 strokes (门+口→问).
 
+Of the round, I worked on 3 other puzzles. Two were on opposite sides of the
+Chinese knowledge spectrum. The first was 非对称谜题 (translation: Asymmetric Puzzles).
+
+IMAGE
+
+The flavor text of this puzzle is
+
+> ——这些纸笔谜题的题面为什么都差一个字母就中心对称了？
+> ——但是它们都已经唯一解了，这就足够了！
+
+Translation: — Why are the problem statements for these paper-and-pencil puzzles all just one letter shy of being centrally symmetric?
+— But they already have unique solutions—and that’s enough!
+
+The idea of the puzzle is that each one is orginally supposed to not be symmetric.
+Since the givens are symmetric, this means we first need to remove one clue from
+the puzzle to make the puzzle have a unique solution. We can extract by finding
+what letter would make sense in its place. This puzzle had fewer solves in the
+round (the classic logic puzzle nerf), but due to being language agnostic, it
+was one of the first puzzle we solved in the round.
+
+On the opposite side, we have 无一字 (translation: Not a Single Word).
+
+IMAGE
+
+This puzzle was a series of blanks with punctuation. Based on the arrangement
+of punctuation and number of characters between marks, solvers were expected
+to fill in the text that was being referenced, then extract using the indicated
+numbers. We found this essentially impossible without Chinese cultural knowledge.
+I found it reminscent of [Extreme Anagrams](https://2022.galacticpuzzlehunt.com/puzzle/extreme-anagrams)
+from GPH 2022, where I imagine you just know the cultural reference or get stuck
+forever.
+
+The one other puzzle I meaningfully interacted with in this round was
+该如何提取？（3000 注意力), which translates to "How Does Extraction Work? (3000 Points)".
+The flavor text of the puzzle was
+
+> 经过努力，玩家们掌握了直接购买最后一个提示来得到答案的技巧。不过，这也不能全怪他们。
+
+Translation: After some effort, solvers mastered the trick of directly purchasing
+the final hint to get the answer. However, they couldn't entirely be blamed for that.
+
+The entire puzzle was a joke about the canned hint system, and how on occasion
+the canned hint would let solvers shortcut a lot of the puzzle. So, the puzzle
+is made entirely of extraction hints, and you must derive the answer without
+puzzle content. Here is one example I worked on:
+
+> 上一步你会得到六个词语。对于每个词语，根据题意，你要进行如下判定：
+>     第一个词语：其是一个生物吗？其是一个人吗？其是一个出生在1000年之前的人吗？其是中国古代历史里的人物吗？其是在《出师表》里出现过的人吗？
+>     第二个词语：其是在《出师表》里出现过的人吗？其是中国古代历史里的人物吗？其是一个出生在1000年之前的人吗？其是一个人吗？其是一个生物吗？
+>     第三个词语：同第一个词语的问题。
+>     第四个词语：同第二个词语的问题。
+>     第五个词语：同第二个词语的问题。
+>     第六个词语：同第一个词语的问题。
+>     回答完毕后，对每个词语的问题的回答，将“是”视作1，“否”视作0，以五位二进制提取，得到一个公司名。
+
+Translation:
+
+> In the previous section, you obtained 6 answers. For each answer, you must determine the answers to these questions.
+> For answer 1:
+> 1. Is it living thing?
+> 2. Is it a person?
+> 3. Is it a person born over 1000 years ago?
+> 4. Are they a person from ancient Chinese history?
+> 5. Do they appear in Chu Shi Biao?
+> For answer 2:
+> The same questions in reverse order.
+> For answer 3:
+> Same questions as answer 1.
+> For answer 4:
+> Same questions as answer 2.
+> For answer 5:
+> Same questions as answer 2.
+> For answer 6:
+> Same questions as answer 1.
+> Treating "yes" as 1 and "no" as 0, extract using 5-bit binary to get a company name.
+
+We don't have the 6 answers, but it isn't required. The trick is realizing
+that each question is a more specific version of each previous one. All people
+are living things, all people from ancient Chinese history were born over 1000 years ago, etc.
+So the answer to questions 1-5 must be some series of "yes" that switches to "no"
+exactly once,
+giving extraction bits 11111, 11110, 11100, 11000, or 10000. These letter
+constraints are enough to fully identify the company.
+
+Here's another one:
+
+> 将你得到的八个事物根据风味文本里提示的判定方式转换为点、线、分隔符之一（如果你不确定判定方式是什么的话，你可以购买前面的三个提示）。随后用摩斯密码转换为四个字母，从而得到答案。
+
+Translation:
+> Convert the 8 answers you've obtained into dots, dashes, or separators. (If
+> you're unsure how, purchase the previous 3 hints.) Then use Morse code to
+> convert them into 4 letters to get the final answer.
+
+There is exactly one 4 letter word whose Morse code (with separators) is length
+8.
+
+Here is another one:
+
+> 你会发现这些视频从前到后分别出自老友记里的某一集（提示第一次更新：它们是连续的，知道了这个就更好找了）。而每个视频里都有一帧出现了多余的数字（提示第二次更新：分别是七、七、十九、一、十五、十八、十三、十一），由此提取剧集英文标题的对应的字母，合在一起即可得到一个单词。
+
+Translation:
+
+> Each video corresponds to a sequence of episodes from *Friends*. (Hint 1: They are consecutive episodes,
+to make them easier to find.) In each video, a stray number appears in a single frame.
+(Hint 2: these numbers are 7, 7, 19, 1, 15, 18, 13, and 11 respectively.) Index
+each episode's English title by the number to get a single word answer.
+
+*Friends* has 236 episodes, which makes doing this by hand seem completely
+unreasonable. But if you have faith and start looking, you realize that almost
+all *Friends* episode titles are of the form "The One With..." or "The One Where...".
+The two 7s makes the answer start WW, which cannot form a good single word
+answer. This lets you limit the search to only episodes that break from this pattern.
+There are only around 10 of these, and it can be easily brute forced.
+
+And here's the last one I'll talk about:
+
+> 根据上述指示进入这款知名moba手游的国服排行榜，在前一百名中找到游戏时长最长的前五名玩家，提取他们的年龄（各不相同）（具体的查找玩家年龄的方法你可以在游戏讨论社区的精品帖找到），按照1=A，2=B，……26=Z进行转换，即可得到答案。这是一个形容词。
+
+Translation:
+
+> Following the instructions above, access the rankings for the Chinese server of this popular MOBA mobile game. Identify the top five players with the longest total playtime from the top 100 list and extract their ages (each is unique; you can find the specific method for locating player ages in featured posts within the game's discussion community). Convert these numbers into letters using the mapping 1=A, 2=B, ..., 26=Z to obtain the answer. The result is an adjective.
+
+This one requires one bit of Chinese cultural knowledge. A few years ago,
+[the Chinese government placed heavy time restrictions on video gaming for
+those under 18](https://www.scmp.com/tech/policy/article/3146918/china-limits-gaming-time-under-18s-one-hour-day-fridays-saturdays).
+There are workarounds, but this means the (stated) age of any top player
+must be at least 18=R. This, plus the unique age constraint, is enough to
+leave only one option.
+
+Earlier, I mentioned that halves of 地下 puzzles combined to form 地上 puzzles.
+Unfortunately, I don't have any more to say about that, since I only worked on
+one 地上 puzzle which used this "oops all extractions" puzzle as one half. One
+extraction half does not force a unique answer, and you simply apply it to
+another half of puzzle content to get a 地上 answer.
+
+
+Finale
+------------------------------------------------------------
+
+Here, I am working entirely off testimony and the official solution doc, as I was
+deep in solving Paradox Puzzlehunt and had no more time for PKU.
+
 
