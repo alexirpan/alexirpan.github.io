@@ -46,6 +46,9 @@ That being said, for now the hunt website is postsolvable if you set up a
 team. So if you have plans to post-solve the hunt, come back to this post
 afterwards. (You know who you are.)
 
+This draws heavily from the P&KU3 solution guide, which can be read [here](https://docs.qq.com/aio/DZWpSZ3Ztd1BydG1X?p=rsLC1cpf9vXUI7Hk4tPtty) if you'd prefer reading
+the primary source.
+
 
 Prelude
 ----------------------------------------------
@@ -352,9 +355,9 @@ us understand why feeders were duplicated. There were exactly 3 copies of
 for Monty Hall. Then you only need 1 CAR and 2 GOATs.
 
 Most images in this meta clued a thought
-experiment or math problem that required duplication, like "infinite monkeys with a typewriter will reproduce Shakespeare" to use our huge supply of MONKEY answers. Meanwhile, the mysterious 94 copies of "The answer is a body part" was a reference
-to a classic problem in Sunzi Suanjing, a math textbook from 4th century China.
-"If there are 35 heads and 94 feet, how many roosters and rabbits do you have?"
+experiment or math problem that required duplication, like "infinite monkeys with a typewriter will reproduce Shakespeare" to use our huge supply of MONKEY answers. Meanwhile, the mysterious 94 copies of "The answer is a body part" were 94 legs,
+a reference to a classic problem in Sunzi Suanjing, a math textbook from 4th
+century China.
 
 Another funny side effect of this round was understanding the limits of
 [The Error That Cannot be Named](https://www.puzzlehunt.net/glossary#tetcbn).
@@ -376,53 +379,62 @@ The feeders included many copies of two Yajilin puzzles, red and blue. Each
 puzzle asked "how many solutions does this Yajilin have?", which we'd solved as
 1 by just guessing.
 
-The meta was based on arbitrarily large grids formed by copies of these Yajilins.
-To solve, we needed to find how many solutions an $$a x b$$ grid of Yajilins
-would have, for arbitrary $$a$$ and $$b$$.
+![Red Yajilin](/public/pnku3-zhong/redyajilin.svg)
+{: .centered }
 
-IMAGEs
+![Blue Yajilin](/public/pnku3-zhong/blueyajilin.svg)
+{: .centered }
 
-We...did not have the brain to do this. Luckily, for this meta (and this meta alone),
-there was a canned hint saying "I don't want to do logic puzzles. Please just give me the equation for s(a,b)",
-which cost 9000 points (15 hours). We made some progress on our own before giving
-up and taking the hint, which massively simplified the problem.
+The meta was not so straightforward. It defined a function $$s(a,b)$$ as the
+number of solutions of an $$a \times b$$ arrangement of red and blue Yajilin
+tiles, interpreted as a single logic puzzle. The puzzle was to derive the
+formula for $$s(a,b)$$.
+
+We...did not have the brain to do this. Luckily, for just this meta in Lake,
+there was a canned hint with prompt "I don't want to do logic puzzles. Please just give me the equation for s(a,b)".
+This cost 9000 points (15 hours). We took it.
 
 My favorite moment of the round was 世界上最小的元谜题 (translation: World's Smallest Metapuzzle).
 The page was made of a single 6x6 pixel image. Here's a version of it blown up
 to scale.
 
-IMAGE
+![Smallest meta](/public/pnku3-zhong/smallest_meta.webp)
+{: .centered }
 
 Our expectation for this puzzle was that we would have six leftover feeders of
 length 6, put them in the grid, then read the red squares. As we solved more,
 we kept assigning all copies of our feeders to other metas, and did not have
-many more 6-length answers left. At this point, I suddenly realized that the number
-of monkeys that went to the thought experiment puzzle was unbounded, (infinite - 6)
-monkeys was still infinite monkeys, and proposed the meta just solved to MONEY.
-It did, and after wrapping up World's Largest Yajilin, we finished the round.
+many more 6-length answers left. Going through our feeder list again,
+I suddenly realized that (infinite - 6) monkeys was still infinite monkeys,
+and proposed World's Smallest Metapuzzle took 6 MONKEYs as its feeders.
+This was correct, and after wrapping up World's Largest Yajilin, we finished the round.
 
-As one final closing note, we held off on submitting answers to all copies of
-the feeders. This was because of some text suggesting that answer timeouts in
-the round increased the more feeders you solved. With all metas done, we were
-free to farm leaderboard points by submitting all the filler solves to get +500
-solves.
+As one final closing note, we weren't sure about this, but some text at the
+start of the round suggested that answer timeouts in the entire round increased
+the more feeders you solved. Because of this, we'd held off on submitting all
+the MONKEY, LEG, DOOR, etc. answers we could have done. Now that we'd fullsolved
+the round, we were free to submit all the answers, to farm a free +500 solves
+for the leaderboard.
 
 One difference in P&KU 3 is that it is incredibly laissez faire on automation.
 Any usage of an LLM was allowed, inspecting source code was allowed, and writing
-code to interact with the website was allowed too. The only rules were that
-your script needed to interact with the website the same way a person would
+code to interact with the website was allowed too. The only rule for the latter
+was that your script needed to interact with the website the same way a person would
 (i.e. no constructing manual API requests), and your script acted no faster than
-a person would. I spent 20 minutes making a computer macro to load and submit
-every unsolved feeder, to run while doing my day job.
+a person would. I downloaded a computer macro program, spent 20 minutes writing
+a Javascript snippet that would auto-select and fill out the answer for the
+next unsolved puzzle, and ran the macro to solve a puzzle every 3 seconds.
+
+![Farming](/public/pnku3-zhong/farming.png)
+{: .centered }
 
 As for LLM usage, we used it a bunch, to do steps which we knew a fluent
-solver could do, but which would be unreasonable without fluency, such as
-finding phrases in a word search. The only alternative would have been to
-Google an exponential number of phrases to see if they had enough answer phrase
-energy. It's made me reconsider the English hunt stance of discouraging LLM
-usage, as I hadn't considered the accessibility aspects of the technology.
-I think this may be an interstitial moment of LLM strength though, rather than
-a status quo.
+solver could do, but which would be unreasonable without fluency. A good
+example was finding phrases in a Chinese word search, where the only
+alternative would have been to Google an exponential numbre of phrases to
+see if they had enough answer phrase energy. It's made me reconsider the
+English hunt stance of discouraging LLM usage. Although they do trivialize a
+lot of the solving of puzzles, they do provide accessibility gains as well.
 
 
 布道谷 (Translation: Preacher Valley)
@@ -433,149 +445,211 @@ was that before Yu Die arrived, eighteen people had been murdered (corresponding
 to the 18 feeder puzzles). Yu Die needed to solve the mystery of how they'd been
 murdered.
 
-In practice, this meant entirely normal feeder puzzles. We started with 玲珑心 (translation: Exquisite Heart),
+We started with 玲珑心 (translation: Exquisite Heart),
 the rare puzzle where we got an English buff rather than a Chinese nerf. The
-puzzle had entirely English clues and answers. I then got completely destroyed by
-球形统计图 (translation: Spherical Statistics Chart)
+puzzle was entirely English clues and answers, and we tore through it quickly.
+I then got completely destroyed by
+球形统计图 (translation: Spherical Statistics Chart).
 
-IMAGE
+![Spherical Stats Chart](/public/pnku3-zhong/sphere_stats.png)
+{: .centered }
 
 My thinking was that this was about Earth geophysics, since the background looked
 like the cross section of Earth I've seen in textbooks. By weight, the most
 common elements in Earth's crust are O, Si, Al, Fe, and Mg. Arranging the letters
-as shown gives ASOCIAL, which was wrong. I got very confused and left.
-Around 5 hours later, I learned that "A. SOCIAL" meant "Answer: SOCIAL".
-I will chalk this up to some Chinese cultural convention diff and stop thinking
+as suggested by the numbers gave ASOCIAL, which was wrong. I got very confused,
+tried more things, and moved on.
+Five hours later, it got solved. I learned that "A. SOCIAL" was to be interpreted
+as "Answer: SOCIAL".
+I will chalk this up to Chinese cultural convention diff and stop getting mad
 about it.
 
 Other memorable puzzles in the round were 0还是1 (translation: 0 or 1), a puzzle
 that would have fit into any English hunt if the flavor text were translated, and
 ■异常 (translation: ■ Anomaly), a set of minipuzzles where each color has been
-changed to a different one. We accidentally broke into that mechanic when
-someone with partial color blindness thought purple was blue.
+changed to a different one. There we had, uh, color blindness buff? The puzzle
+was made of multiple minipuzzles, and the puzzle-wide gimmick was that each
+color was incorrect, i.e. the purple clue needed to be blue for the puzzle eto
+work. We accidentally broke in on the mechanic when someone thought the purple
+was blue, straight up.
 
-For example puzzles that leveraged Chinese language more, there was 递归字谜 (translation: Recursive Word Puzzle).
+Here's a more Chinese puzzle: 递归字谜 (translation: Recursive Word Puzzle).
 
-IMAGE
+![Recursive Word Puzzle](/public/pnku3-zhong/recursive_word.png)
+{: .centered }
 
-We needed literacy to bootstrap this one. Chinese characters come in two styles:
-traditional, the style that's existed for centuries, and simplified, a version
-pushed by the modern Chinese government to promote literacy. Fluent readers are
+Chinese characters come in two styles:
+Traditional, the style that's existed for centuries, and Simplified, a version
+pushed by the modern Chinese government to promote literacy. Fluent Chinese
+readers are
 typically able to switch between both without issue, since simplifications
 are often intuitive or derivable from context. If you learn Chinese in the US,
 you will usually be taught Simplified, but will be given enough awareness of
 Traditional to recognize it.
 
-So, taking an example, 面 means noodle, and is the simplification of 麵.
-Hypothetically, since 麵=面, we can substitute 麵 into the right half of
-麵. If we recue this infinitely, we end up with an infinite series of the
+So, taking an example, the Simplified character 面 means noodle. It's the
+simplification of 麵.
+Hypothetically, since 麵=面, we can substitute the 面 in the right half of 麵
+with another 麵.
+If we recur this infinitely, we end up with an infinite series of just the
 left radical.
 
-IMAGE
+![mian example](/public/pnku3-zhong/mian_example.png)
+{: .centered }
 
 For each infinitely recurring radical series, the puzzle is to find what
-Simplified Chinese character can be inserted such that it forms itself in Traditional
+Simplified Chinese character can be inserted such that it forms the
+equivalent character in Traditional
 Chinese. This is just a really cool dataset! There are several pages online
-cataloging Simplified vs Traditional differences, but it's still tricky to find
-the correct character since you're only ever given one of its radicals in the given.
+cataloging Simplified vs Traditional differences, but it was still tricky to find
+the correct character for each clue.
 
 Other cool puzzles were 点寻 (translation: Point Search), a Chinese word search
 that used its grid in an interesting way, and 在骨牌游戏玩叠叠乐是否搞错了什么 (translation: Is Something Wrong With Playing Jenga With Dominoes),
-a Chengyu puzzle. Chengyu, or 成语, are four character Chinese idioms. Some have
-existed since ancient China, and some are modern.
-They're a big part of Chinese linguistics,
-with their own [online dictionaries](https://chengyu.qianp.com/), making them good
-puzzle fodder.
 
-IMAGE
+![Dominos puzzle](/public/pnku3-zhong/dominos.png)
+{: .centered }
 
-This puzzle in particular was about Chengyu with numbers. The intended break-in
-is to see 穷 in the diagram on a red-blue domino. A red-blue domino must have
-a red one (一) and blue two (二). The only Chengyu that starts 一穷二 is 一穷二白.
-This idiom comes from
-a Mao Zedong speech, but for our purposes it's enough to know that 白 means white
+This was a Chengyu puzzle. Chengyu, or 成语, are four character Chinese idioms,
+and are sometimes considered a summary of Chinese literature or culture.
+There are a ton of them,
+with their own [online dictionaries](https://chengyu.qianp.com/), and this in
+particular makes them good puzzle fodder.
+
+This puzzle in particular was about Chengyu with numbers. The break-in (which
+we needed a hint for) is to see 穷 in the diagram on a red-blue domino.
+In this puzzle, all 1s are red and all 2s are ablue, so a red-blue domino must
+be 1-2, or 一二. The right Chengyu search will turn up 一穷二白, from
+a Mao Zedong speech. For our purposes, it's enough to know that 白 means white,
 and matches the ⬜ emoji. From this we see the puzzle is to place the emoji and dominoes
 in the grid such that every domino forms a Chengyu, and overlapping dominoes agree
 on their emoji.
 
-After solving enough feeders, we unlocked the first meta, which is where the
-structure of the round got revealed.
+After solving enough feeders, we unlocked the first meta of Preacher Valley.
 
-IMAGE
+![Preacher Valley Meta 1](/public/pnku3-zhong/preacher_meta1.png)
+{: .centered }
 
-Throughout the round, a few puzzles had parts ripped out of them. We didn't make
-much note of it at the time, since we always solved around them and they were
-pretty minor. There were five such puzzles, and each ripped out piece could be
-interpreted as some classic hunt encoding (Braille, semaphore, etc.)
+This was where we broke in on the structure of the round. Each section of the
+meta seemed to be cluing an encoding (Braille, Morse for telegraph, semaphore
+for flags, etc.) So we were pretty confident we needed to decode something, but
+weren't sure what.
 
-On solving this meta, we unlocked six more. Each meta worked in a similar way.
-Instead of using answers to feeder puzzles, each used some aspect of the puzzle's
-presentation.
-For example, 兼爱众生的布道者 (translation: A Preacher that Loves All Things)
-was a meta about individual clues of puzzles that had solved to LOVE, 爱 (translation: love), or 心 (translation: heart).
+Noticing that the edges of each box weren't smooth, we remembered that some
+puzzles in the round had parts ripped out of them, like 点寻.
 
-IMAGE
+![Point Search](/public/pnku3-zhong/point_search.webp)
+{: .centered }
 
-Solving requires finding the five love clues across the entire round (although in
-practice we solved it with three).
+At the time, we thought these redactions were just to increase difficulty, but
+what if they were more? The one for 点寻 lined up well with the Braille one,
+especially because the lines matched up with the Preacher Valley meta.
+
+This was in fact how the meta worked, where there were exactly 5 feeders with
+ripped out redactions that could now decode into letters. Solving this meta
+unlocked six (!) more metas, each working a similar way. *All metas in Preacher
+Valley extract using the puzzle content, rather than their answers.*
+
+For example, take 兼爱众生的布道者 (translation: A Preacher that Loves All Things).
+
+![Preacher Love Meta](/public/pnku3-zhong/preacher_love_meta.png)
+{: .centered }
+
+After some exploration, we realized this meta was about individual clues of
+puzzles that solved to LOVE, 爱 (translation: love), or 心 (translation: heart).
+One of the intermediate cluephrases in 递归字谜 (Recursive Word Search)
+was "LIKE A LOT", which matches the enum of the last row in the top-left.
+There were five such love cluephrases across the entire round.
+
+For this meta in particular, I remember we found three, I said "I want
+extraction to be this", and that was correct. Always nice when that happens.
+I also thought "imagine if the answer was (this)" when I first opened the meta, and
+the answer WAS EXACTLY THAT, somehow I was just on the same wavelength as the
+author.
 
 There was also 求知若渴的布道者 (translation: A Preacher With an Insatiable Thirst for Knowledge),
-whose flavor text hinted that it was about appearnces of flowers or 花.
-I mention it because the meta answer to it was YURI, to which I will just quote
+whose flavor text hinted that it was about appearances of flowers or 花, the
+Chinese character for flower. I won't go into how it worked, I mention it only
+because the answer to that meta was YURI. I will just quote
 the Author's Notes.
 
 > 编写本题的时候，就觉得“花心”的实现方式应该是每道谜题都不一样的。后来CALS和lini老师各自在他们的谜题里给出了非常有趣的藏花的方案，真是太好了！
 >
 > 顺带一提，因为驭蝶没有接触过合格的相关教育。所以她很容易就做出了这道题，没把这题往那个隐晦的主题去思考。
 
-Translation: When I was designing this puzzle, I felt that the implementation of the "flower" element should be unique to each puzzle. Later, CALS and lini came up with some truly fascinating ways to hide the flowers in their own puzzles—it was fantastic!
+Translation:
 
-Incidentally, since Yu Die hasn't received any formal training in this specific area, she was able to solve the puzzle easily without getting sidetracked by that obscure underlying theme.
+> When I was designing this puzzle, I felt that the implementation of the "flower" element should be unique to each puzzle. Later, CALS and lini came up with some truly fascinating ways to hide the flowers in their own puzzles—it was fantastic!
+>
+> Incidentally, since Yu Die hasn't received any formal training in this specific area, she was able to solve the puzzle easily without getting sidetracked by that obscure underlying theme.
 
 The last of these metas I will talk about is 有容乃大的布道者 (translation: A Preacher Whose Tolerance is a Virtue).
 
-IMAGE
+![Preacher Hungry Meta](/public/pnku3-zhong/preacher_hungry_meta.png)
+{: .centered }
 
 The flavor text of this puzzle was
 > 在饿的时候，人可以把所有东西看成吃的。
 
-Translation: When hungry, a person can view everything as food.
+Translation:
+> When hungry, a person can view everything as food.
 
 In the given, the left column translates to "keywords". The 3rd last one,
 连锁, translates to "chain". Thinking of this in a food context, we remembered
-the Chengyu dominos puzzle used dominoes where the ones were red and blues
-were two. Hmmm, a red-one blue-two domino...
+the Chengyu puzzle used dominoes where the ones were red and blues
+were two. Hmmm, a red-one blue-two domino related to food...
 
-LOGO
+![Domino's Logo](/public/pnku3-zhong/dominos.webp)
+{: .centered }
 
-The best kind of pizza, surprise pizza. The first clue, 意大利语, translates to
-"Italian language", and through this we learned "latte" is transliterated as
-LA TIE. Taken literally, it means "grab iron", corresponding to the Earth
-composition puzzle. And sandwich translates to 三明治. If read as three 明治,
-it paired up with a feeder based on 3 minipuzzles about the Meiji era (明治 era).
+The best kind of pizza, surprise pizza. However, it got better as we realized
+many clues were based on Chinese transliterations of other food.
+In the meta, the first clue 意大利语 translates to
+"Italian language". After some searching, we found "latte" is transliterated
+as 拿铁 (ná tiě). Taken literally, 拿 means "grab", and 铁 means "iron", so...
 
-Once we'd solved all of the Preacher metas, we unlocked one last preacher metameta,
+![Spherical Stats Chart](/public/pnku3-zhong/sphere_stats.png)
+{: .centered }
+
+They grabbed iron out of the puzzle. *They grabbed iron out of the puzzle.*
+I was *so annoyed* (in a good way). Another example was this feeder based
+on 3 minipuzzles about Japanese era names.
+
+<img style="width:30%" src="/public/pnku3-zhong/mingzi1.webp">
+<img style="width:30%" src="/public/pnku3-zhong/mingzi2.webp">
+<img style="width:30%" src="/public/pnku3-zhong/mingzi3.webp">
+
+The first one is about the Meiji era (明治 era), and it continues with
+other times 明 and 治 appear in Japanese era names. But consider the bigger
+picture. If read as Chinese instead,
+we'd have three 明治 puzzles, or 三明治, or...
+
+![Sandwich](/public/pnku3-zhong/sandwich.png)
+{: .centered }
+
+Once again, I was upset that they snuck all this food past us. This was
+our last Preacher Valley meta.
+
+Solving it unlocked the Preacher Valley metameta,
 布道谷的布道者 (translation: The Preacher of Preacher Valley)
-This one was made of a single line of flavor.
+This one had a single line of flavortext.
 
 > 以爱为名的布道者，结出了一切原罪。
 
-Translation: the preacer acting in the name of love bore the fruit of every original sin.
+Translation:
+> The preacher acting in the name of love bore the fruit of every original sin.
 
 One piece of information which we'd tracked but not used yet was which puzzles went
 to each meta. Considering the flavortext of the metameta, we noticed that the
 flavortext of each Preacher meta references one of the seven deadly sins. The
 food meta more obviously references gluttony, while the love meta references wrath.
-Then, the number of feeders each meta used matched the length of the sin. This
-gives a way for each meta to assign letters to each of its input feeders.
 
-In addition, each meta uses its feeders in an ordered way. So this gives a way
-to map input feeders to letters, by matching them 1:1 with the sin. Most feeders
-went to one meta, some went to two, and exactly one was used in every meta.
+The number of feeders each meta used matched the length of the sin, and each
+used their feeder answers in a particular order. This let us assign a letter to
+each input feeder. Most feeders
+went to one meta, some went to two, but exactly one was used in every meta.
 With some fuzzing to account for feeder-meta connections we hadn't found yet, that
 feeder took the letters REALITY, giving our final answer.
-
-IMAGE
 
 Nothing about this structure uses feeder answers in any way, which made me a little
 annoyed at some last steps that felt extraneous, but overall it was a pretty
@@ -602,62 +676,100 @@ to require multiple guesses to solve a puzzle. Correspondingly, answer timeouts
 in this round were capped at 1 minute. But to avoid full spamming, answer timeouts
 were global - a wrong answer locked the entire Web *round* for 1 minute.
 
-Here is the first puzzle of the round, describing the rules
+Here is the first puzzle of the round, describing the rules.
 
-IMAGE
+![Web rules](/public/pnku3-zhong/web_rules.png)
+{: .centered }
 
-Translation: Congratulations on your unfortunate arrival in this forgotten realm known as the "Hanging Spider Web."
-Here, every being can only leave a trace—and thus secure a sliver of a chance at survival—by repeatedly referencing one another.
-Failure to depart within a certain timeframe results in a drastic depletion of one's life force. Since all puzzles are formed from the remnants of beings who have not yet perished, their total number does not grow infinitely.
-The area comprises 176 puzzles in total, each bearing a unique identification number.
-Puzzles with different ID numbers have different answers.
-For any given puzzle, there is never more than one valid answer.
-Occasionally, a puzzle may reference the answer to another; such puzzles contain a box displaying the ID number of the puzzle whose answer is being referenced.
-To escape this place, please ensure you understand the rules above, submit the answers for each puzzle in the designated fields, and solve the final puzzle. The answer to this puzzle is:
-"与我们永远纠缠直至终结." (translation: Entangled with us forever until the very end)
-Enjoy the game.
+Translation:
+> Congratulations on your unfortunate arrival in this forgotten realm known as the "Hanging Spider Web."
+> Here, every being can only leave a trace—and thus secure a sliver of a chance at survival—by repeatedly referencing one another.
+>
+> Failure to depart within a certain timeframe results in a drastic depletion of one's life force. Since all puzzles are formed from the remnants of beings who have not yet perished, their total number does not grow infinitely.
+>
+> * The area comprises 176 puzzles in total, each bearing a unique identification number
+> * Puzzles with different ID numbers have different answers.
+> * For any given puzzle, there is never more than one valid answer.
+> * Occasionally, a puzzle may reference the answer to another; such puzzles contain a box displaying the ID number of the puzzle whose answer is being referenced.
+>
+> To escape this place, please ensure you understand the rules above, submit the answers for each puzzle in the designated fields, and solve the final puzzle. The answer to this puzzle is:
+> "与我们永远纠缠直至终结." (translation: Entangled with us forever until the very end)
+>
+> Enjoy the game.
 
-To elaborate on this: the 176 puzzles in Hanging Spider Web were split into
-multiple themed rounds. Each round is made of puzzles that reference each other,
-sometimes in circular ways, and you need to bootstrap into understanding enough
-to solve around 80% of each round, to unlock the next one.
+The 176 puzzles in Hanging Spider Web were split into
+multiple themed rounds. Each round was made of single a-ha puzzles that referenced
+each other, usually in circular ways, and the next round would unlock after solving
+around 80% of the puzzles in the current round.
 
-EXAMPLE
+To give a concrete example, here is the first puzzle, labeled 甲.
 
-answer of 己 is 可 
+![Web puzzle 1](/public/pnku3-zhong/web1.png)
+{: .centered }
 
-IMAGE
+The answer to this is 离. I won't bother explaining how it works. Instead, let's look
+at puzzle 己.
 
-here's the wheel except the boxed 己 is replaced with its answer. You could solve
-this forward, or you could guess that the most reasonable character to fit the
-blank is 可 to form 可以 (translation: can). Then you can backsolve 己 and try
-to understand how that solves to backsolve 甲.
+![Web puzzle 2](/public/pnku3-zhong/web2.webp)
+{: .centered }
 
-For this specific puzzle, the text translates to "What word is formed by the content connected by the dashed line?". This ended up being a reference puzzle to the Japanese names for days
-of the week. These go 日，月，火，水，木，金，土, giving answer 水土.
+The boxed 甲 should be replaced with 离, which lets us solve this puzzle as 可.
+Again, I won't explain. Now, here's the last example.
 
-(MENTIONT GOOGLE LENS SOMEWHERE)
+![Web puzzle 3](/public/pnku3-zhong/web3.png)
+{: .centered }
 
-Sometimes, solving one puzzle in a round would contain hints for other puzzles
-in that round. Future puzzles in this round set also used Japanese names of days,
-meaning solving one could let you break in on several others.
+Here, we replace the boxed 己 with 可, which makes the text translate to
+"What word is formed by the content connected by the dashed line?", then solve
+the puzzle from there.
+For this entire round, Google Lens (in particular its ability to select parts
+of image to send to Google Translate) was deeply, deeply helpful.
 
-As the rounds continue, the ways boxes get used got more complex. Starting in the
-second set, boxes could rotate and start including deliberate ambiguity
+Now to come clean, we didn't solve 己 forward. Instead, looking at this puzzle,
+it was clear to us that we wanted the puzzle to solve to 可 to form the
+phrase 可以 (translation: can). Thsi let us backsolve 己, and plausibly you
+could use that to backsolve 甲 to.
 
-ROUND IMAGE
+This kind of solving was directly incentivized and encouraged by the round
+structure. All of Hanging Spider Web had a common 1 minute timeout on wrong guesses, but
+otherwise there was no guess limit, so we were free to try all the backsolves
+we wanted (within reason).
 
-Here, we see that in the font used, puzzle 8 looks the same as the 日 character.
-For the rest of the round, 8 = 日 is interchangable. In puzzle 5, there are 2 overlapping boxes, which could either be two 3s (with one rotated 180 degrees), or two 2s stacked on top of each other. Later on, we'd unlock a round of puzzles named 一，二，三，四, ..., which then meant any 1 in a box could mean a rotated 一， or vice versa.
+As for what this specific puzzle solves to, it was a reference to the Japanese
+names for days of the week. These go 日，月，火，水，木，金，土, and taking
+the connecting line (starting with 日 where indicated) gave answer 水土.
 
-I won't go through all the gimmicks, as there were a lot of them, but here's
-a selection of ideas that came up.
+Each round of Web shared a common theme, and for this starting round, Japanese
+names of days showed up in multiple other puzzles in the round. This gave the
+round a mix of small a-has (how to solve individual puzzles), and larger a-has
+(how the overall round was themed).
 
-* An emoji round where you are told up front that all answers in the subround are
-emoji, and to use the Apple rendering of emojis if sources differ. Then emoji
-were used in wild ways, like this.
+As we advanced deeper into the Web, the way prior puzzles were used got more
+complex. Starting in the second set, boxes could rotate and start including
+deliberate ambiguity. For example, the 2nd round had puzzles numbered 1, 2, 3,
+and so on. In the font used, each number was written like a seven-segment display,
+except for 6. Here's puzzle 5 to show what I mean.
 
-IMAGE
+![Web puzzle 5](/public/pnku3-zhong/web_5.png)
+{: .centered }
+
+We've got a rotated 1. We've got some overlapping boxes. We've got 2 in a box,
+but what if it's a reflected 5? At least we know the 6 is right side up, because
+the curves means it can't be an upside-down seven-segment 9. As for the middle
+overlapping boxes, our break-in on the puzzle was on realizing they weren't
+two overlapping 3s, they were two overlapping 2s, and we should have been using
+puzzle 2's answer.
+Later on, we'd unlock a round of puzzles based on the Chinese numbers 一，二，三，四, ..., and that made any single line in a box mean a rotated 1 or 一, depending
+on what the puzzle needed.
+
+There were many gimmicks, which I won't cover exhaustively, but here are some
+personal favorites. First was the emoji round. These puzzles were numbered
+1️⃣, 2️⃣, 3️⃣, and the
+puzzle instructions said every puzzle in the round had an emoji as an
+answer, using the Apple rendering of emoji if sources differed. And this was
+*really* important. Below is puzzle 8️⃣.
+
+
 
 The instructions in this puzzle says to construct a magic square, placing digits
 1-9 such that each row, column, and diagonal sums to 15. The given emoji disambiguate
