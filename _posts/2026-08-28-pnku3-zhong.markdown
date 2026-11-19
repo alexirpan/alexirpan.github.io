@@ -769,129 +769,195 @@ puzzle instructions said every puzzle in the round had an emoji as an
 answer, using the Apple rendering of emoji if sources differed. And this was
 *really* important. Below is puzzle 8️⃣.
 
+![Web puzzle emoji 8](/public/pnku3-zhong/web_emoji8.webp)
+{: .centered }
 
-
-The instructions in this puzzle says to construct a magic square, placing digits
+The Chinese in this puzzle says to construct a magic square, placing digits
 1-9 such that each row, column, and diagonal sums to 15. The given emoji disambiguate
-the rotation, with 3 on A and 4 on M. Puzzle 4️⃣8️⃣ is a puzzle whose text is "the answer
+the rotation, with 3 on A and 4 on M. We want the answer to puzzle
+4️⃣8️⃣ rotated.
+Here's puzzle 4️⃣8️⃣ .
+
+![Web puzzle emoji 48](/public/pnku3-zhong/web_emoji48.png)
+{: .centered }
+
+This translates to
+"the answer
 is the answer to puzzle 4️⃣8️⃣."
-That's fine, since obviously it's going to be an infinity symbol to give a rotated
-8, and
+Furthermore, 4️⃣8️⃣ appeared in no other puzzle, so thesis was all the information
+we were going to get.
+That's fine, since obviously it's going to solve to an infinity symbol that
+rotates to an 8, and - 
 
 > ♾️ is not the answer to puzzle 4️⃣8️⃣
 
-Uh, what? Eventually, we figured it out. The trick is that the 3 and 4 in the example are on a purple background.
+Uh, what?
+
+Eventually, we figured it out. The trick is that the given 3 and 4 were purple.
+Our answer to 
+4️⃣8️⃣
+also needed to be purple.
 Looking at emojis with purple backgrounds, the emoji we actually wanted was
-♋, which rotates to 69 (nice). Converting this to letters gives CD, so the answer
-is 💿.
+♋, which rotates to 69 (nice). Converting this to letters in the magic
+square gave CD, or 💿.
 
 Here's another one.
 
-IMAGE
+![Web puzzle emoji example 2](/public/pnku3-zhong/web_emoji_example2.webp)
+{: .centered }
 
-4️⃣7️⃣ is once again a
+4️⃣7️⃣ was another
 "answer is itself" puzzle. We want to complete what looks like an R at the right,
 but how?
 
-IMAGE
+![Web puzzle emoji solution](/public/pnku3-zhong/emoji_solution.jpeg)
+{: .centered }
 
-That's how. The answer is 🍺.
+That's how.
 
 In later rounds, puzzles started using boxes in increasingly cursed ways. To quote
 the authors,
 
 > 直到前一章都是比较“正统”的章节，而本章开始则是比较“邪道”的章节，充满了各种诡计。
 
-Translation: The earlier sections were relatively "orthodox". This section marks
-the beginning of a more "unorthodox" phase with many tricks and schemes.
+Translation:
+> The earlier sections were relatively "orthodox". This section marks
+> the beginning of a more "unorthodox" phase with many tricks and schemes.
 
-This trickery began with iterated boxes. Take this initial example.
+This trickery began with iterated boxes.
 
-IMAGE
+![Web double boxes](/public/pnku3-zhong/doublebox.webp)
+{: .centered }
 
-Earlier, we had solved puzzle 4 to minus sign, -. But it's double-boxed. We should
-now substitute again with the answer to puzzle 一, which was U. This escalated
-further, into puzzles like "the answer to puzzle シ is シ in 200 boxes".
+We substitute the 4 in a box to its answer, -. That - is still in a box, and
+needs to be substituted again with the answer to
+puzzle 一.
+This further escalated to puzzles like "the answer to puzzle シ is シ in 200 boxes".
 
-IMAGE
+![Web 200 boxes](/public/pnku3-zhong/web_200box.webp)
+{: .centered }
 
-This continued into puzzles where you were supposed to keep boxes, or where answers
-contained their own boxes. Here is one I felt very proud of when I solved it
-in a puzzle haze at 1 AM. 
+Or puzzle ケ where the boxes were no longer square.
 
-IMAGE.
+![Web yes](/public/pnku3-zhong/web_yes.webp)
+{: .centered }
 
-This uses two puzzles, a light blue and light green box, but neither of these
-are used anywhere else in the round, so this puzzle is the only constraining factor.
+The answer to this was 是, to form the left radical of 题, and translates to
+"the answer to this puzzle is is".
 
-On some Google searching, we learned that 贞观 is the era name of Taizong, the
-2nd emperor of the Tang dynasty. In Chinese, that's 唐太宗. From other puzzles
-in the round, we knew the vertical lines were equal symbols, indicating that
-the answer was an X such that 唐X宗 was the name of an emperor. There are only so
-many of these, so we could try all of them and confirm the answer was 玄, for 唐玄宗.
+This then went even further with puzzles where you were supposed to keep boxes
+rather than convert them, or substituting answer would form their *own* boxes.
+Here is one I felt very proud of when I solved it while half asleep at 1 AM.
+
+![Web cursed](/public/pnku3-zhong/web_cursed.webp)
+{: .centered }
+
+By this point of Web, our puzzles were all colors. This puzzle relied on two
+answers, the light blue answer and light green answer. Unfortunately, both of
+those puzzles just said "the answer to this puzzle is itself", and once again
+this was the only puzzle that provided any constraining information.
+
+On some Google searching, we learned that 贞观 is the era name of [Taizong](https://en.wikipedia.org/wiki/Emperor_Taizong_of_Tang), the
+2nd emperor of the Tang dynasty. His name in Chinese is 唐太宗. Treating the
+vertical lines as equal signs, the answer was an X such that 唐X宗 was the name of an emperor.
+There are only so many emperors of the Tang dynasty to choose from, so with
+this info we were able to
+confirm the answer was 玄, for 唐玄宗.
 
 唐玄宗 had 3 era names: 先天, 开元, and 天宝. And this pile of boxes has to resolve
 to one of them.
-
-IMAGE?
 
 Looking at the image, I noticed that the extra long box really ought to resolve
 to 2 characters. Within our past puzzles, one of them had the answer 开口, which
 was tantalizing close to 开元. So here's how the logic works.
 
 * 开口 is the answer to puzzle xv. The image has light blue within 2 boxes, with
-the larger as the outer one. If light blue solved to "xv", then the 1st box would
-give xv, and the 2nd box would convert xv to 开口.
-the 开.
+the larger box as the outer one. If light blue solved to "xv", then the inner box would
+convert it to xv, and the 2nd box would convert xv to 开口. We submitted this
+and it was correct.
 * The right hand half is "light green in 2 boxes". The 口 in 开口 is now *another
-box*, and we want an answer such that "light green, 3 boxes" = 元. This was possible,
-since 元 was the answer to puzzle 11, which is rendered as || due to the font,
-and || is the answer to puzzle vii. So light green's answer is vii.
+box*, which makes it "light green in 3 boxes" instead. We want an answer such that "light green, 3 boxes" = 元. We had 元 as the answer to puzzle 11, which is rendered as ||. This looks like the pause icon ||, which was the answer
+to puzzle vii. So light green's answer is vii.
 
-IMAGE
+![Web cursed solution](/public/pnku3-zhong/web_cursed_solution.png)
+{: .centered }
 
-Finally, I'll describe the endgame of the round. The 2nd to last subround says
-that on solving 165 of the 175 puzzles so far, the 176th puzzle will be revealed.
-Here is that last puzzle.
+(Credit to P&KU3 walkthrough for the nicer explanation graphic.)
+{: .centered }
 
-IMAGE
+It felt a bit like the Tetris effect, or The Witness, where I started seeing
+boxes everywhere, and each realization of how to introduce new boxes unlocked
+even more complicated deductions.
 
-> 本区域存在《规则介绍》里提到的 “最终谜题”吗?
-用“ケ”或“否”作答。
+I'll close with describing the length endgame of the round. Here is the 176th
+puzzle of Hanging Spider Web.
 
-Translation: Does the final puzzle mentioned in the "Rules Overview" exist in this
-area? Answer "the answer to ケ" or "no".
+![Web final](/public/pnku3-zhong/web_final.webp)
+{: .centered }
 
-The answer to puzzle ケ is 是, or "yes". However, we can't submit this, because
-it's the answer to a prior puzzle, and no two puzzles can have the same answer.
-So the answer must be 否, "no".
+Translation:
 
-Here we bring in "the lavender conspiracy". While solving an earlier round where
-all puzzle IDs were differently colored squares, I remembered that the rules text
-had been contained in a box.
+> Does the final puzzle mentioned in the "Rules Overview" exist in this
+> area? Use "the answer to ケ" or "no".
 
-IMAGE
+The answer to puzzle ケ is 是, which in this context means "yes". According to
+the Rules Overview at the start of Hanging Spider Web, no two puzzles in web
+have the same answer. Therefore, the answer to this puzzle is 否, "no".
 
-With the benefit of the rest of the round, we'd solved a puzzle whose ID was the
-exact color of the rules background, lavendar. It was time to go back.
+On submitting "no", you unlock...nothing. The true finale is to understand where
+the real puzzle is.
 
-Applying lavendar's answer to the rules text does
-something interesting. It crosses out multiple characters of the text. The text
-is worded such that usually, the removed characters are filler words, the equivalent
-of "of" or "this" in English. The exception was one line, which changed
+Here we bring in "the lavender conspiracy". Earlier, I mentioned there was a
+round where every puzzle's title was a color, such as "light blue" and "green"
+in the 开口 example. Well, during that solve, I remembered that the rules text
+was given in a colored box.
+
+![Web rules](/public/pnku3-zhong/web_rules.png)
+{: .centered }
+
+I mentioned that I was worried that this would become puzzle relevant later,
+especially when we unlocked a lavendar puzzle later.
+
+![Web lavendar](/public/pnku3-zhong/web_lavendar.png)
+{: .centered }
+
+Time to put two and two together. The lavendar puzzle worked like a word search.
+The answer to puzzle xvii was 垂直, and the answer to puzzle xv was 开口. Within
+the grid, characters 之 and 间 appear between the two characters.
+
+![Web lavendar 2](/public/pnku3-zhong/web_lavendar_2.png)
+{: .centered }
+
+So we apply the same logic to the last one, puzzle 庚. This was the Japanese
+days of the week puzzle mentioned above, with answer 水土.
+
+![Web puzzle 3](/public/pnku3-zhong/web3.png)
+{: .centered }
+
+Within the grid, the part between the two is | (look at the top-left). To apply
+this to the rules, we drawing a vertical line over the rules, then ignore all text
+that the line crosses out.
+
+![Web rules vert](/public/pnku3-zhong/web_rules_vert.png)
+
+The text is worded such that usually, the removed characters are filler words,
+the equivalent of "of" or "this" in English, and the resulting sentences still
+have the same meaning. The exception is the 3rd bullet point, where 不 in 不可能
+is crossed out. This changes that line from
 
 > For any given puzzle, there is never more than one valid answer.
 
 to
 
-> For any given puzzle, there may be more than one valid answer.
+> For any given puzzle, there can be more than one valid answer.
 
 Uh ohhhhhhhhh.
 
-My first instinct was to try finding a 2nd answer to ケ. This would let us
-submit that 2nd answer to ケ, then submit 是 (yes) to the last puzzle. There
-wasn't a great way to execute this idea though, and we ended up needing a hint
-for what to do.
+My first instinct was to try finding a 2nd answer to ケ. If ケ had 2 valid
+answers, we could submit the non-是 answer to ケ, then
+submit 是 to the last puzzle to answer it with yes. Although this was on the
+right track, there wasn't a great way to reinterpret ケ to give a different
+answer, and we ended up needing a hint for which puzzle to look at instead.
 
 In the 2nd to last round of puzzles, there was a cycle-of-7 puzzle whose answer
 was REDO.
