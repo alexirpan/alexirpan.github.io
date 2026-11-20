@@ -889,6 +889,9 @@ It felt a bit like the Tetris effect, or The Witness, where I started seeing
 boxes everywhere, and each realization of how to introduce new boxes unlocked
 even more complicated deductions.
 
+INSERT WORLD PUZZLE HERE.
+
+
 I'll close with describing the length endgame of the round. Here is the 176th
 puzzle of Hanging Spider Web.
 
@@ -929,12 +932,12 @@ the grid, characters 之 and 间 appear between the two characters.
 {: .centered }
 
 So we apply the same logic to the last one, puzzle 庚. This was the Japanese
-days of the week puzzle mentioned above, with answer 水土.
+days of the week puzzle back in the first round.
 
 ![Web puzzle 3](/public/pnku3-zhong/web3.png)
 {: .centered }
 
-Within the grid, the part between the two is | (look at the top-left). To apply
+This solved to 水土, and within the grid, the part between the two is | (look at the top-left). To apply
 this to the rules, we drawing a vertical line over the rules, then ignore all text
 that the line crosses out.
 
@@ -959,70 +962,110 @@ submit 是 to the last puzzle to answer it with yes. Although this was on the
 right track, there wasn't a great way to reinterpret ケ to give a different
 answer, and we ended up needing a hint for which puzzle to look at instead.
 
-In the 2nd to last round of puzzles, there was a cycle-of-7 puzzle whose answer
-was REDO.
+The hint told us to look at a puzzle in the last round of Web. There was one
+that featured a cycle of 7, that solved to REDO. The hint said we should
+treat this as an instruction, to find another solution to another cycle of 7
+that appeared in the round.
 
 IMAGE
 
-This was a hint to consider the previous time a cycle-of-7 had appeared: the
-Japanese days of the week puzzle from the 1st round.
+This REDO puzzle was based on a round themed after Solfege, and was solved by
+realizing we could interpret arrows as taking puzzle titles to puzzle answers.
+Every answer to a solfege puzzle was itself another solfege note, so they
+formed a closed set.
 
-IMAGE
+We needed to apply this again, to puzzles across all of Web. In our
+current set of answers, we had the following:
 
-The REDO puzzle was based on the solfege round, where each arrow went from
-puzzle ID to puzzle answer. Now, instead of treating arrows as days of the
-week, we needed to find a cycle of 7 puzzle IDs and answers (starting with 8 = 日).
+* puzzle 五 -> answer 6
+* puzzle 6 -> answer 日 (or 8)
+* puzzle 8 -> answer 3
+* puzzle 3 -> answer = (or 二)
+* puzzle 二 -> answer 甲
+* puzzle 甲 -> answer 离
+* puzzle 离 -> answer 灼
 
-In our current set of answers, we had,
-
-* 8 -> 3
-* 3 -> = (or 二)
-* 二 -> 甲
-* 甲 -> 离
-* 离 -> 灼
-
-and here the chain broke, since there's no puzzle with ID 灼, but going backward,
-we have
-
-* 6 -> 日 (or 8)
-* 五 -> 6
-
-So this strongly suggests that we want to change 离's answer to 五.
-
-Puzzle 离 was one puzzle of a pair. Each pair needed to have its answers
-confirmed simultaneously, so we needed to find an alternate answer to its
-partner, 坎.
+Unfortunately, here the cycle broke. It strongly suggests we needed
+to change 离's answer to 五, to close the loop. Now's a good time to
+explain how 离 worked.
 
 IMAGE IMAGE
 
-Let me explain how this puzzle originally worked for a bit. After some research,
-we found this was referencing Water Margin (水浒传), a classic Chinese novel.
-The right hand side matches a character name from Water Margin. Since 坎 is
-double-boxed on the left, we needed 坎 to solve to an existing ID, and that puzzle
-needed to solve to someone in the list of Water Margin names. There was only one
-option, 坎->ウ->威. This then let us solve for 离.
+Puzzle 离 was paired with puzzle 坎, and we were required to submit both
+answers at once. Our first plan was to just backsolve 离 with
+五 and continue without understanding how it worked. Unfortunately, this
+clever trick of pairing the puzzles forced use to forward solve enough
+to find the alternate answer to 坎 which was consistent with 离 -> 五.
 
-Now that 离 needed to be 五, applying the process backward gave "坎 in 2 boxes = 罪".
-But 罪 isn't one of our puzzle answers. The puzzle itself is hinting the next trick:
-罪 is made of a 四 on top of a 非. This is similar to the 3rd row in the forward solve,
-where 16 solved to 正 and we constructed 罡.
+Let me explain how this pair worked. The character in the top right
+is Tiara Basori from the Japanese light novel series Too Many Losing Heroines!
+Her name is translated as 天爱星. Noting the 爱 in common, each left-side
+character X converts to 天X星 on the right.
+Some further searching will find this is not a weeb puzzle. It's actually
+a puzzle about the Chinese classic Water Margin (水浒传). In Water Margin,
+36 of the characters are known as the 36 Heavenly Spirits. Each is related
+to a star and has a real name. Taking the 3rd row as an example, puzzle
+16 solved to 正, which makes the left side character 罡. Then, 天罡星
+(the Strength Star) in Water Margin is known as 卢俊义, matching the right
+side.
 
-The a-ha is that 四 and 非 are both answers in our round! We need to apply the
-box trickery taught to use in the previous round, where 坎's answer creates the
-boxes we need to solve. The puzzle ID for answer 四 is ツ, the puzzle ID for answer
-非 is 八, so we needed to put ツ above 八 while making two boxes. Which can be
-done with one more line:
+In the original forward solve of the puzzle, having 2 boxes around 坎
+constrains it to be an answer to a previous puzzle. (Since 坎 -> ? by the
+1st box, then ? -> some prior answer by the 2nd box.) The three boxes
+on the right constrain the Water Margin name to be 3 characters long.
+This left four options:
+
+* 天罡星 -> 卢俊义
+* 天闲星 -> 公孙胜
+* 天威星 -> 呼延灼
+* 天孤星 -> 鲁智深
+* 天剑星 -> 阮小二
+* 天罪星 -> 阮小五
+* 天败星 -> 阮小七
+
+Among this set, the only middle character which was a prior puzzle answer
+was 威, which was the answer to ウ. So we solved the pair as
+puzzle 离 -> answer 灼, puzzle 坎 -> answer ウ.
+
+Now in this 2nd solve of the puzzle, we know we must make
+离 -> 五 work, which means making 坎 solve to some X such that (boxed X) = 罪.
+But how? We'd literally done the check the first time, that 威 was the only option.
+
+This was a classic tale of trying for real, now that we knew a solution was
+possible. And cleverly, the hint is embedded in the puzzle itself. Recall
+the example, where puzzle 16 solved to 正, forming 罡 when placed under the
+四 radical. The a-ha is that 罪 is made of 四 and 非, and both were prior
+puzzle answers!
+
+Puzzle ツ solved to 四, and puzzle 八 solved to 非. Now let's apply some box
+trickery, and imagine 坎 also gives a line that lets us cut the box in half.
+Combine all this together, and you get something that looks like 兴.
+
+![Web aha](/public/pnku3-zhong/web_aha.png)
+{: .centered }
+
+This lets us finish the pair,
+puzzle 离 -> answer 五 and puzzle 坎 -> answer 兴.
+
+With the cycle of puzzles finally complete, we can look at the cycle-of-7 puzzle
+again: the one that was originally about Japanese days of the week.
+
+![Web puzzle 3](/public/pnku3-zhong/web3.png)
+{: .centered }
+
+Now using our cycle of puzzles (starting from puzzle 8 = 日), the updated answer
+is 6甲, which was normalized to 六甲. Propagating backwards, puzzle 庚 is used
+in the lavendar puzzle.
 
 IMAGE
 
-五 and 兴 correctly re-solves the pair. With the chain complete, we can re-solve
-the cycle-of-7 puzzle. Now cascading again, this puzzle was referenced in the
-lavendar puzzle. So now we have a *different* solution to lavendar, which gives
-a different redaction on the rules text.
+Our new solution is 三, and the only part we care about is that when overlaid,
+it will cross out a line in the last section of the rules.
 
-IMAGE
+![Web finale](/public/pnku3-zhong/web_finale.png)
+{: .centered }
 
-This changes:
+This changes the text from:
 
 > To escape this place, please ensure you understand the rules above, submit the answers for each puzzle in the designated fields, and solve the final puzzle. The answer to this puzzle is:
 > "与我们永远纠缠直至终结." (translation: Entangled with us forever until the very end)
@@ -1031,31 +1074,48 @@ into
 
 > To escape this place, please submit "终结" (translation: Terminate)
 
-and this finally completes the round.
+This let us escape the round, and unlocked the "You've Finished Hanging Spider Web"
+achievement.
 
 To quote from the Author's Notes,
 
 > 与日谜里常见的一句话顿悟的诡计不同，这个阶段的蛛网是我一直想出的那种动机驱动、抽丝剥茧、伏线千里的诡计。
 
-Translation: Unlike the "a-ha" moment often found in puzzles, Hanging Spider Web represents
-the kind of puzzle I've always wanted to make - one where it carefully unravels
-many layers of long-laid foreshadowing.
+Translation:
 
-And there certainly are many layers. First, the rules text is set up. Then the
-cycle-of-7 in the first round. Over the round, you are shown tricks with boxes
-and alternate interpretations of arrows, and once you finally get to the "puzzles
-have more than one answer" moment from the lavendar puzzle, it eventually cascades
-to creating a 2nd answer *for the lavendar puzzle that told you there'd be 2 answers". It's a very "return with new rewards" moment from the Hero's Journey, similar to many puzzle games I've played.
+> Unlike the "a-ha" moment often found in puzzles, Hanging Spider Web represents
+> the kind of puzzle I've always wanted to make - one where it carefully unravels
+> many layers of long-laid foreshadowing.
+
+And there certainly are many layers. First, the rules text is set up. Then, the
+cycle-of-7 appears in the first round. Over the round, you are shown how to make
+tricks with boxes and colors, and the idea of cycles of 7 is repeated again.
+
+Once you go back to the rules text, and hit the "puzzles have more than one
+answer moment", you're then funneled into a puzzle where you have to backsolve,
+but aren't allowed to backsolve without another forward solve. And finally, the
+answer that cascades out of the alternate answer *modifies the lavendar puzzle
+that sent you on this journey in the first place*. It felt like we had taken
+an entire Hero's Journey, returning with our gift from the goddess (the power of
+三) to escape this interconnected web forever.
+
+![Heroes Journey](/public/pnku3-zhong/Heroesjourney.svg.webp)
+{: .centered }
+
+Just, one of the craziest endgames I've ever seen.
 Upon finishing, a team member said that Hanging Spider Web could be a standalone
-puzzle game in the style of Lingo, and feel like a complete experience.
+puzzle game, in the style of Lingo, and feel like a complete experience. I would
+agree.
 
+However, our solve experience was not done yet. We still had two more rounds
+to do.
 
 私立科学馆 (Translation: Private Science Museum)
 -----------------------------------------------------------
 
 I mentioned that I thought Web was one of the highlight rounds. This was the other.
-In part, this may be because I spent the most time on it, along with the bias
-I have towards interactive puzzles, but you can judge for yourself.
+That may be because I spent the most time on it, and like interactive puzzles,
+but you can judge for yourself.
 
 In the story, Yu Die arrives at the museum, and is given a strange device to
 use during Museum navigation.
