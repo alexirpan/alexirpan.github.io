@@ -1062,8 +1062,11 @@ IMAGE
 Our new solution is 三, and the only part we care about is that when overlaid,
 it will cross out a line in the last section of the rules.
 
-![Web finale](/public/pnku3-zhong/web_finale.png)
+![Web finale](/public/pnku3-zhong/web_ending.png)
 {: .centered }
+
+ADD THE OTHER LINES?
+
 
 This changes the text from:
 
@@ -1114,101 +1117,123 @@ to do.
 -----------------------------------------------------------
 
 I mentioned that I thought Web was one of the highlight rounds. This was the other.
-That may be because I spent the most time on it, and like interactive puzzles,
-but you can judge for yourself.
+That may be because it was dense with interactives and I spent the most time on
+it, but you can judge for yourself.
 
-In the story, Yu Die arrives at the museum, and is given a strange device to
-use during Museum navigation.
+In the story, Yu Die arrives at a science museum, and is given a strange device
+that's needed to navigate it.
 
-DEVICE
+![Museum Device](/public/pnku3-zhong/museumdevice.png)
+{: .centered }
 
-We needed a canned hint to understand how to use the device (I still claim this
-could be signposted better). When hovering over parts of the puzzle, some would
-light up as interactable. This indicated the device could modify that part
-of the puzzle.
+This is the completely unlocked device. The way it worked during the round is
+that each puzzle would allow some of the buttons. Early puzzles only had the
+B shaped button at the bottom, and new ones were introduced as you made progress
+in the round. On each puzzle, certain parts would light up as interactable when
+hovered, and you could use the device to modify that part of the puzzle.
+(We did have to use a canned hint to understand this part of the UI, I still
+claim this could have been signposted better, but it was a 50 point hint in
+the end.)
 
-As an example, take the first puzzle we solved, 世界上第1好的crossword (Translation: World's Number 1 Crossword)
+As a guiding example, here is the first puzzle we solved, 世界上第1好的crossword (Translation: World's Number 1 Crossword)
 
 IMAGE
 
-This was a crossword where the clues didn't quite work. Consider Down 1 for instance.
+This was a crossword where the clues didn't quite work. Consider 1 Down.
 美国面积第1大的州 translates to "The 1st biggest state in the US, by area". This
-is ALASKA, but there are only 4 spots.
+is ALASKA, but there are only 4 spaces.
 
-The trick is that in this puzzle, the device let you increment any number within
-a clue. It didn't let you change the 1 in "Down 1", but you could change "1st
-biggest" to some other value. You then needed to change each number such that
-the crossword was solvable. This gives the answer JULIA. If you try submitting
-JULIA without making the correct edits, the answer checker replies with "答案正确，但题面错误！" (Translation: The answer is correct, but the problem statement is wrong!),
+The trick is that the B button on the device is a +1 button. We couldn't change
+the 1 in "1 Down", since that wasn't interactable, but we could change "1st
+biggest" to a value that made the clue solve to IOWA, UTAH, or OHIO. We needed
+to pick the one that worked for the other crossings, which could also be
+modified and have many options.
+
+Doing so eventually reaches the puzzle answer JULIA. If you try submitting
+JULIA without modifying the puzzle to the right state, the answer checker replies with "答案正确，但题面错误！" (Translation: The answer is correct, but the problem statement is wrong!),
 to confirm you solved it but haven't solved it.
 
-In the crossword, only one button is enabled. As the round continues, you learn
-more about what the device can do. It lets you rotate objects, or reverse them.
-It lets you make copies of items. You eventually unlock modifier buttons, that
-changes your +1 button to apply semantically, such as "next one in sequence"
-changing RED to ORANGE (since it's next in the rainbow). The set of buttons you
-have access to changes per puzzle, but the meanings are always the same. It reminded
-me of Hall of Innovation from Mystery Hunt 2023. You have an interactive object
-that modifies your puzzle content, and you learn more of what it lets you manipulate
-as you do more puzzles in the round.
+It reminded
+me of Hall of Innovation from Mystery Hunt 2023. There is an interactive object
+which modifies your puzzle content, which you understand over the round, and
+every puzzle must be set to a consistent state before it's solvable.
 
-I did have one annoyance with this round. The unlock width was really, really small.
-I think this was partly to have unlock be tied to the layout of the museum on
-the round page, and partly to funnel solvers to tutorial puzzles, but we were
-often playing with only 2-3 puzzles open in the round at once.
+My major annoyance with this round was that the unlock width was really, really small.
+I think this was partly to have unlocks be tied to the layout of the museum on
+the round page, and partly to funnel solvers to tutorial puzzles teach the
+device. Either way, we were often playing with only 2-3 puzzles open in the round
+at once.
 
 Here is another example, 地覆天翻 (Translation: Earth overturned).
 
-IMAGE
+![Earth overturned](/public/pnku3-zhong/earth_overturned.png)
+{: .centered }
 
-The title of the puzzle is a Chinese idiom (Chengyu), meaning "a huge upheaval". But it has an
-interesting property. Its reverse, 翻天覆地, is *also* a Chengyu, with similar
-meaning.
+The title of the puzzle is a Chinese idiom (Chengyu), meaning "a huge upheaval".
+It also has an interesting property. Its reverse, 翻天覆地, is *also* a Chengyu.
 
-In each following sentence, the gap must be filled with a Chengyu to complete
-the sentence. However, to work, some Chengyu need to be reversed. The device lets
-you reverse clues, and each clue which takes a reversed Chengyu must be flipped
-before you can submit it.
+For each following sentence, the gap must be filled with a Chengyu to form a
+meaningful sentence. To work, some Chengyu need to be reversed. The `<>`
+button on the device lets
+you left-right reverse clues, so the solve is to reverse every clue where the
+Chengyu must go in backwards.
 
-Now, one property of the round structure is that if you have incomplete info
-on how to apply the device to the puzzle, it becomes literally unsolvable. When
-there are multiple unknown clues, the options grow exponentially. To combat
-this, the canned hints on every puzzle in the round included ones that said
-exactly how to transform the puzzle to a solvable state (leaving the solution
-itself for you to figure out).
+Now, one property of this puzzle is that if you have incomplete info
+on how to apply the device to the puzzle, it becomes close to unsolvable. The
+number of clue reversal settings grows exponentially in the number of unsolved
+clues. To combat this, the canned hints on every puzzle in Private Science Museum
+included ones that said
+exactly how to transform the puzzle to the correct state.
 
-The other type of puzzle in this round was a fully interactive one. Here's an
-example, 合成大汉字 (Translation: Merge Big Characters)
+I mentioned this round had many interactive puzzles. Here's one,
+合成大汉字 (Translation: Merge Big Characters)
 
-IMAGE
+![Merge big characters](/public/pnku3-zhong/merge_big_characters.png)
+{: .centered }
 
-Eagle-eyed readers will notice the answer box at the bottom is pre-filled with
-合成完毕 (Translation: Merge complete). Here, we don't have to worry about
-figuring out an extraction. We can just treat it as an interactive puzzle where
-we need to reach the goal.
+Eagle-eyed readers will notice the answer box at the bottom is pre-filled, with
+合成完毕 (Translation: Merge complete). On these puzzles, the answer guessed
+cannot be changed. Instead, it's hardcoded to an appropriate answer, and the
+puzzle is solely about transforming it to the correct state.
 
-This puzzle ends up playing a bit like a Sokoban, where the given button lets
-you copy characters. If you don't have room, then the characters squeeze together
-if possible.
+This puzzle ended up playing a bit like a Sokoban, where the `>` button means
+"copy a character towards the right". The first was easy: just make a copy.
 
-IMAGES?
+![Merge row 2](/public/pnku3-zhong/merge_row2.png)
+{: .centered }
+
+The next taught that you could use the copy action to push an existing character.
+
+![Merge row 3](/public/pnku3-zhong/merge_row3.png)
+{: .centered }
+
+And the next taught that if you try to push a character into a wall, then it
+would attempt to merge the characters together.
+
+![Merge row 4](/public/pnku3-zhong/merge_row4.png)
+{: .centered }
+
+Here, the goal is to make 林, by copying 木. Applying one more copy would squeeze
+the last two 木 together. This puzzle was one of a series, with the rest doing
+more complicated character assembly.
 
 Another puzzle I liked was 缺一不可 (translation: All are Necessary)
 
-IMAGE
+![All are necessary](/public/pnku3-zhong/all_nec.png)
+{: .centered }
 
-This was one of the harder puzzles of the round, but since it didn't use Chinese,
+By solve count, this was one of the harder puzzles of the round, but since it didn't use Chinese,
 we weren't getting nerfed by illiteracy. The puzzle is made of 25 sequences of
 numbers, ordered by their starting digit. The only device button available is the
 +1 button. Taking an offscreen sequence for example,
 
 19, 21, 4, 15, 11, 21, 1, 3, 4, 2, 5, 2, 1, 5, 4, 3, 5, 2, 3, 1, 4, 3, 4, 1, 4, 2, 4, 5, 2, 3, 1
 
-if you apply A1Z26 to this, it spells out
+if you apply A1Z26 to the start, you get
 
 SUDOKU, 1, 3, 4, 2, 5, 2, 1, 5, 4, 3, 5, 2, 3, 1, 4, 3, 4, 1, 4, 2, 4, 5, 2, 3, 1
 
-Arranging the remaining digts into a 5x5 grid,
+Arranging the remaining digits into a 5x5 grid,
 
 ```
 13425
@@ -1218,20 +1243,20 @@ Arranging the remaining digts into a 5x5 grid,
 45231
 ```
 
-We see row 4 col 4 should be a 5 instead of a 4 to fit Sudoku constraints. Each
-given sequence works similarly to this, where exactly one location needs to be
-get +1 to fix the sequence.
-This turned the puzzle into a set of 25 minipuzzles.
-The 25 sequences were grouped into 5 sets of 5.
-One of the groups was logic puzzles, one was about numbers, and one was about the
-alphabet. One of the groups we failed to solve at the time was about English
-slogans, slightly embarrasing.
+it's a valid Sudoku grid, except for row 4 col 4. It should be a 5 instead of a
+4.
+Each given sequence is a minipuzzle where exactly one position needs to get +1
+to fix it. Of the 25 minipuzzles, they were grouped into 5 sets of 5. One of
+those groups was logic puzzles, like the Sudoku. Another was about numbers,
+another was about letters, and one we failed to solve was about English
+slogans, which was embarrassing to read in the solutions.
 
 1, 3, /, 1, 4, /, 1, 4, /, 6 -> A MAN, A PLAN, A CANAL, PANAMA (4 should be 5)
 
-Remember that you cannot submit the answer until you modify the puzzle (each
-sequence) to the correct state. If we entirely failed to solve one of the groups,
-how could we fix the puzzle? The clever trick was that the last group was the
+Remember that you cannot submit the answer until you modify the puzzle
+to the correct state. If we entirely failed to solve one of the groups,
+how could we fix the puzzle? The clever part of the design was that one group
+was the
 *self-referential* group. Our break-in was on noticing that the 3rd sequence
 in the image,
 
@@ -1241,17 +1266,19 @@ ended with a weirdly large number that appeared in our last sequence
 
 101, 1000000000, 1000000000000000000000000000, 100, 0, 4, 8, 3, 5, /, /, 11, 1000000, 1, 0, 1000000000000000000000000, 1000000000000000, 0, 5, 2, 4, 5, 2, 6, 20, 0
 
-This 3rd sequence was "the 2nd number in each of the 25 clues". Digging further into
-this, one of the sequences was "the position of the wrong number in each clue".
-So once you break in on the self-reference, and solve enough clues forward to
-confirm this idea, you get the position of every wrong number in the puzzle,
-which both helps you backsolve subpuzzles and lets you set the puzzle to the
-right state even from partial info. I found this trick to be pretty clever,
-rather than relying on canned hints giving the correct puzzle state.
+Eventually, one of us figured out that the 3rd sequence was "the 2nd number of
+each sequence". With this break-in, we identified each other sequence with
+exactly 25 numbers, and started work on solving them. One of the self-references
+was "the position of the wrong number in each clue", and once we understood this,
+we could set the entire puzzle without worry. We could also backsolve from the
+incorrect position to the answer for certain subpuzzles. I thought this was a
+really neat trick, that avoided some of the inelegance of using canned hints to
+make the solve process more reasonable.
 
 The final extraction was neat as well. Each group of subpuzzles had its own
-extraction which gave 1 letter per sequence. We ended up with the following list
-of words.
+extraction, which gave 1 letter per sequence. (Predictably, the self-referential
+extract was "the letter extracted from the sequence contributing the error".)
+We ended up with the following list of words.
 
 ```
 LIGHT
@@ -1264,233 +1291,301 @@ STING
 The entire puzzle is based on things being off by exactly one. In each word,
 we can shift a letter 1 further in the alphabet to form another word.
 
+```
 LIGHT -> MIGHT
 STING -> SUING
 PARTY -> PASTY
 SLOSH -> SLOTH
 ????? -> ?????
+```
 
-Using words in order of whether the 1st, 2nd, etc. letter was changed gives
-the answer, MUSTY.
+Sorting by position of the changed letter and diagonalizing gave the answer
+of MUSTY. Solving
+缺一不可
+unlocked a series of puzzles that I could only describe as "the
+circuits saga".
 
+<div class="shaded" markdown="1">
+### The Circuits Saga
 
-Solving this unlocked a series of puzzles that I could only describe as "the
-circuits saga". Officially, the subround was called 基尔霍夫广场 (translation: Kirchoff Square).
+Officially, the subround was called 基尔霍夫广场 (translation: Kirchoff Square).
 It was made of multiple subpuzzles like this one, 
 
+![Circuit start](/public/pnku3-zhong/circuit_start.png)
+{: .centered }
 
-🟥◻️◻️◻️◻️◼️◼️
+In this subpuzzle, the only allowed action is right button, which rotates items
+clockwise by 90 degrees. This puzzle has a placeholder answer
+恰到好处 (translation: just right), and it can't be submitted until you
+construct a circuit whose current matches the target value. At any time, you
+could close the circuit to have the site compute the current ampere reading.
+(The current current?).
 
-……的玩具。
-
-Translation (toy)
-
-We're given a target current that we want to hit. Clicking the red bar at the
-bottom closes the circuit, telling you the current ampere reading.
-On solving the circuit, the placeholder answer 恰到好处 (translation: just right)
-becomes submittable. Sending it counted for unlocking, but doesn't grant the puzzle solve. Instead it gives this partial:
+As shown above, we solved this circuit, but submitting it didn't grant a puzzle
+solve. Instead, it gave this partial:
 
 > 恭喜完成电路，请继续寻找本展品丢失的名字……
 
-Translation: Congratulations on completing the circuit. Please continue searching
-for the missing name of this exhibit.
+Translation:
 
-The secret trick going on in this round is that each puzzle is evocative of
-a certain arrangement of rectangular things.
-Each circuit is designed
-such that you can replace each resistor with a rectangle whose length/width are
-defined by the resistance and the current flowing through it. This circuit was
-about the KLOTSKI, a sliding block puzzle also known as the 华容道.
+> Congratulations on completing the circuit. Please continue searching
+> for the missing name of this exhibit.
 
-IMAGE
-IMAGE
+The current name of the puzzle was 🟥◻️◻️◻️◻️◼️◼️, and according to flavortext, the
+answer was a toy. We didn't figure it out, and ended up taking a 3000 point
+hint for "we have the circuit, please tell us the answer." In response,
+we got this.
+
+![Klotski](/public/pnku3-zhong/klotski.png)
+{: .centered }
+
+The [KLOTSKI](https://en.wikipedia.org/wiki/Klotski) is of unknown
+origin, but is a popular Chinese toy also known as the 华容道. Note the title
+being the same number of boxes as the puzzle answer.
+
+The secret trick which this answer gave us was that each puzzle is evocative of
+an arrangement of rectangular objects. The givens in each circuit are designed
+such that you can replace each resistor with a rectangle, whose length and width
+are the resistance and current flowing through them respectively. By $$V = IR$$,
+the voltage drop across a resistor is equal to the area of the rectangle. All
+paths through the circuit must lose the same amount of voltage. Similarly,
+we can take the Klotski layout, and connect resistors in series or in parallel,
+based on whether those rectangles are part of the same path or separated.
+
+For each circuit problem, we need to create a circuit such that when we do the
+rectangle substitution, we get a recognizable image.
 
 There's ambiguity up to positioning of the resistors (note the layout of the
-Klotski doesn't quite match the picture above), which can make IDing more tricky.
-We ended up hinting this particular puzzle, since it was referencing Chinese
-culture we didn't understand. Our *actual* break-in was this puzzle, 🟦⬜️🟦⬜️🟦⬜️.
+Klotski doesn't quite match the circuit we solved with), which made IDing more
+tricky. On the other hand, with the rectangle idea, some puzzles like
+🟦⬜️🟦⬜️🟦⬜️
+became *much* easier.
+
+![Greek circuit](/public/pnku3-zhong/greek_circuit.png)
+{: .centered }
+
+Translation of text at the bottom:
+> Resistors of the same color cannot be connected directly in series.
+
+We had tried to solve the circuit forward, but had a very difficult time
+doing so. On the other hand, we were extremely confident the answer to the
+puzzle was GREECE, just as soon as we could complete the circuit to let
+us submit that answer. But with the rectangle break-in...
+
+![Greece flag](/public/pnku3-zhong/greece.png)
+{: .centered }
+
+The puzzle is essentially solved. Just place the resistors according to the
+Greece flag ratios, wire them up right, and the voltages will magically
+work out.
+
+![Solved greek circuit](/public/pnku3-zhong/solved_greek_circuit.png)
+{: .centered }
+
+Understanding this idea was core to the rest of the round. For example, one
+puzzle specified that the current through every resistor needed to be identical.
+After some thought, we realized the circuit was secretly a pentomino tiling
+puzzle in disguise, and the author's notes confirmed that the circuit was
+essentially impossible until you realize this.
+
+Each solved circuit unlocked a resistor in the top-level metapuzzle. This was
+a straightforward circuit, albeit one only solvable with all subpuzzles solved.
+
+![Solved meta circuit](/public/pnku3-zhong/meta_circuit.png)
+{: .centered }
+
+This gave one last identification problem: given the flavor text that the answer
+was a work of art, what was the answer? We solved it as
+红、蓝、黄的构成, otherwise known as:
 
 
+![Circuit answer](/public/pnku3-zhong/circuit_answer.png)
+{: .centered }
 
-IMAGE
+Composition in Red, Blue, and Yellow.
+</div>
 
-Translation of text at the bottom: Resistors of the same color cannot be connected
-directly in series.
-
-Based on context clues, we were very confident the answer to this puzzle would
-be GREECE, but constructing the circuit to let us submit that seemed cursed
-and impossible. Once you have the rectangle break-in though,
-
-IMAGE
-
-You can just place resistors according to the ratios of the Greek flag, and
-the voltages will magically work out.
-
-IMAGE
-
-(In another interpretation, because $$V = IR$$, the area
-of the rectangle of width (current $$I$$) times length (resistance $$R$$) is
-the voltage drop over that resistor.)
-
-After breaking in here, we could make progress on other subpuzzles (for example,
-one puzzle secretly reduced to a pentamino tiling puzzle, and the author's notes
-say that the circuit is essentially impossible until you realize this). Each
-minipuzzle solved unlocks a resistor in the top-level metapuzzle, and solving
-all of them gave enough for the final answer: 红、蓝、黄的构成 (translation: Composition in Red, Blue, and Yellow)
-
-IMAGE
-
-IMAGE
-
-Up until now, the puzzles were tricky, but operating the device to modify the puzzle
-was straighforward. Starting now, things got harder thanks to one key idea:
+Up until now, it was difficult to find *where* to apply the device to
+Science Museum puzzles, but the act of *actually doing so* was straightforward.
+That was starting to change thanks to one key observation:
 *buttons on the device are valid targets for other buttons on the device*.
 
-This was again tutorialized in a set of easier puzzles. Here is one such puzzle,
+Take this one such puzzle,
 平面群 (translation: Plane Group)
 
-IMAGE
+![Plane Group](/public/pnku3-zhong/plane_group.png)
+{: .centered }
 
-> 盲人摸象的故事，文化人会说象的对称性够高时也可以从一角得知全貌
+Translation of text:
+> Regarding the story of the blind men and the elephant, the culturally minded might argue that if the elephant possesses sufficient symmetry, one can discern the whole picture from just a single part.
 
-Translation: Regarding the story of the blind men and the elephant, the culturally minded might argue that if the elephant possesses sufficient symmetry, one can discern the whole picture from just a single part.
+The two buttons available in this puzzle are the left-right reverse button and
+the rotate clockwise 90 degrees button. The textured background indicates they
+are limited use. The flavortext is a hint towards Braille. We need to modify
+each given Braille to a readable English word.
 
-As suggested by the flavor text, we want to use Braille. We have access to
-two buttons, one which rotates clockwise by 90 degrees and one which reverses left-right.
-The background indicates there's a limited number of each. To solve the puzzle,
-we need to modify each given Braille to a readable English word. If we had
-infinite reverses or rotates, this would be fine, but instead we have a limited
-number. This forces us to optimize our actions, For example, we can rotate the
-left-right reverse to an up-down reverse,
+There are multiple ways to transform an answer. For example, say we want to
+rotate some Braille counter-clockwise by 90 degrees. One option is to apply
+three "rotate 90 clockwise" actions. But we could also apply the left-right
+reverse *to the rotate button*, to create a "rotate 90 counterclockwise"
+action.
 
-IMAGE
+![CCW rotate](/public/pnku3-zhong/ccw_rotate.png)
+{: .centered }
 
-Or reverse the clockwise rotater to a counter clockwise rotater.
+Or, we could rotate the left-right reverse action, to get an up-down reverser.
 
-IMAGE
+![up-down reverse](/public/pnku3-zhong/up_down_reverse.png)
+{: .centered }
 
-There are just enough uses to solve the puzzle in the optimal solution, but this
-requires globally optimizing when to modify your buttons.
+The puzzle is set up to require finding the globally optimal solution for
+transforming every clue. So even once we knew what Braille to construct, we
+needed to be careful of when we modified our device's buttons.
 
-Another long-running saga was 驭蝶：我推的箱子 (Translation: Yu Die: the Box I Push).
-Which I would describe as "Endless Sokoban". The flavor text said this puzzle
-was required to find the deepest secrets of the museum, so we started it early.
-Good thing we did, because it was really, really long.
+Progressing through the round eventually unlocked
+驭蝶：我推的箱子 (Translation: Yu Die: the Box I Push).
+I would describe this as "Endless Sokoban". The flavor text specified this
+puzzle would be required to finish the round, so we started it early. Good
+thing we did.
 
-The puzzle was a series of interactive Sokoban levels. The puzzles were arranged
-into 5 floors, each organized around the same theme. Solving enough puzzles in
-one floor unlocked the next floor, with level solves getting synced across the
-team.
+The puzzle was, essentially, an entire Sokoban variant puzzle game. The
+game was split into 5 floors, each with around 15-20 puzzles, and the next
+floor unlocked after around 80% of the current floor was solved.
 
-Device buttons mapped to modifications in the game. For example, the "rotate
-90 degrees" button acted as a 90 degree rotations of all boxes bordering
-yourself.
+![Sokoban 1](/public/pnku3-zhong/sokoban1.png)
+{: .centered }
 
-IMAGES
+*A seemingly impossible level*
+{: .centered }
 
-This opens up the space of possible moves by a lot. There was not much filler
-in the game - each series of levels was set up to introduce some new mechanic
-or idea, and there were a lot of them. It started with "oh, I can rotate a
-box out of a dead-end corner, that's cute". It ended with "OKAY FIRST I CLONE
+Device buttons mapped to actions you could take aside from block pushing.
+For example, the "rotate
+90 degrees" button means "rotate all boxes you touch 90 degrees around
+yourself".
+
+![Sokoban 2](/public/pnku3-zhong/sokoban2.png)
+{: .centered }
+
+![Sokoban 3](/public/pnku3-zhong/sokoban3.png)
+{: .centered }
+
+*The solution*
+{: .centered }
+
+I won't spoil it any further, but the game goes pretty crazy.
+There wasn't much filler - each series of levels was set up to introduce some
+new mechanic or idea, and there were a lot of them. It started with "oh, I can rotate a
+box out of a dead-end corner, that's cute". It ended with "OKAY, FIRST I CLONE
 MYSELF INTO A BOX, THEN I PUSH MY CLONE INTO POSITION FOR A ROTATE-DUPLICATE
-TO BREAK THE LONG BOX IN HALF, THEN I CAN PUSH ONE HALF DOWN -". It was
+TO BREAK THE LONG BOX IN HALF, THEN I CAN PUSH ONE HALF DOWN TO MAKE A BRIDGE-".
+It was
 crazy. There are levels in it I'm still not sure how to beat despite putting
 in what I'd guess is about 8-10 hours of time into the game. Maybe I am
-just Sokoban skill issuing, I don't know.
+just Sokoban skill issuing, I don't know, but for a single puzzle within a
+larger puzzlehunt, there's no reason it had to go this hard.
 
-Sokoban variants have been popular in the standalone puzzle gaming sphere for
-a while (see: Stephen Sausage Roller, A Monster's Expedition, Baba is You,
-Patrick's Parabox). I genuinely think this could be a decent standalone game too.
+The reward for the Sokoban puzzle was to unlock a clock on the museum map.
+However, we couldn't interact with it until we reached the 2nd floor of
+the museum, via other puzzles in the round.
 
-Solving this Sokoban puzzle unlocked this clock on the museum map.
-
-IMAGE
-
-However, it wasn't usable until we advanced to the 2nd floor via our other puzzles.
-
-
-寂静之日
-
-(PUT MORE PUZZLES HERE)
-
-As we neared the 2nd floor, we unlocked what we would later call "the Y button",
+As we neared the 2nd floor, we unlocked what we would call "the Y button",
 for lack of a better word.
 
-IMAGE
+![Count to 42](/public/pnku3-zhong/count_to_42.png)
+{: .centered }
 
-This button acts like a modifier to an existing button action, and broadly means
-"apply semantically". For example, the +1 button increase by 1, but +1 and Y
-means shift by 1. This could change RED -> ORANGE, or MERCURY -> VENUS. Copy-right + Y
-makes it multiply by 2, rather than create a copy. This
-semantic change also applied to button modifications. For example, applying the
-left-right reverse button to the copy-right button changes it to a copy-left
-button, but left-right reverse + Y turns it into a half-right button.
-Which could either be used to delete one of 2 copies of a thing, or act as a 1/2x multiplier
-if you did half-right + Y.
+The Y-button is the first of 4 small buttons on the right column. Clicking
+it would broadly change your next action to apply semantically. It's a bit
+hard to fully describe its effect, as the modifications were mostly based
+on vibes.
+The +1 button increases by 1, but a Y-modified +1 could change RED -> ORANGE,
+or MERCURY -> VENUS. The `>` button normally means create a copy towards
+the right, but a Y-modified copy instead multiplies the target by 2.
+In the puzzle above, the goal is to transform the 1 to a 42, and liberal use
+of Y-modified copy is needed.
 
-IMAGES
+Y-modifiers also applied to button modifications. For example, applying
+the left-right reverse button to the copy-right button changes it to
+a copy-left button. But a Y-modified reverse changes it to a *half-right*
+button. Now a Y-modified half-right button can be used to *divide* targets
+by 2 instead.
 
-This increased the complexity of operations you could apply to the puzzles. Here's
-a straightforward example:
+Going to a specific puzzle example, here is one, 彩来踩去 (translation: Stepping all over the place)
 
-IMAGE
+![Undertale](/public/pnku3-zhong/undertale.png)
+{: .centered }
 
-This puzzle, (aquarium), is on its face straightforward: solve the aquarium puzzle.
-Attempting to solve the given puzzle will quickly show its impossible, and naively
-you'd expect the puzzle to be based on applying +1 operations to the numbers.
-Unfortunately, no. The only targetable thing in the puzzle is the entire puzzle
-itself.
-
-IMAGE
-
-Of the allowed operations, one of them was the rotate operation.
-On reading the given instructions for Aquarium, I realized that it was very carefully
-worded to support this version of the grid:
-
-IMAGE
-
-This can be constructed with:
-1. Y-reverse the copy to a halving button
-2. Y-halve the 90 degree rotate to a 45 degree rotate
-3. Apply the rotate.
-
-And was just, so hard to solve, so many Aquarium intuitions stop working once you
-are allowed to fill a tank with 1/2 a cell of water. It does lead to some
-interesting logic, but my first attempt hit a contradiction and I had to leave it
-for other people to finish.
-
-Another version was this crossword puzzle:
-
-IMAGE
-
-Where it's a hexagonal crossword but all clue directions are undefined. You need
-to find the correct arrow orientation of each clue over the course of solving.
-I handed this off to word puzzlers on our team, but when it came time to submit,
-the conversation went roughly like this.
-
-"How do I set up the arrows correctly? I haven't done much in this round?"
-"Oh, first Y-double the rotate to a 180 degree one, then you can increment the 2x
-to a 3x, then you can Y-reverse to get a 1/3x, then you can 1/3x to get a 60 degree
-rotate."
-"Uhhhh, can you share your screen?"
-
-Going to a specific puzzle example, here is one, 彩来踩去.
-
-IMAGE
-
-The title of the puzzle is a reference to Undertale, specifically the colored
-tile puzzle. As given, the puzzle isn't solvable, but a Y-reverse can be used
-to invert colors of tiles. You need to find which tile reverses produce a solvable
-puzzle.
+The flavor text of the puzzle directed you to Undertale. In Undertale, there
+is a colored tile puzzle with a complicated set of rules. As given, the puzzle
+isn't solvable, but a Y-reverse can be used to invert things...such as the
+colors of the tiles. Given three inverts, there's a unique way to modify the
+puzzle to a solvable state.
 
 Then, a few puzzles later you unlock the same puzzle, with different device buttons
 
-IMAGE
+![Undertale 2](/public/pnku3-zhong/undertale2.png)
+{: .centered }
 
-And need to understand how it's solvable this time.
+and need to understand how it's solvable this time.
 
-Another example would be PLACEHOLDER, which is based on finding a way to reach
-a target number in a ilmited number of moves.
+![Washing machine](/public/pnku3-zhong/aquarium.png)
+{: .centered }
+
+洗衣机 (translation: Washing Machine) is on its face straightforward. Take
+the given aquarium puzzle, modify it to be solvable, and we're done.
+
+![Aquarium grid](/public/pnku3-zhong/aquarium_grid.png)
+{: .centered }
+
+You'd expect the puzzle to become solvable by applying +1 operations to the numbers.
+Unfortunately, no. The only targetable thing in the puzzle is the entire puzzle
+itself, and the +1 button isn't allowed.
+
+Fittingly for the title, one of the allowed operations is the rotate operation.
+On a translation of the given instructions, I realized they were very carefully
+worded.
+
+> Color some parts of the grid blue (representing water) and leave the rest blank. Each number indicates the total volume of water contained within all the cells along the corresponding straight line (where 1 cell equals 1 unit of volume).
+>
+> Within any region delineated by thick lines, the water level must be uniform throughout, regardless of whether the water is physically separated. The points where the water surface meets the boundaries of a region must coincide with grid intersections.
+>
+> Water is subject to gravity; therefore, no blank cell may exist to the left, to the right, or directly below any water cell if that blank cell lies within the same region.
+
+Nothing about this text invalidates this version of the grid:
+
+![Rotated aquarium](/public/pnku3-zhong/rotated_aquarium.png)
+{: .centered }
+
+This can be constructed by:
+1. Y-reversing the copy button to a halving button
+2. Y-halving the 90 degree rotate to a 45 degree rotate
+3. Apply the rotate.
+
+Can I point out the incredible bit where the puzzle provides a Penpa+ link,
+which isn't useful for the intended rotation at all?
+
+It turns out so, so many Aquarium deductions stop working once you're allowed
+to fill tanks with 1/2 a cell of water. The logic is cool, but I spent forever on
+my first attempt, just to make a mistake and hit a contradiction. I left it for
+others to finish.
+
+Another puzzle I liked was this crossword puzzle.
+
+![Hexagon](/public/pnku3-zhong/hexagon.png)
+{: .centered }
+
+All clue directions are undefined, and you need
+to find the correct orientation of each clue to solve the puzzle.
+I handed this off to word puzzlers on our team, and when it came time to submit,
+the conversation went roughly like this.
+
+> "How do I set up the arrows to submit the answer? I haven't done much in this round."
+>
+> "Oh, first Y-double the rotate to a 180 degree one, then you can increment the 2x
+> to a 3x, to let you Y-reverse it to a 1/3x, then you can 1/3x the 180 to get a 60 degree
+> rotate."
+>
+> "Uh, can you share your screen doing all of that?"
 
 This was further elaborated on in one of my favorite puzzles, 恒成立.
 
