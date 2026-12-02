@@ -1128,16 +1128,48 @@ that's needed to navigate it.
 
 This is the completely unlocked device. The way it worked during the round is
 that each puzzle would allow some of the buttons. Early puzzles only had the
-B shaped button at the bottom, and new ones were introduced as you made progress
+B shaped button, but new ones were introduced as you made progress
 in the round. On each puzzle, certain parts would light up as interactable when
-hovered, and you could use the device to modify that part of the puzzle.
-(We did have to use a canned hint to understand this part of the UI, I still
+hovered, and you could use the device to modify that part of the puzzle. The
+introductory puzzle was 入馆须知 (translation: Visitor Guidelines)
+
+![Rules](/public/pnku3-zhong/rules0.png)
+{: .centered }
+
+Here, the 0 is interactable, and applying the B button to it applies a +1,
+to let us read the next rule.
+
+![Rules highlight](/public/pnku3-zhong/rules1.png)
+{: .centered }
+
+![Rules 1](/public/pnku3-zhong/rules2.png)
+{: .centered }
+
+(We did have to use a canned hint to understand this part of the UI. I still
 claim this could have been signposted better, but it was a 50 point hint in
 the end.)
 
-As a guiding example, here is the first puzzle we solved, 世界上第1好的crossword (Translation: World's Number 1 Crossword)
+Rules of the museum:
+> 0\. This museum is owned by the Xingfeng Geothermal Spring Research Institute.
+> Please collect a standard disc upon entry to interact with the exhibits.
+>
+> 1\. The museum is open from 09:00 to 18:00 daily, Monday to Saturday. Please leave
+> on time.
+>
+> 2\. Firearm, ammunition, explosive, and knives are strictly prohibited inside the
+> facility.
+>
+> 3\. This museum only accepts cash purchases; all proceed will be used for geological
+> research.
+>
+> 4\. Each of the buttons has a single, mysterious function waiting to be discovered.
+> Please enter "MERCURY" to officially begin your tour and exploration.
 
-IMAGE
+
+Here is the first real puzzle we solved, 世界上第1好的crossword (Translation: World's Number 1 Crossword)
+
+![Best crossword](/public/pnku3-zhong/best_crossword.png)
+{: .centered }
 
 This was a crossword where the clues didn't quite work. Consider 1 Down.
 美国面积第1大的州 translates to "The 1st biggest state in the US, by area". This
@@ -1469,7 +1501,7 @@ yourself".
 ![Sokoban 3](/public/pnku3-zhong/sokoban3.png)
 {: .centered }
 
-*The solution*
+*The solution to unstick the box from the wall*
 {: .centered }
 
 I won't spoil it any further, but the game goes pretty crazy.
@@ -1477,9 +1509,8 @@ There wasn't much filler - each series of levels was set up to introduce some
 new mechanic or idea, and there were a lot of them. It started with "oh, I can rotate a
 box out of a dead-end corner, that's cute". It ended with "OKAY, FIRST I CLONE
 MYSELF INTO A BOX, THEN I PUSH MY CLONE INTO POSITION FOR A ROTATE-DUPLICATE
-TO BREAK THE LONG BOX IN HALF, THEN I CAN PUSH ONE HALF DOWN TO MAKE A BRIDGE-".
-It was
-crazy. There are levels in it I'm still not sure how to beat despite putting
+TO BREAK THE LONG BOX IN HALF, THEN I CAN PUSH ONE HALF DOWN TO START A BRIDGE-".
+There are levels in it I'm still not sure how to beat despite putting
 in what I'd guess is about 8-10 hours of time into the game. Maybe I am
 just Sokoban skill issuing, I don't know, but for a single puzzle within a
 larger puzzlehunt, there's no reason it had to go this hard.
@@ -1587,46 +1618,76 @@ the conversation went roughly like this.
 >
 > "Uh, can you share your screen doing all of that?"
 
-This was further elaborated on in one of my favorite puzzles, 恒成立.
+This was further elaborated on in one of my favorite puzzles, 恒成立 (translation: Always true).
 
-IMAGE
+![Always true](/public/pnku3-zhong/always_true.png)
+{: .centered }
 
-This is another interactive puzzle, where the only requirement is modifying
-the puzzle to the correct state. Each line is cluing a certain kind of math
-identity, such as Oct 31 = Dec 25. The goal is to modify each line to match that
-identity, but with the constraint that after every step, the two sides must
-stay equal. To aid in this, we had access to a new modifier button, which we
-called the H button.
+This is another fully interactive puzzle with no extraction. The only requirement is modifying
+the puzzle to the correct state. Each line clues a certain kind of math
+identity. For example, the 3rd is Oct 31 = Dec 25, or $$3\cdot 8 + 1 = 2\cdot 10 + 5$$.
+However, the flavortext roughly translates to
 
-IMAGE
+> Walk along a tightrope of balance to the truth.
 
-This button lets you modify your next button press to apply to 2 targets at
-once. So you could +1 or 2x numbers of both sides at once. From there you could
-make a careful tightrope walk to constructing every identity. (Although we
-did need to take a canned hint on one of them.)
+In this puzzle, you can modify any numbers in any way, but after each step,
+every equality must stay equal. So for example, you could change the $$0 \cdot 0$$
+on the right side to $$2 \cdot 0$$ by incrementing twice, but now you can't
+change it to $$2 \cdot 1$$, since now $$3 \cdot 8 + 0 \neq 2 \cdot 1 + 24$$.
+For each, we needed to find the tightrope where every step stayed true.
 
-By making enough advancements on the 2nd floor of the museum, we finally made
-it to the clock we'd unlocked a long time ago.
+To aid
+in this, we had access to a new modifier button, the 2nd in the right column.
+We called it the H button.
 
-IMAGE
+![H button](/public/pnku3-zhong/h_button.png)
+{: .centered }
 
-The forced answer, PLACEHOLDER, translate to PLACEHOLDER. What to do?
-I've included everything needed within this post, so if you want, you can think
-a bit about it now.
+This button lets you modify your next action to apply to 2 targets at
+once. So you could +1 to two numbers, one on each side of the equality. This
+could be combined with the Y button, i.e. you could H-Y-copy to multiply
+two numbers by 2x at once. We solved every identity on our own except for
+Oct 31 = Dec 25, where we took a canned hint and immediately felt dumb.
 
-The answer lies in the museum rules from the beginning.
+Solving this puzzle got us enough progress to reach the clock that we'd
+unlocked ages ago.
 
-> The Museum is open Monday to Saturday
+![Clock](/public/pnku3-zhong/clock.png)
+{: .centered }
 
-With our device, we can change the clock to be Sunday! This lets us submit the
-puzzles, and unlocks the secret basement of the Museum
+The forced answer, 寂静之日, translate to "Day of Silence". What to do?
+I've included everything needed within this post, so if you want to, you can think
+for a bit.
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+
+
+Do you remember the visitor guidelines?
+
+> 1. The museum is open from 09:00 to 18:00 daily, Monday to Saturday. Please leave on time.
+
+With our device, we can change the clock to be Sunday, the day the museum
+closes! Doing so unlocks the secret basement of the Museum.
 
 The basement is made of 4 puzzles and 1 capstone, and can be viewed as a final
-exam of the device puzzle. The 4 puzzles are themed after the 4 classical elements,
+exam of how well you understand the device. The 4 puzzles are themed after the 4 classical elements,
 and sometimes asked you to do easier things (construct operations that take you between
 page numbers of a CYOA book), or harder things (play a 2048 clone that was
-themed after stellar nucleosynthesis, which is only solvable after you
-fuse H and He into iron.
+themed after stellar nucleosynthesis.)
 
 This culminates into the final capstone of the round, PLACEHOLDER
 
