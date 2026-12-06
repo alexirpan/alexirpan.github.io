@@ -1681,74 +1681,96 @@ Do you remember the visitor guidelines?
 > 1. The museum is open from 09:00 to 18:00 daily, Monday to Saturday. Please leave on time.
 
 With our device, we can change the clock to be Sunday, the day the museum
-closes! Doing so unlocks the secret basement of the Museum.
+closes! Doing so unlocks the secret basement of the Museum. In story, the
+museum does research into mist dissipation (puzzles) and a mysterious Jade
+tablet.
 
-The basement is made of 4 puzzles and 1 capstone, and can be viewed as a final
-exam of how well you understand the device. The 4 puzzles are themed after the 4 classical elements,
-and sometimes asked you to do easier things (construct operations that take you between
-page numbers of a CYOA book), or harder things (play a 2048 clone that was
-themed after stellar nucleosynthesis.)
+The basement was made of 4 puzzles and 1 capstone, and were broadly themed
+as a final exam on how well you understood the device. Each puzzle required
+rolling out the effect of applying 2 or more actions in a row, without getting
+to observe the intermediate output. They were also themed after the 4
+classical Chinese elements. Personally, my max "wtf" moment was the puzzle
+based on playing a 2048 clone, except the combinations were themed after
+stellar nucleosynthesis.
 
-This culminates into the final capstone of the round, PLACEHOLDER
+This culminates into the final capstone of the round, 四大皆空
 
 IMAGE
 
-There is no puzzle, because the puzzle is the *device itself*. The goal is to
-change the device into an unusable state, but replacing every button with the
-identity button which does nothing.
+There is no puzzle, because the puzzle is the device itself. The title,
+translating to "All four are empty", tells us we need to put the device
+into a state where it does nothing.
 
-My one complaint is that we thought the puzzle meant we should make all 4
-buttons *blank*, rather than make all 4 buttons be a diamond. This isn't possible,
-but we thought it was for a while, and I think there was a way to make the flavor indicate this better.
+We thought this meant we needed to make all 4 buttons blank. After a hint,
+we learned we instead needed to make all 4 buttons be the identity function.
+Even knowing this, it took us about an hour to figure out the final solution
+path. The space of ways to use the device had grown just that big by now.
 
-I suppose in story, this represents Yu Die finishing her use of the reality warping powers of the device, making it unusable for anyone else.
+For a round that had no official meta, the capstone was still quite fitting
+to the round. There was a nice progression from the device being a minor
+add-on to the puzzle, towards the device becoming the major part of each
+puzzle, until it was the puzzle itself. It was very satisfying to become
+increasingly adept at manipulating reality, and using that power to make
+it impossible to manipulate things anymore.
+
+MEME?
 
 
-??? (Translation: ???)
+岩心新城一期 (Translation: Yanxin New Town Phase I)
 ------------------------------
 
-Unfortunately, starting here I will have much less to say. The solv process of this had extended into the workweek and next weekend, and had started hitting Paradox Puzzlehunt 2 weekend.
-
-I can at least convey the idea of the round. We had actually unlocked the first half ot he round way earlier. This first half, 地上, transltes to "aboveground", and was
-made of 6 entirely blank puzzles.
-
-We took the 50 point canned hint of "are these puzzles really blank?", which was answered as "yes". We tried some more ideas based on trying to reuse puzzles or metas from previous rounds, and then moved on.
-
-After making enough progress elsewhere, we unlocked the other half of
-the round, 地下 (translation: "underground"). These were complete puzzles, and
-made things clearer.
-
-Each 地下 contained some number of sections surrounded by a dashed border. In
-each puzzle, some dashed sections are extraneous to the puzzle. Here's a more
-friendly example, 五子连珠 (translate: Five-in-a-row).
-
-IMAGES
-
-Given the title, we were very confident the middle image would be used, since it
-had 5 red circles. Then, the clues are a natural thing to search as well. On
-doing some clue solving, we found the clues could be solved such that they
-fit into the crossword grid formed by the middle image, 1 character per circle.
-Then, the top image is unused, and needs to be used in a 地上 puzzle. Due to
-time reasons, we took a 10000 point round structure hint, which told us that
-地下 had 12 puzzles, and every 地上 puzzle was made of the extra parts of 2
-地下 puzzles.
-
-A meaner example would be 变形术引论 (translation: Introduction to Transfiguration).
-This was made of an example of 12 clues.
+Unfortunately, I will have much less to say about the rest of hunt.
+Our solving had extended through the workweek into next weekend, and ran up
+aginst the start of Paradox Puzzlehunt 2. Most of us spent the remaining P&KU3
+hunt time solving Paradox, except for a few people on teams that finished
+earlier.
 
 IMAGE
 
-Each color of arrow clues a different kind of transform. We never figured out
-the blue arrow, but the red arrow is based on pronunciation.
-自 is zi, 或 is huò, and 座 is zuò. The green arrow is similar, where
-🏆 is cluing champion, or 冠, which is a 多音字. This is the name for Chinese
-characters with multiple pronunciations. 冠 can be pronounced like 观 (guān)
-or 贯 (guàn).
+From here, I'm mostly relying on the bits I did get to, and the solutions
+docs. Yanxin New Town was divided into two halves.
+The first half, 地上 (translation: aboveground), and was
+made of 6 entirely blank puzzles. It had unlocked a long time ago, around
+when we were early in the museum.
 
-From this, we tried solving the rest, but had trouble getting a workable
-answer. The thing we didn't figure out was that *the red example was
-supposed to be removed*. The true red mechanic was based on combining
-strokes (门+口→问).
+We took the 50 point canned hint of "are these puzzles really blank?", which was answered as "yes". We tried some ideas based on trying to reuse puzzles or metas from previous rounds, and then moved on.
+
+After solving enough in prior rounds, we unlocked the other half of
+the round, 地下 (translation: underground). These puzzles weren't blank, but
+that didn't make them normal.
+
+Each 地下 had some parts of their puzzles surrounded by a dashed border.
+In each puzzle, at least 1 dashed section is extraneous to the puzzle. Here's a
+friendly example, 五子连珠 (translate: Five-in-a-row).
+
+![Five in a row 0](/public/pnku3-zhong/five_in_a_row_0.webp)
+![Five in a row 1](/public/pnku3-zhong/five_in_a_row_1.webp)
+![Five in a row 2](/public/pnku3-zhong/five_in_a_row_2.webp)
+
+Given the title, we were pretty sure the middle image would be used, since it had five red circles.
+On doing some clue solving on the last image, we found they could be solved to phrases that could be arranged into the given grid, 1 character per circle. The 5 red circles gave the answer. The puzzle could be solved entirely ignoring the first image, and we assumed they would beused for 地上 puzzles.
+
+A meaner example would be 变形术引论 (translation: Introduction to Transfiguration).
+
+IMAGE
+
+Each color of arrow clues a different kind of transform.
+The red arrow is based on pronunciation.
+自 is zi, 或 is huò, and 座 is zuò. The green arrow is similar.
+🏆 is cluing champion, or 冠, which is a 多音字. These are Chinese
+characters with multiple pronunciations. 冠 can be pronounced like 观 (guān)
+or 贯 (guàn). We never figured out blue.
+
+We tried solving the rest, but failed to make anything work and moved to a
+different puzzle. The reason we failed was because *the given red example was
+supposed to be removed*. According to author's notes, the light hint for this
+is that as presented, both red and green were based on pronunciation, which
+would be a bit inelegant, although the core hint was that the red mechanic
+just doesn't work. I think this would have worked better if we'd figured out
+what blue was - we thought all 3 were pronunciation based. The true red mechanic
+needed to be derived from 0 examples, using Chinese language intuition to come
+up with a transform that worked for every pair of inputs. I'm not surprised
+we missed it.
 
 Of the round, I worked on 3 other puzzles. Two were on opposite sides of the
 Chinese knowledge spectrum. The first was 非对称谜题 (translation: Asymmetric Puzzles).
@@ -1760,17 +1782,19 @@ The flavor text of this puzzle is
 > ——这些纸笔谜题的题面为什么都差一个字母就中心对称了？
 > ——但是它们都已经唯一解了，这就足够了！
 
-Translation: — Why are the problem statements for these paper-and-pencil puzzles all just one letter shy of being centrally symmetric?
-— But they already have unique solutions—and that’s enough!
+Translation:
+> — Why are the problem statements for these paper-and-pencil puzzles all just one letter shy of being centrally symmetric?
+> — But they already have unique solutions—and that’s enough!
 
-The idea of the puzzle is that each one is orginally supposed to not be symmetric.
-Since the givens are symmetric, this means we first need to remove one clue from
-the puzzle to make the puzzle have a unique solution. We can extract by finding
-what letter would make sense in its place. This puzzle had fewer solves in the
-round (the classic logic puzzle nerf), but due to being language agnostic, it
-was one of the first puzzle we solved in the round.
+The idea of the puzzle is that each given puzzle is symmetric. However, they're
+supposed to be one letter off from symmetric. So, we must find the one letter
+removable from each puzzle to leave a logic puzzle with a unique solution.
+This puzzle had fewer solves in the
+round (the classic situation where puzzle setters underestimate logic puzzle
+difficulty), but due to being language agnostic, it
+was one of the first puzzles we solved in the round.
 
-On the opposite side, we have 无一字 (translation: Not a Single Word).
+On the opposite side of Chinese knowledge needed, we have 无一字 (translation: Not a Single Word).
 
 IMAGE
 
@@ -1782,19 +1806,21 @@ I found it reminscent of [Extreme Anagrams](https://2022.galacticpuzzlehunt.com/
 from GPH 2022, where I imagine you just know the cultural reference or get stuck
 forever.
 
-The one other puzzle I meaningfully interacted with in this round was
+The last puzzle I meaningfully interacted with in this round was
 该如何提取？（3000 注意力), which translates to "How Does Extraction Work? (3000 Points)".
 The flavor text of the puzzle was
 
 > 经过努力，玩家们掌握了直接购买最后一个提示来得到答案的技巧。不过，这也不能全怪他们。
 
-Translation: After some effort, solvers mastered the trick of directly purchasing
-the final hint to get the answer. However, they couldn't entirely be blamed for that.
+Translation:
 
-The entire puzzle was a joke about the canned hint system, and how on occasion
-the canned hint would let solvers shortcut a lot of the puzzle. So, the puzzle
-is made entirely of extraction hints, and you must derive the answer without
-puzzle content. Here is one example I worked on:
+> After some effort, solvers mastered the trick of directly purchasing
+> the final hint to get the answer. However, they couldn't entirely be blamed for that.
+
+This was a joke about the canned hint system, and how on occasion,
+taking the final canned hint would let solvers shortcut a lot of the puzzle. This puzzle
+is made entirely of extraction hints, and you must derive the answer without the
+content you'd extract from. Here's one example I worked on:
 
 > 上一步你会得到六个词语。对于每个词语，根据题意，你要进行如下判定：
 >     第一个词语：其是一个生物吗？其是一个人吗？其是一个出生在1000年之前的人吗？其是中国古代历史里的人物吗？其是在《出师表》里出现过的人吗？
@@ -1831,8 +1857,9 @@ that each question is a more specific version of each previous one. All people
 are living things, all people from ancient Chinese history were born over 1000 years ago, etc.
 So the answer to questions 1-5 must be some series of "yes" that switches to "no"
 exactly once,
-giving extraction bits 11111, 11110, 11100, 11000, or 10000. These letter
-constraints are enough to fully identify the company.
+giving extraction bits 11111, 11110, 11100, 11000, or 10000. For answer 2, it's
+the reverse, 00001 to 11111. Those letter constraints are enough to fully
+identify the company.
 
 Here's another one:
 
@@ -1846,7 +1873,7 @@ Translation:
 There is exactly one 4 letter word whose Morse code (with separators) is length
 8.
 
-Here is another one:
+Here's another:
 
 > 你会发现这些视频从前到后分别出自老友记里的某一集（提示第一次更新：它们是连续的，知道了这个就更好找了）。而每个视频里都有一帧出现了多余的数字（提示第二次更新：分别是七、七、十九、一、十五、十八、十三、十一），由此提取剧集英文标题的对应的字母，合在一起即可得到一个单词。
 
@@ -1860,9 +1887,9 @@ each episode's English title by the number to get a single word answer.
 *Friends* has 236 episodes, which makes doing this by hand seem completely
 unreasonable. But if you have faith and start looking, you realize that almost
 all *Friends* episode titles are of the form "The One With..." or "The One Where...".
-The two 7s makes the answer start WW, which cannot form a good single word
-answer. This lets you limit the search to only episodes that break from this pattern.
-There are only around 10 of these, and it can be easily brute forced.
+The two 7 indices almost always make the extraction start with WW, which cannot form a good single word
+answer. This lets you limit the search to only episodes that break this naming pattern.
+With only around 10 of these, it's easily brute forced.
 
 And here's the last one I'll talk about:
 
@@ -1877,54 +1904,69 @@ This one requires one bit of Chinese cultural knowledge. A few years ago,
 those under 18](https://www.scmp.com/tech/policy/article/3146918/china-limits-gaming-time-under-18s-one-hour-day-fridays-saturdays).
 There are workarounds, but this means the (stated) age of any top player
 must be at least 18=R. This, plus the unique age constraint, is enough to
-leave only one option.
+leave only one valid answer.
 
-Earlier, I mentioned that halves of 地下 puzzles combined to form 地上 puzzles.
-Unfortunately, I don't have any more to say about that, since I only worked on
-one 地上 puzzle which used this "oops all extractions" puzzle as one half. One
-extraction half does not force a unique answer, and you simply apply it to
-another half of puzzle content to get a 地上 answer.
+At this point, my direct work with hunt ended, but the few people still working
+on the hunt decided to go into full hint buying mode. We had saved up hint points
+with the philosophy of "we're bottlenecked by work, not a-has, and want to see
+the puzzles". With an ending so close in sight, they decided to go full rush.
+They took a 10000 point round structure hint, which told us that every
+地上 puzzle was made of the extra parts of two 地下 puzzles. They took 3000 point
+hints in every 地下 puzzle, which gave exactly which sections should be deleted
+from each. They took hints on what the pairs were for 地上. None of this trivialized
+the solves, but it made it much faster. At speed, they were able to unlock and solve
+both the 地下 and 地上 metas.
 
-Starting from here, I am working entirely off testimony and the official solution doc, as I was
-deep in solving Paradox Puzzlehunt and did not experience this firsthand. In
-an attempt to finish the hunt before the leaderboard cutoff time, we burned a
-ton of hint points to get exact info on which 地下 puzzle content should be
-redacted, then solved enough 地下 and 地上 puzzles to unlock both the
-地下 and 地上 metas.
+![di xia meta](/public/pnku3-zhong/dixia_meta.png)
+{: .centered }
 
+*The 地下 meta*
+
+![di shang meta](/public/pnku3-zhong/dishang_meta.png)
+{: .centered }
+
+*The 地上 meta*
 
 Finale
 ------------------------------------------------------------
 
 Finishing all rounds unlocked the extended endgame for the hunt.
 
-IMAGE
+![Endgame Spoils](/public/pnku3-zhong/endgame_spoils.png)
+{: .centered }
 
 This list translates as "Yu Die's List of Spoils", and lists which puzzles across
-the entire hunt should be used for the 3 pre-metas. Some of our puzzle answers
-like A TAROT CARD strongly felt they should go into a meta, so this wasn't too
-surprising.
+the entire hunt should be used for the 3 pre-metas. I will skip over these, in
+favor of the final meta.
 
-Solving the 3 pre-metas unlocked the final meta.
-
-IMAGE
+![Endgame meta](/public/pnku3-zhong/endgame_meta.png)
+{: .centered }
 
 Over the course of the hunt, you could unlock achievements. For example, there were
 achievements for solving 10 puzzles, for solving a round, for submitting
 every 木 in Mirror Lake, and so on. The reveal of the final meta is that these
-achievements had puzzle content! You could associate a letter to each achivement
+achievements had puzzle content!
+
+ACHIEVEMENT PAGE
+
+The achievements needed to solve the meta were story based ones tied to round
+completion, to guarantee you had them. The three pre-metas were red, blue, and
+green, and their answers could be written on the achievement wheel, 1 per space.
+
+You could associate a letter to each achivement
 from the 3 pre-meta answers, then associate a Chinese character to each
 achievement based on the achievement icon. Together with other information from
 the meta, you extracted a final answer, BATTLE FOR LIFE.
 
 IMAGE
 
-This gave Ending 1 of the hunt. My understanding of the story is that this
-is the bad ending, where Yu Die was manipulated into killing her master / mentor,
-lost the memory of doing so, and becomes an unfeeling executioner for the
-organization she's working for.
+This gave Ending 1 of the hunt. This
+is the bad ending. I'm not sure of the translation, but I believe in this ending,
+Yu Die is manipulated into killing her master / mentor,
+loses the memory of doing so, and becomes an unfeeling executioner for the
+organization she's working for. What a downer!
 
-What a downer! Good thing this isn't the true ending of the hunt. It's revealed
+Good thing this isn't the true ending of the hunt. It's revealed
 that this is more like a vision, from an individual who wants Yu Die to change her fate.
 
 > “我可以帮你。”她说，“不过我就算把所有东西都摊开给你看，以你的脑子也记不住。”
@@ -1944,43 +1986,45 @@ the entire hunt.
 Finale 2
 ------------------------------------
 
-The Butterfly Effect unlocks an alternate version of 3 of the rounds: Pupa,
-Preacher Valley, and Yanxin City. Each explores how a minor change could cascade
-into larger changes.
+The Butterfly Effect unlocked *three more rounds*. Or, to be specific, it unlocked
+*alternate versions* of three existing rounds: Pupa,
+Preacher Valley, and Yanxin City. Each explored how a minor change to a round
+could evolve into larger changes.
 
-In the pupa round, one puzzle is *added* to two subrounds - the one where every
-puzzle is a meta, and the one where the puzzles were 4 classical elements feeders
-and 4 metas. Now there are 5 interconnected metas, and 5 elements + 5 metas.
-
+In the Pupa round, one puzzle is *added* to two subrounds.
 To emphasize, the original puzzles are left identical to how they were before.
 However, their answers could now be entirely different, as the new puzzle cascades
-constraints into the originals. For example, here is the added puzzle for the
-interconnected metas round:
+constraints into the originals. For example, there was the catch-22 subround,
+where 4 metas took each other meta as a feeder. Now it had 5 metas.
 
-IMAGE
+![New meta](/public/pnku3-zhong/new_meta.png)
+{: .centered }
 
 In the Preacher's Valley round, one puzzle is *removed* from the round, and
-the metapuzzle depending on it is converted to a regular feeder. When interpreted
-as a feeder puzzle, the puzzle has a new valid answer.
+the metapuzzle depending on it is reclassified as a regular feeder. When
+interpreted as a puzzle with no inputs, the puzzle has a new valid answer.
 
 Finally, in Yanxin City, recall that there were 2 metapuzzles, one for 地上 and
 one for 地下. In the butterfly effect version, the two metapuzzles *swap*. Each
-one is a valid shell for the other round's answers, and the two metas must be
-solved by interpreting the shell differently.
+one is a valid shell for the other round's answers.
 
-I think this is conceptually just a really neat idea, to bake in this endgame
+![di shang meta](/public/pnku3-zhong/dishang_meta.png)
+![di xia meta](/public/pnku3-zhong/dixia_meta.png)
+
+
+I think this is conceptually just a really neat idea, to set up this
+thematically relevant endgame
 structure reveal across the entire hunt. With the caveat that it does need to
 play a little loose to make everything work, it's a nice payoff for all the
-accumulated weirdness during the forward solves. Unfortunately, it did extend
-endgame a lot, and our team ran out of time in the middle of the redos.
+accumulated weirdness during the forward solve of hunt. Unfortunately, it did extend
+endgame a lot, and our team ran out of time in the middle of the resolving.
 
-If, however, you were a team which had time to finish resolving the hunt, you
-were rewarded with a different set of answers for the finale metas...which
-once again used the same shells to extract new answers for each meta. This
-then feeds into the finale metameta, giving the answer BATTLE FOR LIFE (again).
+If, however, you were on a team that did have time, your reward was a
+different set of answers for the finale pre-metas and final meta. Reusing the
+same shells, you could get a different answer for each pre-meta. Feeding into
+the final meta, you solve it with the new inputs to get...BATTLE FOR LIFE (again).
 
-This unlocks Ending 2, where Yu Die laments that despite her efforts, she
-cannot change fate.
+This unlocks Ending 2.
 
 > 命运没有改变。
 > 至少，看起来是这样。
@@ -1999,27 +2043,34 @@ Translation:
 True Ending
 ------------------------------------
 
-The 3rd (and last) finale starts with yet another pre-meta, Pre-meta 4. Here
-it is.
+There is one more butterfly effect to try: the addition of another pre-meta,
+Pre-meta 4.
 
-IMAGE1
 IMAGE2
+
+![Locator](/public/pnku3-zhong/locator.png)
+{: .centered }
+
 
 在上图的圆环中间放上下方的图片，且下方的图片一直在绕着中心旋转
 
-Translation: Place the image shown below into the center of the ring in the image above, and have the image below rotate continuously around the center.
+Translation:
+> Place the image shown below into the center of the ring in the image above, and have the image below rotate continuously around the center.
 
 First, you needed to recognize that the last image is a heavily zoomed in view
-of 5 feeders from earlier in the hunt. The solid color sections are harder to
-identify uniquely, but are constrained by the later step.
-
-Once you arrange the images properly, the provided image acts like a locator
-ring.
+of 5 feeders from earlier in the hunt. We can use this to create one big collage.
 
 IMAGES
 
-This works for 5 rotations of the 5, giving 5 new single character answers
-(the ones under DESCRIBE THIS HERE)
+Treating the image as a locator ring, there are 5 rotations where we can get
+Chinese characters to appear under each box.
+
+IMAGES
+
+The last step is a callback to a mechanic from Hanging Spider Web. Each arrow
+connects the start and end of a two-word Chinese phrase. (Think Before & After.)
+For each rotation, find the character that works. This gives 5 new single
+character answers.
 
 Now, going back to the final metameta once more...
 
@@ -2032,32 +2083,43 @@ END OF FIGHT (for the altered feeders).
 
 This finally gives the true ending. Yu Die discovers that although most versions
 of the story end with her master dying, she has a narrow window to stop that
-from happening. The full resolution will presumably be part of P&KU3 下.
+from happening. The full resolution will come in P&KU3 (下).
 
 
 Thoughts
 -----------------------------------------------------------
 
+This hunt was much, much bigger than I expected it to be.
+P&KU3 (上) was around 40 difficult puzzles. P&KU3 (中) was more like 100-200 puzzles,
+depending how you want to count things. Each puzzle was easier, but there were
+a lot of them. It was a pretty big drag on my free time, but I enjoyed a lot of
+it.
+
 I have already spent a bunch of time talking about how a lot of this hunt
 was really cool. But, guys this hunt was really cool. Even if I had a hard time
-with the story or reading anything in general, there were a ton of interesting
-ideas in the design of the hunt, and it's fun to see how puzzle content evolves
-in the Chinese internet compared to the Western internet. There are many
+with the story, or reading anything in general, there were a ton of interesting
+ideas in the design of the hunt. It was neat to see how Chinese language and culture
+produces different datasets, how puzzles would seamlessly switch between Chinese
+and English because it's expected solvers know both, and the overarching differences
+in hunt design.
+There were many
 puzzles where I went, "why would you try to construct this, are you insane",
 and then they made it.
 
-In the (long) while it took me to write this post, I've been wondering why it is
-I kept working on it. Part of it was that I had a good time and wanted to try
-writing hunt retros for hunts besides Mystery Hunt, but I think the larger part
-is that for most English-speaking people, Chinese culture can feel weirdly
-alien, even though it's one that so many people live in. I personally still
-don't understand many things that native Chinese would consider self-evident.
-And so I wanted to write some insanely niche content for English speaking puzzlers
-interested in what might be in a Chinese puzzlehunt.
+In the (long) time it took me to write this post, I've been wondering why it is
+I kept working on it. I had a good time, and wanted to try
+writing more hunt retros, but it really did take a while to put this together.
 
-So, there you go. I hope this was entertaining, or informative, or convinces
+For me, the largest part is that Chinese culture can feel weirdly alien to
+most English speakers, despite so many people living in it. I personally still
+don't understand many things that native Chinese would consider self-evident.
+I started to see the whole thing as a small cultural exchange program, between
+English speaking puzzlers and Chinese puzzles.
+
+I hope this was entertaining, or informative, or convinces
 non-native people to try solving future Chinese hunts. The scene's been around long
 enough that there's good stuff there, as long as you have the time and the
 mindset.
-I am not sure P&KU3 下 is coming anytime soon, given how long P&KU3（中）took,
-but it's safe to say that I am invested in seeing where it goes.
+I am not sure P&KU3 (下) is coming anytime soon, given how long P&KU3（中）took,
+but it's safe to say that I am invested in seeing where it goes. Can enough
+illiterate Chinese eventually solve a Chinese puzzlehunt? Only time will tell.
