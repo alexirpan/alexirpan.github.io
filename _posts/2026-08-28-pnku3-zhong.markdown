@@ -1973,16 +1973,21 @@ loses the memory of doing so, and becomes an unfeeling executioner for the
 organization she's working for. What a downer!
 
 Good thing this isn't the true ending of the hunt. It's revealed
-that this is more like a vision, from an individual who wants Yu Die to change her fate.
+that this is more like a vision, from a new entrant to the story. This new
+character wants Yu Die to change her fate.
 
 > “我可以帮你。”她说，“不过我就算把所有东西都摊开给你看，以你的脑子也记不住。”
+>
 > 这次我听出来了。她就是在骂我。
+>
 > “我现在让你看到的东西太多了，很快你就会忘得一干二净。可是，在忘记之前，你还来得及做一件事：”她伸出手，把一张纸推到我面前，“请尽快决定你要做出的改变，然后写下你的决定。不要想着一次颠覆一切……之后，扇动蝴蝶的翅膀，来改变因果的流向。这样，或许最后一切都会走向一个不一样的结局……希望如此。”
 
 Translation:
 
 > "I can help you," she said. "But even if I laid everything out for you to see, your brain wouldn't be able to hold onto it."
+>
 > This time, I understood. She was insulting my intelligence.
+>
 > "I’m showing you so much right now that you’ll soon forget it all completely. But before that happens, there is still one thing you can do." She reached out and slid a sheet of paper toward me. "Decide on the changes you want to make as soon as possible, then write down your decision. Don't try to upend everything at once... instead, flap the butterfly's wings to alter the flow of cause and effect. That way, perhaps everything will eventually lead to a different outcome... I hope so."
 
 Using the power of the butterfly effect, Yu Die flaps her wings...and changes
@@ -2033,7 +2038,9 @@ the final meta, you solve it with the new inputs to get...BATTLE FOR LIFE (again
 This unlocks Ending 2.
 
 > 命运没有改变。
+>
 > 至少，看起来是这样。
+>
 > 可是我始终觉得哪里不对。就真的没有改变一切的方法了吗？
 
 Translation:
@@ -2086,13 +2093,21 @@ of the story end poorly, she has the power and the window to stop that
 from happening.
 
 > 对师父收养自己的感恩，对此后共同生活与一次次任务中逐渐生长出来的依恋，以及那种她始终没有说出口、也不敢承认其名字的心意——明明只要被表达出来，就足以改变因果的走向，使一切不再导向师父死亡的结局。
+>
 > 但是我却不敢告诉她这一切。
+>
 > 我只能告诉她：“你珍视的人应该还没有消亡——如果我的猜测没错的话。”
+>
 > 驭蝶看着我，周身的空气微微震颤了一下，如一只蝴蝶在寒夜里试探着展开翅膀。
+>
 > “证据。”
+>
 > “现在还没有，”我说，“但是会有的……很快。”
+>
 > 驭蝶深吸一口气，然后点点头。她的神情几乎称得上平静，可紫色的鳞光便骤然展开，不愿让我继续停留在这里，窥见她多余的动摇。
+>
 > “那就快点。”
+>
 > 下一刻，无数蝴蝶将我推出了她的领域。
 
 Translation:
@@ -2122,36 +2137,38 @@ Thoughts
 -----------------------------------------------------------
 
 This hunt was much, much bigger than I expected it to be.
-P&KU3 (上) was around 40 difficult puzzles. P&KU3 (中) was more like 100-200 puzzles,
+P&KU3 (上) was around 40 puzzles. P&KU3 (中) was more like 100-200 puzzles,
 depending how you want to count things. Each puzzle was easier, but there were
 a lot of them. It was a pretty big drag on my free time, but I enjoyed a lot of
 it.
 
-I have already spent a bunch of time talking about how a lot of this hunt
-was really cool. But, guys this hunt was really cool. Even if I had a hard time
+I have already spent a while talking about how a lot of this hunt
+was really cool. But, guys, this hunt was really cool. Even if I had a hard time
 with the story, or reading anything in general, there were a ton of interesting
 ideas in the design of the hunt. It was neat to see how Chinese language and culture
-produces different datasets, how puzzles would seamlessly switch between Chinese
-and English because it's expected solvers know both, and the overarching differences
+produces different datasets, and the puzzles that come out of those datasets.
+How puzzles would seamlessly switch between Chinese
+and English, because it's expected solvers will know both, and the overarching differences
 in hunt design.
 There were many
 puzzles where I went, "why would you try to construct this, are you insane",
 and then they made it.
 
 In the (long) time it took me to write this post, I've been wondering why it is
-I kept working on it. I had a good time, and wanted to try
-writing more hunt retros, but it really did take a while to put this together.
+I kept working on it. I had a good time, and wanted to
+write more hunt retros, but it really did take a while to put this together.
 
 For me, the largest part is that Chinese culture can feel weirdly alien to
-most English speakers, despite so many people living in it. I personally still
+those outside of it, despite so many people living in within Chinese culture. I personally still
 don't understand many things that native Chinese would consider self-evident.
-I started to see the whole thing as a small cultural exchange program, between
-English speaking puzzlers and Chinese puzzles.
+Think of this as one small bit of a cultural exchange program, between English
+puzzles and Chinese puzzles.
 
 I hope this was entertaining, or informative, or convinces
 non-native people to try solving future Chinese hunts. The scene's been around long
 enough that there's good stuff there, as long as you have the time and the
-mindset.
-I am not sure P&KU3 (下) is coming anytime soon, given how long P&KU3（中）took,
+mindset. (I have still yet to do any CCBC puzzles.)
+I am not sure P&KU3 (下) is coming anytime soon, given how long P&KU3（中）took
+to construct,
 but it's safe to say that I am invested in seeing where it goes. Can enough
 illiterate Chinese eventually solve a Chinese puzzlehunt? We will see.
