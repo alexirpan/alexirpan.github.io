@@ -891,9 +891,9 @@ but how?
 
 That's how. Using the [Japanese "Here" button emoji](https://emojipedia.org/japanese-here-button), the answer was 🍺.
 
-## 用孤立躲避雾散的人们 (Translation: People Who Use Isolation To Avoid the Moment the Fog Clears)
+## 用孤立躲避雾散的人们 (Translation: People Who Use Isolation To Avoid the Dissipating Fog)
 
-Starting from this rounds, puzzles started using boxes in increasingly cursed ways. To quote
+Starting from this round, puzzles started using boxes in increasingly cursed ways. To quote
 the authors,
 
 > 直到前一章都是比较“正统”的章节，而本章开始则是比较“邪道”的章节，充满了各种诡计。
@@ -944,7 +944,10 @@ The answer to this was 是, to form the left radical of 题. It translates to
 ## 用简约躲避雾散的人们 (Translation: People Who Seek Refuge From the Dissipating Fog Through Simplicity)
 
 In this round, every puzzle's ID was just a color. It was also very, very cursed.
-We were now solving puzzles where you were supposed to keep boxes in the puzzle.
+With 10 subrounds of answers to choose from, we were doing multiple steps of
+ID lookup and box recursion just to understand the parse of each puzzle.
+Starting here, we were now also solving puzzles where you were supposed to *keep*
+boxes in the puzzle.
 or a substituted answer would form their *own* boxes.
 Here is one I felt very proud of when I solved it while half asleep at 1 AM.
 
@@ -1225,15 +1228,15 @@ I mentioned that I thought Web was one of the highlight rounds. This was the oth
 That may be because it was dense with interactives and I spent the most time on
 it, but you can judge for yourself.
 
-In the story, Yu Die arrives at a science museum, and is given a strange device
+In the story, Yu Die arrives at a two-story science museum, and is given a strange device
 that's needed to navigate it.
 
 ![Museum Device](/public/pnku3-zhong/museumdevice.png)
 {: .centered }
 
 This is the completely unlocked device. The way it worked during the round is
-that each puzzle would allow some of the buttons. Early puzzles only had the
-B shaped button, but new ones were introduced as you made progress
+that each puzzle would enable some of the buttons. Early puzzles only had the
+top B shaped button, but new ones were introduced as you made progress
 in the round. On each puzzle, certain parts would light up as interactable when
 hovered, and you could use the device to modify that part of the puzzle. The
 introductory puzzle was 入馆须知 (translation: Visitor Guidelines)
@@ -1251,8 +1254,9 @@ to let us read the next rule.
 {: .centered }
 
 We did have to use a canned hint to understand this part of the UI. I still
-claim this could have been signposted better, but it was a 50 point hint in
-the end.
+claim this could have been signposted better, but it only cost 50 points. By the time
+we made it to Museum, a team had finished the hunt, and hint points were being
+granted at 30 points/min, so it was extra cheap.
 
 Rules of the museum:
 > 0\. This museum is owned by the Xingfeng Geothermal Spring Research Institute.
@@ -1261,7 +1265,7 @@ Rules of the museum:
 > 1\. The museum is open from 09:00 to 18:00 daily, Monday to Saturday. Please leave
 > on time.
 >
-> 2\. Firearm, ammunition, explosive, and knives are strictly prohibited inside the
+> 2\. Firearms, ammunition, explosives, and knives are strictly prohibited inside the
 > facility.
 >
 > 3\. This museum only accepts cash purchases; all proceed will be used for geological
@@ -1269,6 +1273,8 @@ Rules of the museum:
 >
 > 4\. Each of the buttons has a single, mysterious function waiting to be discovered.
 > Please enter "MERCURY" to officially begin your tour and exploration.
+
+## Floor 1
 
 
 Here is the first real puzzle we solved, 世界上第1好的crossword (Translation: World's Number 1 Crossword)
@@ -1281,12 +1287,14 @@ This was a crossword where the clues didn't quite work. Consider 1 Down.
 is ALASKA, but there are only 4 spaces.
 
 The trick is that the B button on the device is a +1 button. We couldn't change
-the 1 in "1 Down", since that wasn't interactable, but we could change "1st
-biggest" to a value that made the clue solve to IOWA, UTAH, or OHIO. We needed
-to pick the one that worked for the other crossings, which could also be
-modified and have many options.
+the 1 in "1 Down", since that wasn't interactable, but we could change the 1
+in the clue to modify "1st biggest" to "2nd biggest" or "3rd biggest".
+The valid 4-letter states are IOWA, UTAH, and OHIO. We needed
+to modify the clue to make the answer into whatever option is consistent
+for the rest of the crossword (which can also have multiple clue options).
 
-Doing so eventually reaches the puzzle answer JULIA. If you try submitting
+When fully modified, the crossword grid solves to the answer JULIA.
+If you try submitting
 JULIA without modifying the puzzle to the right state, the answer checker replies with "答案正确，但题面错误！" (Translation: The answer is correct, but the problem statement is wrong!),
 to confirm you solved it but haven't solved it.
 
@@ -1297,7 +1305,7 @@ every puzzle must be set to a consistent state before it's solvable.
 
 My major annoyance with this round was that the unlock width was really, really small.
 I think this was partly to have unlocks be tied to the layout of the museum on
-the round page, and partly to funnel solvers to tutorial puzzles teach the
+the round page, and partly to funnel solvers to tutorial puzzles teaching the
 device. Either way, we were often playing with only 2-3 puzzles open in the round
 at once.
 
@@ -1312,14 +1320,14 @@ It also has an interesting property. Its reverse, 翻天覆地, is *also* a Chen
 For each following sentence, the gap must be filled with a Chengyu to form a
 meaningful sentence. To work, some Chengyu need to be reversed. The `<>`
 button on the device lets
-you left-right reverse clues, so the solve is to reverse every clue where the
+you left-right reverse clues. We solved by reversing every clue where the
 Chengyu must go in backwards.
 
-Now, one property of this puzzle is that if you have incomplete info
-on how to apply the device to the puzzle, it becomes close to unsolvable. The
-number of clue reversal settings grows exponentially in the number of unsolved
+Now, one property of this puzzle (and the round in general) is that if you have incomplete info
+on how to apply the device to the puzzle, it becomes almost unsolvable. The
+number of states reachable grows exponentially in the number of unsolved
 clues. To combat this, the canned hints on every puzzle in Private Science Museum
-included ones that said
+included ones that told you
 exactly how to transform the puzzle to the correct state.
 
 I mentioned this round had many interactive puzzles. Here's one,
@@ -1331,7 +1339,7 @@ I mentioned this round had many interactive puzzles. Here's one,
 Eagle-eyed readers will notice the answer box at the bottom is pre-filled, with
 合成完毕 (Translation: Merge complete). On these puzzles, the answer guessed
 cannot be changed. Instead, it's hardcoded to an appropriate answer, and the
-puzzle is solely about transforming it to the correct state.
+puzzle is solely about using the device to transform the puzzle to the correct state.
 
 This puzzle ended up playing a bit like a Sokoban, where the `>` button means
 "copy a character towards the right". The first was easy: just make a copy.
@@ -1350,8 +1358,8 @@ would attempt to merge the characters together.
 ![Merge row 4](/public/pnku3-zhong/merge_row4.png)
 {: .centered }
 
-Here, the goal is to make 林, by copying 木. Applying one more copy would squeeze
-the last two 木 together. This puzzle was one of a series, with the rest doing
+Here, the goal is to make 林, by copying 木. Applying one more copy squeezes
+the last two 木 together into 林. This puzzle was one of a series, with the rest doing
 more complicated character assembly.
 
 Another puzzle I liked was 缺一不可 (translation: All are Necessary)
@@ -1386,13 +1394,14 @@ Each given sequence is a minipuzzle where exactly one position needs to get +1
 to fix it. Of the 25 minipuzzles, they were grouped into 5 sets of 5. One of
 those groups was logic puzzles, like the Sudoku. Another was about numbers,
 another was about letters, and one we failed to solve was about English
-slogans, which was embarrassing to read in the solutions.
+slogans, which was embarrassing to read in the solutions as literate English speakers.
 
 1, 3, /, 1, 4, /, 1, 4, /, 6 -> A MAN, A PLAN, A CANAL, PANAMA (4 should be 5)
 
 Remember that you cannot submit the answer until you modify the puzzle
-to the correct state. If we entirely failed to solve one of the groups,
-how could we fix the puzzle? The clever part of the design was that one group
+to the correct state. If we entirely failed to solve the English slogan group,
+how did we fix the puzzle correctly?
+The clever part of the design was that the last group
 was the
 *self-referential* group. Our break-in was on noticing that the 3rd sequence
 in the image,
@@ -1404,15 +1413,15 @@ ended with a weirdly large number that appeared in our last sequence
 101, 1000000000, 1000000000000000000000000000, 100, 0, 4, 8, 3, 5, /, /, 11, 1000000, 1, 0, 1000000000000000000000000, 1000000000000000, 0, 5, 2, 4, 5, 2, 6, 20, 0
 
 Eventually, one of us figured out that the 3rd sequence was "the 2nd number of
-each sequence". With this break-in, we identified each other sequence with
-exactly 25 numbers, and started work on solving them. One of the self-references
+each sequence in the puzzle". With this break-in, we identified each other sequence with
+exactly 25 numbers, and studied what they could be referencing. One of the self-references
 was "the position of the wrong number in each clue", and once we understood this,
 we could set the entire puzzle without worry. We could also backsolve from the
-incorrect position to the answer for certain subpuzzles. I thought this was a
+incorrect positions *to* the answer for certain subpuzzles. I thought this was a
 really neat trick, that avoided some of the inelegance of using canned hints to
 make the solve process more reasonable.
 
-The final extraction was neat as well. Each group of subpuzzles had its own
+The final extraction was cool as well. Each group of subpuzzles had its own
 extraction, which gave 1 letter per sequence. (Predictably, the self-referential
 extract was "the letter extracted from the sequence contributing the error".)
 We ended up with the following list of words.
@@ -1442,8 +1451,7 @@ of MUSTY. Solving
 unlocked a series of puzzles that I could only describe as "the
 circuits saga".
 
-The Circuits Saga
--------------------
+### The Circuits Saga
 
 Officially, the subround was called 基尔霍夫广场 (translation: Kirchoff Square).
 It was made of multiple subpuzzles like this one, 
@@ -1456,7 +1464,7 @@ clockwise by 90 degrees. This puzzle has a placeholder answer
 恰到好处 (translation: just right), and it can't be submitted until you
 construct a circuit whose current matches the target value. At any time, you
 could close the circuit to have the site compute the current ampere reading.
-(The current current?).
+(I was going to call it the current current, but that was too confusing.)
 
 As shown above, we solved this circuit, but submitting it didn't grant a puzzle
 solve. Instead, it gave this partial:
@@ -1468,7 +1476,7 @@ Translation:
 > Congratulations on completing the circuit. Please continue searching
 > for the missing name of this exhibit.
 
-The current name of the puzzle was 🟥◻️◻️◻️◻️◼️◼️, and according to flavortext, the
+The name of the puzzle was 🟥◻️◻️◻️◻️◼️◼️, and according to flavortext, the
 answer was a toy. We didn't figure it out, and ended up taking a 3000 point
 hint for "we have the circuit, please tell us the answer." In response,
 we got this.
@@ -1487,10 +1495,11 @@ are the resistance and current flowing through them respectively. By $$V = IR$$,
 the voltage drop across a resistor is equal to the area of the rectangle. All
 paths through the circuit must lose the same amount of voltage. Similarly,
 we can take the Klotski layout, and connect resistors in series or in parallel,
-based on whether those rectangles are part of the same path or separated.
+based on whether those rectangles are part of the same path or separated, and
+get a valid circuit.
 
-For each circuit problem, we need to create a circuit such that when we do the
-rectangle substitution, we get a recognizable image.
+For each circuit problem, we needed to create a circuit such that when we did the
+rectangle substitution, we got a recognizable image.
 
 There's ambiguity up to positioning of the resistors (note the layout of the
 Klotski doesn't quite match the circuit we solved with), which made IDing more
@@ -1519,11 +1528,10 @@ work out.
 ![Solved greek circuit](/public/pnku3-zhong/solved_greek_circuit.png)
 {: .centered }
 
-Understanding this idea was core to the rest of the round. For example, one
-puzzle specified that the current through every resistor needed to be identical.
-After some thought, we realized the circuit was secretly a pentomino tiling
-puzzle in disguise, and the author's notes confirmed that the circuit was
-essentially impossible until you realize this.
+Understanding this idea was core to the rest of the round. For example, after
+thinking about one circuit for a while, we realized it was secretly a pentomino
+tiling logic puzzle in disguise, and the author's notes confirmed that the
+circuit was essentially impossible until you realized this.
 
 Each solved circuit unlocked a resistor in the top-level metapuzzle. This was
 a straightforward circuit, albeit one only solvable with all subpuzzles solved.
@@ -1541,8 +1549,7 @@ was a work of art, what was the answer? We solved it as
 
 Composition in Red, Blue, and Yellow.
 
-\* \* \*
-{: .centered }
+## Floor 1, Continued
 
 Up until now, it was difficult to find *where* to apply the device to
 Science Museum puzzles, but the act of *actually doing so* was straightforward.
@@ -1581,26 +1588,32 @@ The puzzle is set up to require finding the globally optimal solution for
 transforming every clue. So even once we knew what Braille to construct, we
 needed to be careful of when we modified our device's buttons.
 
+## 驭蝶：我推的箱子 (Translation: Yu Die: the Box I Push).
+
 Progressing through the round eventually unlocked
-驭蝶：我推的箱子 (Translation: Yu Die: the Box I Push).
-I would describe this as "Endless Sokoban". The flavor text specified this
+驭蝶：我推的箱子, which I would describe as "Endless Sokoban".
+The flavor text specified this
 puzzle would be required to finish the round, so we started it early. Good
 thing we did.
 
-The puzzle was, essentially, an entire Sokoban variant puzzle game. The
+The puzzle was, essentially, an entire Sokoban variant puzzle game, embedded
+within the Science Museum. The
 game was split into 5 floors, each with around 15-20 puzzles, and the next
 floor unlocked after around 80% of the current floor was solved.
 
-![Sokoban 1](/public/pnku3-zhong/sokoban1.png)
-{: .centered }
-
-*A seemingly impossible level*
+![Sokoban level select](/public/pnku3-zhong/sokoban_level_select.png)
 {: .centered }
 
 Device buttons mapped to actions you could take aside from block pushing.
 For example, the "rotate
-90 degrees" button means "rotate all boxes you touch 90 degrees around
-yourself".
+90 degrees" button turned into "rotate all boxes you touch 90 degrees around
+yourself", which let you get boxes out of corners.
+
+![Sokoban 1](/public/pnku3-zhong/sokoban1.png)
+{: .centered }
+
+*An impossible level with standard Sokoban rules*
+{: .centered }
 
 ![Sokoban 2](/public/pnku3-zhong/sokoban2.png)
 {: .centered }
@@ -1611,8 +1624,9 @@ yourself".
 *The solution to unstick the box from the wall*
 {: .centered }
 
-I won't spoil it any further, but the game goes pretty crazy.
-There wasn't much filler - each series of levels was set up to introduce some
+I won't spoil it any further, especially because it's hard to describe an
+interactive in a blog post, but the game goes pretty crazy.
+There wasn't much filler - each level was set up to introduce some
 new mechanic or idea, and there were a lot of them. It started with "oh, I can rotate a
 box out of a dead-end corner, that's cute". It ended with "OKAY, FIRST I CLONE
 MYSELF INTO A BOX, THEN I PUSH MY CLONE INTO POSITION FOR A ROTATE-DUPLICATE
@@ -1623,8 +1637,10 @@ just Sokoban skill issuing, I don't know, but for a single puzzle within a
 larger puzzlehunt, it's insane how elaborate it was.
 
 The reward for the Sokoban puzzle was to unlock a clock on the museum map.
-However, we couldn't interact with it until we reached the 2nd floor of
-the museum, via other puzzles in the round.
+However, we couldn't interact with it until we reached it on the 2nd floor of
+the museum, via solving other puzzles in the round.
+
+## Floor 2
 
 As we neared the 2nd floor, we unlocked what we would call "the Y button",
 for lack of a better word.
@@ -1633,19 +1649,20 @@ for lack of a better word.
 {: .centered }
 
 The Y-button is the first of 4 small buttons on the right column. Clicking
-it would broadly change your next action to apply semantically. It's a bit
+it would change your next action to apply semantically. It's a bit
 hard to fully describe its effect, as the modifications were mostly based
 on vibes.
 The +1 button increases by 1, but a Y-modified +1 could change RED -> ORANGE,
 or MERCURY -> VENUS. The `>` button normally means create a copy towards
-the right, but a Y-modified copy instead multiplies the target by 2.
-In the puzzle above, the goal is to transform the 1 to a 42, and liberal use
-of Y-modified copy is needed.
+the right, but a Y-modified copy instead multiplies the target by 2. A
+Y-modifed left-right reverse became an inverter instead.
+In the puzzle above, the goal is to transform the 1 to a 42 with a limited
+number of +1 actions. Liberal use of Y-modified copy is needed.
 
 Y-modifiers also applied to button modifications. For example, applying
 the left-right reverse button to the copy-right button changes it to
 a copy-left button. But a Y-modified reverse changes it to a *half-right*
-button. Now a Y-modified half-right button can be used to *divide* targets
+button. Y-modifying that half-right button let us *divide* targets
 by 2 instead.
 
 Going to a specific puzzle example, here is one, 彩来踩去 (translation: Stepping all over the place)
@@ -1654,10 +1671,11 @@ Going to a specific puzzle example, here is one, 彩来踩去 (translation: Step
 {: .centered }
 
 The flavor text of the puzzle directed you to Undertale. In Undertale, there
-is a colored tile puzzle with a complicated set of rules. As given, the puzzle
+is a colored tile puzzle with a complicated set of rules. This is a reference
+to that puzzle, and as given the puzzle
 isn't solvable, but a Y-reverse can be used to invert things...such as the
 colors of the tiles. Given three inverts, there's a unique way to modify the
-puzzle to a solvable state.
+puzzle tiles to make it solvable.
 
 Then, a few puzzles later you unlock the same puzzle, with different device buttons
 
@@ -1712,7 +1730,7 @@ Another puzzle I liked was this crossword puzzle.
 ![Hexagon](/public/pnku3-zhong/hexagon.png)
 {: .centered }
 
-All clue directions are undefined, and you need
+All clue directions are unspecified, and you need
 to find the correct orientation of each clue to solve the puzzle.
 I handed this off to word puzzlers on our team, and when it came time to submit,
 the conversation went roughly like this.
@@ -1733,15 +1751,16 @@ This was further elaborated on in one of my favorite puzzles, 恒成立 (transla
 This is another fully interactive puzzle with no extraction. The only requirement is modifying
 the puzzle to the correct state. Each line clues a certain kind of math
 identity. For example, the 3rd is Oct 31 = Dec 25, or $$3\cdot 8 + 1 = 2\cdot 10 + 5$$.
-However, the flavortext roughly translates to
+The flavortext translates to
 
 > Walk along a tightrope of balance to the truth.
 
 In this puzzle, you can modify any numbers in any way, but after each step,
 every equality must stay equal. So for example, you could change the $$0 \cdot 0$$
 on the right side to $$2 \cdot 0$$ by incrementing twice, but now you can't
-change it to $$2 \cdot 1$$, since now $$3 \cdot 8 + 0 \neq 2 \cdot 1 + 24$$.
-For each, we needed to find the tightrope where every step stayed true.
+change it to $$2 \cdot 1$$, since $$3 \cdot 8 + 0 \neq 2 \cdot 1 + 24$$.
+For each equation, we needed to find the tightrope to the target identity,
+while keeping the equality valid each step.
 
 To aid
 in this, we had access to a new modifier button, the 2nd in the right column.
@@ -1762,7 +1781,7 @@ unlocked ages ago.
 ![Clock](/public/pnku3-zhong/clock.png)
 {: .centered }
 
-The forced answer, 寂静之日, translate to "Day of Silence". What to do?
+The clock indicates it's Monday, and the forced answer, 寂静之日, translate to "Day of Silence". What to do?
 I've included everything needed within this post, so if you want to, you can think
 for a bit.
 
@@ -1788,34 +1807,97 @@ Do you remember the visitor guidelines?
 > 1. The museum is open from 09:00 to 18:00 daily, Monday to Saturday. Please leave on time.
 
 With our device, we can change the clock to be Sunday, the day the museum
-closes! Doing so unlocks the secret basement of the Museum. In story, the
-museum does research into mist dissipation (puzzles) and a mysterious Jade
+closes! Doing so unlocks the secret basement of the Museum.
+
+## Floor -1
+
+In story, the basement is the sinister underbelley of the Science Museum.
+Here,
+museum researchers study mist dissipation (puzzles), and a mysterious Jade
 tablet.
 
 The basement was made of 4 puzzles and 1 capstone, and were broadly themed
 as a final exam on how well you understood the device. Each puzzle required
 rolling out the effect of applying 2 or more actions in a row, without getting
 to observe the intermediate output. They were also themed after the 4
-classical Chinese elements. Personally, my max "wtf" moment was the puzzle
-based on playing a 2048 clone, except the combinations were themed after
-stellar nucleosynthesis.
+classical Chinese elements. Here is the first one, 火 - 可怕的科学馆 (translation:
+Fire - The Horrifying Science Museum).
 
-ADD FIRE PUZZLE HERE.
+![Fire puzzle](/public/pnku3-zhong/firepuzzle_1.png)
+{: .centered }
+
+This puzzle was a choose-your-own-adventure, complete with "to do this, turn to
+page A. Otherwise, turn to page B". The gimmick is that you can only turn pages
+using the device. In this example, we can turn 2 into 16 by queueing up three
+2x actions.
+
+![Fire puzzle 2](/public/pnku3-zhong/firepuzzle_2.png)
+{: .centered }
+
+Proceeding along the routes in the book arrives at two endings.
+
+> 在一层的尽头，游客看到了一个告示：一层游览已结束，更多展品请去地下层欣赏。进入地下层仅需在入口处静待，什么也不需要做。
+
+Translation:
+> At the end of the first floor, visitors encounter a notice: the tour of the first
+> floor has concluded; please proceed to the underground level to view further exhibits.
+> To enter the underground level, simply wait at the entrance - no further action is requied.
+
+> 在二层的尽头，游客看到了一个告示：二层游览已结束，更多展品请去地下层欣赏。地下层的入口就在楼梯口处。
+
+Translation:
+> At the end of the second floor, visitors encounter a notice: the tour of the second
+> floor has concluded; please proceed to the underground level to view further exhibits. The entrace to the basement level is located right by the stairs.
+
+The trick here is that we can change a button's action to do nothing. There are
+a few ways to do this: double a reverse action to make it reverse-reverse,
+invert the +1 to a -1 then subtract 1 from the 2x button to make it a 1x button,
+double the rotate-90 degree button twice to a rotate-360 degree button. By
+creating a button that does nothing, we can wait in place on the page where we're
+next to the stairs.
+
+![Fire ending](/public/pnku3-zhong/fire_ending.png)
+{: .centered }
+
+Translation:
+
+> The visitor waited by the staircase until the museum closed. She noticed a door on the side of the stairs—one leading underground—swing open. The floor beneath her began to shift, carrying her down into the depths.
+>
+> Upon reaching the subterranean level, she realized there was no need for her to do anything; the exhibits on display revealed themselves automatically.
+>
+> She encountered a simulation of a hailstorm, a model of stellar evolution, and the fundamental building blocks of physics. Then, she came across a book—a record detailing every action she had taken since entering this daunting science museum.
+>
+> Finally, she beheld the source of all the power behind the four buttons: a vibrant, emerald-green stone slab. She drew her device, yet still, she took no action.
+>
+> The slab flipped over, revealing an inscription: "You have grasped the 'Taiyi' (the Primordial One) and proven your mettle. The ultimate answer is your own 'Capability'."
+
+The answer to the puzzle is CAPABILITY.
+
+I'm not sure exactly how this plays into the hunt story. The tablet here is a
+reference to the [Akashic records](https://en.wikipedia.org/wiki/Akashic_records),
+a hypothetical record of all events that have ever occurred. For hunt mechanics though,
+the three displays correspond exactly to the 3 other feeders of the round. One
+is based on a hailstorm, one is a 2048 clone whose combinations were themed
+after the fusion sequence of elements in stars, and the last was based around
+constructing physics equations character by character. Each requires a different
+trick of the device to solve.
 
 This culminates into the final capstone of the round, 四大皆空.
 There is no puzzle, because the puzzle is *the device itself*. The title,
 translating to "All four are empty", tells us we need to put the device
 into a state where it does nothing.
 
-We thought this meant we needed to make all 4 buttons blank. After a hint,
+We thought this meant we needed to make all 4 buttons blank (since by now,
+we'd learned a trick that let us delete buttons entirely). After a hint,
 we learned we instead needed to make all 4 buttons be the identity function.
-Even knowing this, it took us about an hour to figure out the final solution
+Even knowing this, even with the experience of using the device for the entire
+round, it took us about an hour to figure out the final solution
 path. The space of ways to use the device had grown just that big by now.
 
 For a round that had no official meta, the capstone was still quite fitting
 to the round. There was a nice progression from the device being a minor
 add-on to the puzzle, towards the device becoming the major part of each
-puzzle, until it was the puzzle itself. It was very satisfying to become
+puzzle, until the device became the puzzle itself. It was very satisfying to become
 increasingly adept at manipulating reality, and using that power to make
 it impossible to manipulate things anymore.
 
@@ -1851,11 +1933,13 @@ In each puzzle, at least 1 dashed section is extraneous to the puzzle. Here's a
 friendly example, 五子连珠 (translate: Five-in-a-row).
 
 ![Five in a row 0](/public/pnku3-zhong/five_in_a_row_0.webp)
-![Five in a row 1](/public/pnku3-zhong/five_in_a_row_1.webp)
+<p class="centered">
+<img style="max-width:50%;" src="/public/pnku3-zhong/five_in_a_row_1.webp" alt="Five in a row 1">
+</p>
 ![Five in a row 2](/public/pnku3-zhong/five_in_a_row_2.webp)
 
 Given the title, we were pretty sure the middle image would be used, since it had five red circles.
-On doing some clue solving on the last image, we found they could be solved to phrases that could be arranged into the given grid, 1 character per circle. The 5 red circles gave the answer. The puzzle could be solved entirely ignoring the first image, and we assumed they would beused for 地上 puzzles.
+On doing some clue solving on the last image, we found they could be solved to phrases that could be arranged into the given grid, 1 character per circle. The 5 red circles gave the answer. The puzzle could be solved entirely ignoring the first image.
 
 A meaner example would be 变形术引论 (translation: Introduction to Transfiguration).
 
@@ -1870,12 +1954,15 @@ characters with multiple pronunciations. 冠 can be pronounced like 观 (guān)
 or 贯 (guàn). We never figured out blue.
 
 We tried solving the rest, but failed to make anything work and moved to a
-different puzzle. The reason we failed was because *the given red example was
-supposed to be removed*. According to author's notes, the light hint for this
+different puzzle. The reason we failed was because *the given red example was fake,
+and supposed to be removed*. According to author's notes, the light hint for this
 is that as presented, both red and green were based on pronunciation, which
-would be a bit inelegant, although the core hint was that the red mechanic
-just doesn't work. I think this would have worked better if we'd figured out
-what blue was - we thought all 3 were pronunciation based. The true red mechanic
+would be a bit inelegant. The intended break-in is that the red mechanic just
+doesn't solve any other part of the puzzle.
+I think this would have worked better if we'd figured out
+what blue was - with that unknown, we thought all 3 were pronunciation based.=
+
+The true red mechanic
 needed to be derived from 0 examples, using Chinese language intuition to come
 up with a transform that worked for every pair of inputs. I'm not surprised
 we missed it.
@@ -1889,10 +1976,12 @@ Chinese knowledge spectrum. The first was 非对称谜题 (translation: Asymmetr
 The flavor text of this puzzle is
 
 > ——这些纸笔谜题的题面为什么都差一个字母就中心对称了？
+>
 > ——但是它们都已经唯一解了，这就足够了！
 
 Translation:
 > — Why are the problem statements for these paper-and-pencil puzzles all just one letter shy of being centrally symmetric?
+>
 > — But they already have unique solutions—and that’s enough!
 
 The idea of the puzzle is that each given puzzle is symmetric. However, they're
@@ -1913,7 +2002,7 @@ of punctuation and number of characters between marks, solvers were expected
 to fill in the text that was being referenced, then extract using the indicated
 numbers. We found this essentially impossible without Chinese cultural knowledge.
 I found it reminscent of [Extreme Anagrams](https://2022.galacticpuzzlehunt.com/puzzle/extreme-anagrams)
-from GPH 2022, where I imagine you just know the cultural reference or get stuck
+from GPH 2022, where I imagine you either know the cultural reference or get stuck
 forever.
 
 The last puzzle I meaningfully interacted with in this round was
@@ -1933,33 +2022,47 @@ is made entirely of extraction hints, and you must derive the answer without the
 content you'd extract from. Here's one example I worked on:
 
 > 上一步你会得到六个词语。对于每个词语，根据题意，你要进行如下判定：
->     第一个词语：其是一个生物吗？其是一个人吗？其是一个出生在1000年之前的人吗？其是中国古代历史里的人物吗？其是在《出师表》里出现过的人吗？
->     第二个词语：其是在《出师表》里出现过的人吗？其是中国古代历史里的人物吗？其是一个出生在1000年之前的人吗？其是一个人吗？其是一个生物吗？
->     第三个词语：同第一个词语的问题。
->     第四个词语：同第二个词语的问题。
->     第五个词语：同第二个词语的问题。
->     第六个词语：同第一个词语的问题。
->     回答完毕后，对每个词语的问题的回答，将“是”视作1，“否”视作0，以五位二进制提取，得到一个公司名。
+>
+> 第一个词语：其是一个生物吗？其是一个人吗？其是一个出生在1000年之前的人吗？其是中国古代历史里的人物吗？其是在《出师表》里出现过的人吗？
+>
+> 第二个词语：其是在《出师表》里出现过的人吗？其是中国古代历史里的人物吗？其是一个出生在1000年之前的人吗？其是一个人吗？其是一个生物吗？
+>
+> 第三个词语：同第一个词语的问题。
+>
+> 第四个词语：同第二个词语的问题。
+>
+> 第五个词语：同第二个词语的问题。
+>
+> 第六个词语：同第一个词语的问题。
+>
+> 回答完毕后，对每个词语的问题的回答，将“是”视作1，“否”视作0，以五位二进制提取，得到一个公司名。
 
 Translation:
 
 > In the previous section, you obtained 6 answers. For each answer, you must determine the answers to these questions.
+>
 > For answer 1:
 > 1. Is it living thing?
 > 2. Is it a person?
 > 3. Is it a person born over 1000 years ago?
 > 4. Are they a person from ancient Chinese history?
 > 5. Do they appear in Chu Shi Biao?
+>
 > For answer 2:
 > The same questions in reverse order.
+>
 > For answer 3:
 > Same questions as answer 1.
+>
 > For answer 4:
 > Same questions as answer 2.
+>
 > For answer 5:
 > Same questions as answer 2.
+>
 > For answer 6:
 > Same questions as answer 1.
+>
 > Treating "yes" as 1 and "no" as 0, extract using 5-bit binary to get a company name.
 
 We don't have the 6 answers, but it isn't required. The trick is realizing
@@ -2031,11 +2134,13 @@ both the 地下 and 地上 metas.
 {: .centered }
 
 *The 地下 meta*
+{: .centered }
 
 ![di shang meta](/public/pnku3-zhong/dishang_meta.png)
 {: .centered }
 
 *The 地上 meta*
+{: .centered }
 
 
 # Finale
