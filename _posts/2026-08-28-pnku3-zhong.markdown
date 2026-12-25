@@ -5,30 +5,34 @@ date:   2026-08-18 00:43:01 -0700
 ---
 
 I'm an ABC, meaning an American-born Chinese. On one hand, this is a technical
-label, for a Chinese person born in the US. But the full story is more
-complicated, with other identities and cultures attached. I'm not planning to
+label for a Chinese person born in the US. On the other hand, the term ABC is
+very overloaded with implications around identity and Asian-American culture
+compared to Asian culture.
+I'm not planning to
 get into it more, but I'd say that I am tangentially aware of the Chinese
 language and culture, but don't consider myself well-versed
-in it and have to use Google Translate for just about everything.
+in it, and have to use Google Translate for anything non-trivial.
 
 P&KU3 is the 3rd puzzlehunt run by alumni of Peking University (PKU), one of the top universities in China and the world. Like other puzzlehunts, there are puzzles
 where the instructions aren't directly given, and everything resolves to an
 answer. Unlike typical English puzzlehunts, most text will be in Chinese, and
 the answer could be too (although some English-only puzzles exist too).
 
-A few of us decided to try solving this hunt. Although no one was fully illiterate,
-the span of literacy went from 2nd grade level, to 2 fully literate people who
-were only available for the start of hunt.
-Although it obviously would have been helpful for all of us to be literate, it
+A few of us decided to try solving this hunt. We had 2 fully literate people who
+were available for the start of hunt, and then the rest of us were really, really,
+not literate. No one was *fully* illiterate, but it was a struggle.
+
+Obviously, it would have helped if all of us could read, but it actually
 wasn't totally necessary. It was kind of like solving GPH 2019, where the
 puzzles involved a conlang, except it's an actual language with existing translation
 and dictionary search tools. All puzzlehunts involve some level of research
-into unfamiliar subject matter, and usually we didn't get stuck on not knowing
-Chinese culture.
+into unfamiliar subject matter, so being illiterate only layered a level of
+difficulty. We were never hardstuck on not knowing Chinese culture.
 
-We did not finish, but we got far enough in to
-appreciate a lot of the construction. I would consider this hunt to be in the
-same ballpark of structure and polish as the Galactic and Teammate Hunts. There
+After working on P&KU 3 every evening for 2 weeks straight, we...did not finish.
+However, we got very close, and were far enough to
+appreciate a lot of the construction. This hunt to be in the
+same ballpark of structure, polish, and difficulty as the Galactic and Teammate Hunts. There
 were plenty of interesting turns, jokes, and hard, hard puzzles. This is our story.
 
 When relevant, I will translate Chinese into English. I apologize for any
@@ -38,20 +42,27 @@ Warning
 ----------------------------------------------
 
 Like most of my hunt writeups, this will freely spoil puzzles, but I will be describing their solve paths in much more detail than I normally would.
-This is because I suspect many readers won't give the hunt a chance at all, and
+This is because I suspect many readers won't experience the hunt otherwise, and
 it's a lot of Google Translate work to understand the hunt from its archive. For
-those people, I want to convey the hunt experience more accurately.
+those people, I want to convey the hunt solving process more accurately.
 
 That being said, for now the hunt website is postsolvable if you set up your
-own team, with its own tracked progress.
+own team, including all interactive components (and there are a lot of those).
 So if you have plans to post-solve the hunt, come back to this post
 afterwards. (You know who you are.)
 
 This draws heavily from the P&KU3 solution guide, which can be read [here](https://docs.qq.com/aio/DZWpSZ3Ztd1BydG1X?p=rsLC1cpf9vXUI7Hk4tPtty).
 
+This post does not link to the original puzzles, because there is no public
+link for them on the hunt site. They can be read from the P&KU 3 solution
+guide, but you'll need to be careful about spoilers, since a puzzle and its
+solution are on the same document tab.
 
-Prelude
-----------------------------------------------
+- Auto generated table of contents
+{:toc}
+
+
+# Prelude
 
 The full name of the hunt is Puzzle & Key Universe 3（中）, where 中 translates
 to "middle". This is because this in the 2nd hunt in a planned trilogy of puzzlehunts,
@@ -70,31 +81,42 @@ in 52 hours, 57 minutes, which makes it longer than even the harder-than-normal
 GPH 2025. Puzzles ranged from super short puzzles in the style of
 GPH 2024, to very long Mystery Hunt length puzzles, split across 6 rounds.
 
+## Chinese vs English Hunts
+
 Broadly, I'd say there were a few differences in P&KU3 compared to English hunts
 I've done.
 
 First, like English hunts, there are metapuzzles that represent
 the ending of a set of puzzles. Unlike English hunts, many of these metapuzzles
 did not use feeder puzzles as answers, instead treating them as summaries or
-capstones of their individual puzzles. They usually still felt thematically correct.
+capstones of their individual puzzles. They were often still thematically
+consistent. I've been told Chinese hunts place a higher importance on having
+good metas and metametas, allowing sacrifices in the feeders for that purpose,
+and I'd speculate that loosening requirements to use feeders is part of making
+those capstones easier to create.
 
 Second, puzzles in this hunt were significantly more pictographic.
 I think this is a downstream consequence of the Chinese language being logographic,
 where characters are made of one of more radicals arranged in different ways.
 While English carries information in what letters are in a word, Chinese carries
 information by what radicals are in a character *and* how they are spatially
-arranged. This means you can write a lot of puzzles based around those spatial
-relationships.
+arranged. This means you can write a lot of puzzles based around either those
+spatial relationships, or drawing the right image.
 
 ![Pictographic 1](/public/pnku3-zhong/chinese_extract1.png)
-{: .cnetered }
 
 ![Pictographic 2](/public/pnku3-zhong/chinese_extract2.png)
-{: .cnetered }
+
+To get around this, in addition to Google Translate, we used Chinese
+handwriting recognition tools, such as Pleco and [QHanZi](https://www.qhanzi.com/).
+One fun property of handwriting recognition tools is that they try to do error
+correction, and we could use that as a kind of nutrimatic over Chinese character
+strokes.
 
 Third, hinting was much more open. P&KU3 used a mixed of canned hints and freeform
-hints. Each minute, teams would earn 10 attention points (we started calling
-these hint points.) Each puzzle would include some canned hints of varying cost,
+hints. Each minute, teams would earn 10 attention points (which we always called
+hint points).
+Each puzzle would include canned hints of varying cost,
 that would only be revealed after enough time had passed. For some puzzles, these
 canned hints were sledgehammers. As an example, one puzzle in a later round was
 a Chinese dropquote. This puzzle was based on ideographic description characters,
@@ -106,35 +128,42 @@ description characters to assemble readable phrases.
 {: .centered }
 
 Each dropquote then needed to be interpreted
-in a cryptic-style way to get another character. The only one we solved was
+in a cryptic-style way to get another character. These riddles, also known as
+灯谜, have been around since the 2nd century CE (see [the Wikipedia](https://en.wikipedia.org/wiki/Chinese_riddles) page for more details).
+The only one we solved was
 左右共同插入受. Here's how it works.
 
-* "共同" means "common", and 左右 means "left-right". However, those are
-used as fodder. The actual parse of "左右共同" is "what is common between 左 and 右",
+* "共同" means "common", and 左右 means "left-right". However, the "left-right"
+is used as wordplay fodder.
+The actual parse of "左右共同" is "what is common between 左 and 右",
 which is 𠂇
-* "插入" means "insert". Adding this within 受 makes 爱, the answer (translation: love).
+* "插入" means "insert". Adding 𠂇 within 受 makes 爱, the answer (translation: love).
 
-There were 12 of these and we were not getting the rest. But! We have canned
+There were 12 of these and we were *not* getting the rest. But! We have canned
 hints, and the canned hints are friendly.
-One of the canned hints for the puzzle was "we don't want to do this, can we just have the answer?".
-This cost 6000 points (aka 600 minutes = 10 hours of hint time), and we ended up
-taking it. Not every puzzle was as drastic as this one with its hinting. It's
-more to convey what was in range of canned hints. In later rounds, there were
-expensive canned hints for round structure gimmicks
+One of the canned hints for the puzzle was "we don't want to do this puzzle,
+can we just have the answer?".
+This cost 6000 points (aka 600 minutes = 10 hours of hint time), and we took it.
+Not every puzzle was as drastic as this one with its hinting, but it conveys
+what's considered in range for canned hints.
+In later rounds, there were expensive canned hints that would explain the
+entire round gimmick for you too.
 
 As for the freeform hints, while the hunt was live, you could send a question
 to the hunt organizers. Like the Mystery Hunt system, there were infinite hints,
 but only 1 could be open at a time. Unlike the Mystery Hunt system, the hunt
 organizers would reply describing the response you'd get, then gate it behind
-spending more points. I'm not sure how custom the hint costs were, since we didn't
-use this feature much due to not wanting to write Chinese hints as much. My guess
-is that it was somewhat dynamic based on team progress, and was a way for them
-to give canned hints where even revealing the question you'd ask would be too
-much of a spoiler.
+a custom hint point price.
+I'm not sure how flexible the hint costs were, since we didn't
+use this feature much. (We felt bad about sending hints in English, and writing
+Chinese hints was more time consuming.)
+My guess
+is that it was somewhat dynamic based on team progress, and it was primarily
+a way for hunt organizers to give canned hints where even revealing the question
+you'd ask would be too much of a spoiler.
 
 
-Introduction
----------------------------------
+# Introduction
 
 The first puzzle came from the hunt's story. After a big introduction, the text
 ended with "submit PUZZLE & KEY UNIVERSE 3". If you do this, it's incorrect,
@@ -145,8 +174,7 @@ note that "all answers will be English, Chinese, or emoji", then are given
 the real answer to submit. This was a neat way to make sure every team learns
 the rules, even if they didn't read the FAQ.
 
-蛹 (Translation: Pupa)
-------------------------------------------
+# 蛹 (Translation: Pupa)
 
 The first round of the hunt was themed around the start of a butterfly's journey.
 Mechanically, this round was split into different regions, each with a weird
@@ -178,19 +206,20 @@ The overarching puzzle was to find the element <--> meta pairing that made every
 Keep in mind this is the first round! Things did not start chill. To finish the
 round, every meta needed to be solved, and the hardest (yet most interesting) one
 was the 占星术 subround. (Translation: Astrology.)
+The round was made of four puzzles, and the first break-in was to understand that
+each base puzzle had been chopped up and rearranged among the four puzzles. Here
+are two of the original puzzles, 一色 and 星夜.
 
 ![Puzzle one, 一色](/public/pnku3-zhong/yi_se.png)
 
 ![Puzzle two, stars](/public/pnku3-zhong/astrology2.png)
 
-The round was made of four puzzles, and the first break-in was to understand that
-each base puzzle had been chopped up and rearranged among the four puzzles.
 Taking the second puzzle 星夜 as an example, the top half is about phases of the
 moon. The
 Chinese character for moon is 月, and the word for new moon is 朔. So we can interpret
 the compressed dark moon as "right half of 朔 is 月". The lit up moon can be
-the full moon, 望. This is both consistent with the top-right being a 月, and
-the answer to the puzzle.
+the full moon, 望, since this is consistent with the top-right being a 月. The
+red ? indicates it's the answer to the puzzle.
 
 Meanwhile, the other puzzle is an English puzzle that needs to be assembled from
 the top-left of 一色 and bottom of 星夜.
@@ -199,13 +228,23 @@ the top-left of 一色 and bottom of 星夜.
 {: .centered }
 
 星 translates to STAR.
-After some time, we realized the cut-off character could be 艺, which translates to ART.
-Each is the set of black squares, so the answer is the translation of START, 始.
+After some time, we realized the cut-off character could be 艺, which translates to ART.Writing the English in the indicated black squares, the last line is START, and
+the answer is its Chinese translation 始.
 
 Except, neither 望 nor 始 solved the puzzle. The second key break-in is to realize that
-*the puzzles have been divided according to the character they solve to*. The
-answer submittable to Meta: 星夜 is the bottom half of 望 above the top-right
-corner of 始, or 丢.
+*the puzzles have been divided in a way matching the character they solve to*.
+Within Meta: 星夜, we have the top-right corner of the puzzle solving to 始, or
+厶. Meanwhile, the top-part of 星夜 corresponds to the bottom half of the
+original un-divided puzzle.
+
+![Full moon puzzle](/public/pnku3-zhong/full_moon.png)
+{: .centered }
+
+(Left: original puzzle. Right: presented puzzle.)
+{: .centered }
+
+Taking the bottom half of 望, and putting it above 厶, gives the submittable
+answer 丢.
 
 This also meant we couldn't submit any answers until we had identified and solved
 enough base puzzles. But once we knew what we were doing, we could use
@@ -225,8 +264,7 @@ leveraged structure in the Chinese language in a way that made
 it especially fitting for this hunt.
 
 
-镜湖 (Translation: Mirror Lake)
---------------------------
+# 镜湖 (Translation: Mirror Lake)
 
 This was the 2nd round of the hunt, unlocking after we'd made enough progress in 蛹.
 It was made of two subrounds, both based on the theme of mirroring.
@@ -240,8 +278,7 @@ Translation: "The titles of puzzles in this section reference card names from
 *Slay the Spire*. This is not relevant to solving P&KU3（中）"
 
 
-湖边小径 (Translation: Lakeside Path)
-------------------------------------------------------------------------
+## 湖边小径 (Translation: Lakeside Path)
 
 This round opened with many short puzzles. Here's the first one, 洞见 (translation: Insight).
 
@@ -309,8 +346,7 @@ on using starting wood to fill in a large graph of items in a way that took us
 found pretty funny in a round based on meta-maching 80 木s.
 
 
-湖心岛 (Translation: Island in the Lake's Center)
--------------------------------------------------------------------
+## 湖心岛 (Translation: Island in the Lake's Center)
 
 This was the 2nd subround of Mirror Lake, and our first reaction was "oh no". The round was made of 500 feeders. This round came with a note that all puzzles were named after Slay the Spire 2 cards, and again this was not relevant.
 
@@ -435,15 +471,14 @@ next unsolved puzzle, and ran the macro to solve a puzzle every 3 seconds.
 As for LLM usage, we used it a bunch, to do steps which we knew a fluent
 solver could do, but which would be unreasonable without fluency. A good
 example was finding phrases in a Chinese word search, where the only
-alternative would have been to Google an exponential numbre of phrases to
+alternative would have been to Google an exponential number of phrases to
 see if they had enough answer phrase energy. With the current state of LLMs,
 I think they may be too strong to allow entirely unhindered, but this hunt did
 help me appreciate the accessibility gains they provide if you aren't trying
 to have the LLM do 100% of the puzzle for you.
 
 
-布道谷 (Translation: Preacher Valley)
-----------------------------------------------------------------------
+# 布道谷 (Translation: Preacher Valley)
 
 This seemingly normal round was themed around a murder mystery. The story
 was that before Yu Die arrived, eighteen people had been murdered (corresponding
@@ -474,7 +509,7 @@ that would have fit into any English hunt if the flavor text were translated, an
 ■异常 (translation: ■ Anomaly), a set of minipuzzles where each color has been
 changed to a different one. There we had, uh, color blindness buff? The puzzle
 was made of multiple minipuzzles, and the puzzle-wide gimmick was that each
-color was incorrect, i.e. the purple clue needed to be blue for the puzzle eto
+color was incorrect, i.e. the purple clue needed to be blue for the puzzle to
 work. We accidentally broke in on the mechanic when someone thought the purple
 was blue, straight up.
 
@@ -496,7 +531,7 @@ So, taking an example, the Simplified character 面 means noodle. It's the
 simplification of 麵.
 Hypothetically, since 麵=面, we can substitute the 面 in the right half of 麵
 with another 麵.
-If we recur this infinitely, we end up with an infinite series of just the
+If we recurse this infinitely, we end up with an infinite series of just the
 left radical.
 
 ![mian example](/public/pnku3-zhong/mian_example.png)
@@ -541,7 +576,7 @@ for flags, etc.) So we were pretty confident we needed to decode something, but
 weren't sure what.
 
 Noticing that the edges of each box weren't smooth, we remembered that some
-puzzles in the round had parts ripped out of them, like 点寻.
+puzzles in the round had parts ripped out of them, like 点寻 (Point Search).
 
 ![Point Search](/public/pnku3-zhong/point_search.webp)
 {: .centered }
@@ -663,8 +698,7 @@ big set of puzzle feeder constraints. I'm unsure how much was done forward and
 how much was done backward, but it was cool either way.
 
 
-空悬蛛网 (Translation: Hanging Spider Web)
--------------------------------------------------------------
+# 空悬蛛网 (Translation: Hanging Spider Web)
 
 In my mind, this round and the next one were the highlights of P&KU 3, and were
 a big reason I wanted to write this post.
@@ -681,6 +715,8 @@ I would add that often, the answer is a little ambiguous, and it's totally norma
 to require multiple guesses to solve a puzzle. Correspondingly, answer timeouts
 in this round were capped at 1 minute. But to avoid full spamming, answer timeouts
 were global - a wrong answer locked the entire Web *round* for 1 minute.
+
+## 规则介绍 (Translation: Rules Overview)
 
 Here is the first puzzle of the round, describing the rules.
 
@@ -703,12 +739,14 @@ Translation:
 >
 > Enjoy the game.
 
-The 176 puzzles in Hanging Spider Web were split into
-multiple themed rounds. Each round was made of single a-ha puzzles that referenced
-each other, usually in circular ways, and the next round would unlock after solving
-around 80% of the puzzles in the current round.
+## 妄想着躲避雾散的人们 (Translation: People Deluding Themselves That They Can Escape the Dissipating Fog)
 
-To give a concrete example, here is the first puzzle, labeled 甲.
+The 176 puzzles in Hanging Spider Web were split into
+12 themed rounds. This round was *big*. Each puzzle was a single a-ha puzzle,
+often referencing other puzzles in circular ways, and each round would unlock
+after solving around 80% of the puzzles in the previous one.
+
+To give a concrete example of a puzzle, here is the first one, labeled 甲.
 
 ![Web puzzle 1](/public/pnku3-zhong/web1.png)
 {: .centered }
@@ -735,8 +773,8 @@ Now to come clean about our *actual* solve. We didn't solve 己 forward. Instead
 it was clear to us that we wanted 己 to solve to 可 to form the
 phrase 可以 (translation: can). This let us backsolve 己.
 
-This kind of solving was directly incentivized and encouraged by the round
-structure. All of Hanging Spider Web had a common 1 minute timeout on wrong guesses, but
+**This kind of solving was directly incentivized and encouraged by the round
+structure.** All of Hanging Spider Web had a common 1 minute timeout on wrong guesses, but
 otherwise there was no guess limit or escalating guess timeout. So, we were free to try all the backsolves we wanted, as long as we were okay waiting 1 minute between
 attempts.
 
@@ -749,29 +787,58 @@ names of days showed up in multiple other puzzles in the round. This gave the
 round a mix of small a-has (how to solve individual puzzles), and larger a-has
 (how the overall round was themed).
 
+## 用结网躲避雾散的人们 (Translation: People Who Weave Nets to Escape the Dissipating Fog)
+
 As we advanced deeper into the Web, the way prior puzzles were used got more
 complex. Starting in the second set, boxes could rotate and start including
-deliberate ambiguity. For example, the 2nd round had puzzles numbered 1, 2, 3,
+deliberate ambiguity. Puzzles in the 2nd round where numbered 1, 2, 3,
 and so on. In the font used, each number was written like a seven-segment display,
-except for 6. Here's puzzle 5 to show what I mean.
+except for the digit 6. Here's puzzle 5 to show what I mean.
 
 ![Web puzzle 5](/public/pnku3-zhong/web_5.png)
 {: .centered }
 
 We've got a rotated 1. We've got some overlapping boxes. We've got 2 in a box,
-but what if it's a reflected 5? At least we know the 6 is right side up, because
-the curves means it can't be an upside-down seven-segment 9. As for the middle
-overlapping boxes, our break-in on the puzzle was on realizing they weren't
-two overlapping 3s, they were two overlapping 2s, and we should have been using
-puzzle 2's answer.
-Later on, we'd unlock a round of puzzles based on the Chinese numbers 一，二，三，四, ..., and that made any single line in a box either a rotated 1 or 一, depending
-on what the puzzle needed.
+but what if it's a reflected 5? For the middle
+overlapping boxes, we thought they were two overlapping 3s, and our break-in on
+the puzzle was on realizing they were two overlapping 2s, and we should have
+been using puzzle 2's answer.
 
-There were many gimmicks, which I won't cover exhaustively, but here are some
-personal favorites. First was the emoji round. These puzzles were numbered
+## 用混乱躲避雾散的人们 (Translation: People Who Use Chaos to Evade the Dissipating Fog)
+
+This round's puzzles were labeled based on the Chinese numbers 一，二，三，四, ..., and
+so on. This had the unfortunate side effect of making any single line in a box
+either a rotated 1 or 一, depending on what the puzzle needed.
+
+For this subround, the intended break-in on the theme was in puzzle 八 (eight).
+
+![Puzzle 8](/public/pnku3-zhong/puzzle8.webp)
+{: .centered }
+
+This is a periodic table. Referring to the Chinese names of element groups,
+we IDed that red were alkali metals (碱金属), and orange were alkaline earth metals (碱土金属), named identically aside from an inserted 土. The blue boxes correspond
+to nonmetals, which translates to 非金属. The answer is 非.
+
+Through this puzzle, we learned almost all metal elements in Chinese have
+金 as their left radical.
+
+![Periodic Table](/public/pnku3-zhong/periodic_table.png)
+{: .centered }
+
+The remaining puzzles in the round used this heavily. For example, drawing
+an equivalence between "lithium" (鋰) and "inside" (里), since the two only
+differed in 金 radical.
+
+## 用艺术躲避雾散的人们 (Translation: People Who Use Art to Escape the Dissipating Fog)
+
+I won't cover the gimmick of every subround of Hanging Spider Web, but this was
+one of my personal favorites.
+Each puzzles was numbered
 1️⃣, 2️⃣, 3️⃣, and the
 puzzle instructions said every puzzle in the round had an emoji as an
-answer, using the Apple rendering of emoji if sources differed. And this was
+answer, using the Apple rendering of emoji if sources differed.
+
+That detail was
 *really* important. Below is puzzle 8️⃣.
 
 ![Web puzzle emoji 8](/public/pnku3-zhong/web_emoji8.webp)
@@ -789,7 +856,11 @@ Here's puzzle 4️⃣8️⃣ .
 This translates to
 "the answer
 is the answer to puzzle 4️⃣8️⃣."
-Furthermore, 4️⃣8️⃣ appeared in no other puzzle, so this was all the information
+The intention is that this puzzle can only be backsolved.
+Furthermore, 4️⃣8️⃣ 
+*only* appeared in puzzle
+8️⃣,
+so this was all the information
 we were going to get.
 That's fine, since obviously it's going to solve to an infinity symbol that
 rotates to an 8, and
@@ -798,11 +869,11 @@ rotates to an 8, and
 
 Uh, what?
 
-Eventually, we figured it out. The trick is that the given 3 and 4 were purple.
+It took us a few minutes, but we figured it out. The trick is that the given 3 and 4 were purple.
 Our answer to 
 4️⃣8️⃣
 also needed to be purple.
-Looking at emojis with purple backgrounds, the emoji we actually wanted was
+Looking at emojis with purple backgrounds, the emoji we actually wanted was the Cancer symbol
 ♋, which rotates to 69 (nice). Converting this to letters in the magic
 square gave CD, or 💿.
 
@@ -818,9 +889,11 @@ but how?
 ![Web puzzle emoji solution](/public/pnku3-zhong/emoji_solution.jpeg)
 {: .centered }
 
-That's how. The answer was 🍺.
+That's how. Using the [Japanese "Here" button emoji](https://emojipedia.org/japanese-here-button), the answer was 🍺.
 
-In later rounds, puzzles started using boxes in increasingly cursed ways. To quote
+## 用孤立躲避雾散的人们 (Translation: People Who Use Isolation To Avoid the Moment the Fog Clears)
+
+Starting from this rounds, puzzles started using boxes in increasingly cursed ways. To quote
 the authors,
 
 > 直到前一章都是比较“正统”的章节，而本章开始则是比较“邪道”的章节，充满了各种诡计。
@@ -836,31 +909,49 @@ This trickery began with iterated boxes.
 
 We substitute the 4 in a box to its answer, -. That - is still in a box, and
 needs to be substituted again with the answer to
-puzzle 一. That puzzle solved to U, while the answer of the answer to v was V.
+puzzle 一. Puzzle 一 had answer U, while the answer of the answer to v was V.
 When translated, this gives "U -> 21, V -> 22, g -> ?", so the answer is 7
 (or rather, 七).
 
-This further escalated to puzzles like "the answer to puzzle シ is シ in 200 boxes".
+I heard you like boxes? How about 200 boxes?
 
 ![Web 200 boxes](/public/pnku3-zhong/web_200box.webp)
 {: .centered }
 
-Or puzzle ケ, where the boxes were no longer square.
+This was puzzle シ, and we guessed it would just solve to itself, シ. It
+did, but you can actually logically prove this from the rules.
+
+> * The area comprises 176 puzzles in total, each bearing a unique identification number
+> * Puzzles with different ID numbers have different answers.
+> * For any given puzzle, there is never more than one valid answer.
+
+If we imagine a graph from puzzle ID to puzzle answer, the answer to シ must be
+part of a cycle among all puzzle IDs in web. If it were not a cycle, then there
+must be 200 unique answers to puzzles, but we are told the round is only made
+of 176 puzzles. Once we know it's a cycle, we can further prove that following
+edges 200 times must end back at シ. If it did not, then for whatever puzzle
+X we ended up at, both puzzle X and puzzle シ would have the same answer, breaking
+the 2nd rule.
+
+Was 200 boxes too many boxes. Here, have puzzle ケ, where the box is squished.
 
 ![Web yes](/public/pnku3-zhong/web_yes.webp)
 {: .centered }
 
-The answer to this was 是, to form the left radical of 题, and give
+The answer to this was 是, to form the left radical of 题. It translates to
 "the answer to this puzzle is 'is'".
 
-This then went even further with puzzles where you were supposed to keep boxes
-rather than convert them, or substituting answer would form their *own* boxes.
+## 用简约躲避雾散的人们 (Translation: People Who Seek Refuge From the Dissipating Fog Through Simplicity)
+
+In this round, every puzzle's ID was just a color. It was also very, very cursed.
+We were now solving puzzles where you were supposed to keep boxes in the puzzle.
+or a substituted answer would form their *own* boxes.
 Here is one I felt very proud of when I solved it while half asleep at 1 AM.
 
 ![Web cursed](/public/pnku3-zhong/web_cursed.webp)
 {: .centered }
 
-By this point of Web, we'd unlocked a round whose IDs were different colors. This puzzle relied on two
+This puzzle relied on two
 answers, the light blue answer and light green answer. Unfortunately, both of
 those puzzles just said "the answer to this puzzle is itself", and once again
 this was the only puzzle that provided any constraining information.
@@ -869,8 +960,7 @@ On some Google searching, we learned that 贞观 is the era name of [Taizong](ht
 2nd emperor of the Tang dynasty. His name in Chinese is 唐太宗. Treating the
 vertical lines as equal signs, the answer was an X such that 唐X宗 was the name of an emperor.
 There are only so many emperors of the Tang dynasty to choose from, so with
-this info we were able to
-confirm the answer was 玄, for 唐玄宗.
+this info we were able to try all options and confirm the answer was 玄, for 唐玄宗.
 
 唐玄宗 had 3 era names: 先天, 开元, and 天宝. The boxes on the left had to resolve
 to one of them.
@@ -881,10 +971,10 @@ was tantalizing close to 开元. So here's how the logic works.
 
 * 开口 is the answer to puzzle xv. The image has light blue within 2 boxes, with
 the larger box as the outer one. If light blue solved to "xv", then the inner box would
-convert it to xv, and the 2nd box would convert xv to 开口. We submitted this
-and it was correct.
-* The right hand half is "light green in 2 boxes". The 口 in 开口 is now *another
-box*, which makes it "light green in 3 boxes" instead. We want an answer such that "light green, 3 boxes" = 元. We had 元 as the answer to puzzle 11, which is rendered as ||. This looks like the pause icon ||, which was the answer
+convert it to xv, and the larger outer box would convert xv to 开口. We submitted this
+backsolve to light blue and it was correct.
+* With that converted, the right hand half is "light green in 2 boxes". The 口 in 开口 is now *another
+box*, which makes it "light green in 3 boxes" instead. We want an answer such that "light green, 3 boxes" = 元. We had 元 as the answer to puzzle 11, which was rendered as ||. This looks like the pause icon ||, which was the answer
 to puzzle vii. So light green's answer is vii.
 
 ![Web cursed solution](/public/pnku3-zhong/web_cursed_solution.png)
@@ -897,7 +987,9 @@ It felt a bit like the Tetris effect, or The Witness, where I started seeing
 boxes everywhere, and each realization of how to introduce new boxes unlocked
 even more complicated deductions.
 
-I'll close with describing the length endgame of the round. Here is the 176th
+## 最终谜题？(Translation: The Final Puzzle?)
+
+I'll close with describing the lengthy endgame of the round. Here is the 176th
 puzzle of Hanging Spider Web.
 
 ![Web final](/public/pnku3-zhong/web_final.webp)
@@ -917,23 +1009,23 @@ the real puzzle is.
 
 Here we bring in "the lavender conspiracy". Earlier, I mentioned there was a
 round where every puzzle's title was a color, such as "light blue" and "green"
-in the 开口 example. Well, during that solve, I remembered that the rules text
+in the 开口 example. Well, during that round, I remembered that the rules text
 was given in a colored box.
 
 ![Web rules](/public/pnku3-zhong/web_rules.png)
 {: .centered }
 
-I mentioned that I was worried that this would become puzzle relevant later,
-especially when we unlocked a lavendar puzzle later.
+I mentioned that I was worried that this would become puzzle relevant,
+especially when we unlocked a lavender puzzle later in that round.
 
-![Web lavendar](/public/pnku3-zhong/web_lavendar.png)
+![Web lavender](/public/pnku3-zhong/web_lavendar.png)
 {: .centered }
 
-Time to put two and two together. The lavendar puzzle worked like a word search.
+Time to put two and two together. The lavender puzzle worked like a word search.
 The answer to puzzle xvii was 垂直, and the answer to puzzle xv was 开口. Within
 the grid, characters 之 and 间 appear between the two characters.
 
-![Web lavendar 2](/public/pnku3-zhong/web_lavendar_2.png)
+![Web lavender 2](/public/pnku3-zhong/web_lavendar_2.png)
 {: .centered }
 
 So we apply the same logic to the last one, puzzle 庚. This was the Japanese
@@ -949,7 +1041,7 @@ that the line crosses.
 ![Web rules vert](/public/pnku3-zhong/web_rules_vert.png)
 
 The text is worded such that usually, the removed characters are filler words,
-the equivalent of "of" or "this" in English, and the resulting sentences still
+the equivalent of "of" or "this" in English. The resulting sentences still
 have the same meaning. The exception is the 3rd bullet point, where 不 in 不可能
 is crossed out. This changes that line from
 
@@ -967,7 +1059,7 @@ submit 是 to the last puzzle to answer it with yes. Although this was on the
 right track, there wasn't a great way to reinterpret ケ to give a different
 answer, and we ended up needing a hint for which puzzle to look at instead.
 
-The hint told us to look at a puzzle in the last round of Web. There was one
+The hint told us to look at a puzzle in the previous round of Web. There was one
 that featured a cycle of 7, that solved to REDO. The hint said we should
 treat this as an instruction, to find an alternate solution to another puzzle
 featuring a cycle of 7.
@@ -990,8 +1082,8 @@ we got the following cycle.
 
 and going backward,
 
-* puzzle 五 -> answer 6
 * puzzle 6 -> answer 日 (or 8)
+* puzzle 五 -> answer 6
 
 So, the cycle's currently broken. However, if we could find a way
 to *change* 离's answer to 五, we could close the loop and get the desired
@@ -1000,30 +1092,35 @@ cycle. Now's a good time to explain how 离 worked.
 <img style="max-width: 45%" src="/public/pnku3-zhong/web_pair1.png">
 <img style="max-width: 45%" src="/public/pnku3-zhong/web_pair2.png">
 
-Puzzle 离 was paired with puzzle 坎, and the round requires submitting both
-halves of the pair at once.
+This was part of the 用配对躲避雾散的人们 round, which translate to "People Who
+Use Pairing to Avoid the Dissipating Fog."
+
+Puzzle 离 was paired with puzzle 坎, and in this round, both halves of a pair
+must be submitted simulatenously.
 In particular, this stopped us from backsolving 离 with
-五. The clever pairing trick forced us to forward solve enough
+五. This clever pairing trick forced us to forward solve enough
 to find the alternate answer to 坎 which was consistent with 离 -> 五.
 
-Let me explain how this pair worked. The character in the top right
+The character in the top right
 is Tiara Basori from the Japanese light novel series *Too Many Losing Heroines!*
 Her name is translated as 天爱星. Noting the 爱 in common, each left-side
 character X converts to 天X星 on the right.
 If we search the next example, 天闲星, we discover this is *not* a weeb puzzle.
 It's actually
-a puzzle about Water Margin (水浒传), one of the Chinese classics. In Water Margin,
+a puzzle about Water Margin (水浒传), considered one of the great classical Chinese
+novels. In Water Margin,
 36 of the characters are known as the 36 Heavenly Spirits. Each is related
-to a star and has a real name. Taking the 3rd row as an example, puzzle
-16 solved to 正, which makes the left side character 罡. Then, 天罡星
-(the Strength Star) in Water Margin is known as 卢俊义, with 义 matching the
+to a star and has a real name. Taking the 3rd row of puzzle 离 as an example,
+substituting puzzle 16's answer of 正 gives left side character 罡. The Strength
+Star (天罡星)
+in Water Margin is known as 卢俊义, with 义 matching the
 right side.
 
 In the original forward solve of the puzzle, having 2 boxes around 坎
 constrains it to be an answer to a previous puzzle. (Since 坎 -> ? by the
 1st box, it's required that ? -> some prior answer by the 2nd box.) The three boxes
 on the right constrain the Water Margin name to be 3 characters long.
-This left four options:
+This left these options:
 
 * 天罡星 -> 卢俊义
 * 天闲星 -> 公孙胜
@@ -1034,20 +1131,27 @@ This left four options:
 * 天败星 -> 阮小七
 
 Among this set, the only middle character which was a prior puzzle answer
-was 威, which was the answer to ウ. So we solved the pair as
+was 威, the answer to ウ. So we solved the pair as
 坎 -> ウ and 离 -> 灼.
 
 Now in this 2nd solve of the puzzle, we know we must make
-离 -> 五 work, which means making 坎 solve to some X such that (boxed X) = 罪.
-But how? We'd literally done the check the first time, that 威 was the only option.
+离 -> 五 work. In the list above, this forces 天罪星 -> 阮小五,
+which means making 坎 solve to some X such that (boxed X) = 罪.
+But how? We'd literally checked all options the first time, and found
+威 was the only option.
 
-This was a classic tale of trying for real, now that we knew a solution was
-possible. And cleverly, the hint is embedded in the puzzle itself. Recall
-the 3rd row, where puzzle 16 solved to 正, forming 罡 when placed under the
-四 radical. The a-ha is that 罪 is made of 四 and 非, both of which were prior
-puzzle answers!
+This was a classic tale of only trying for real after knowing a solution was
+possible. And cleverly, the hint is embedded in the puzzle itself. In the
+forward solve of the 离/坎 pair, we'd substituted 16 to 正, forming 罡 when placed under the given
+四 in the puzzle.
 
-Puzzle ツ solved to 四, and puzzle 八 solved to 非. Now let's apply some box
+![Web reminder](/public/pnku3-zhong/web_reminder.png)
+{: .centered }
+
+The a-ha is that 罪 is made of 四 and 非, both of which were prior
+puzzle answers! Puzzle ツ (not to be confused with シ) solved to 四, and puzzle 八 solved to 非.
+
+Now let's apply some box
 trickery, and imagine 坎's answer also gives a line that lets us cut the box in half.
 Combine all this together, and you get something that looks like 兴.
 
@@ -1058,10 +1162,10 @@ This lets us finish the pair,
 puzzle 离 -> answer 五 and puzzle 坎 -> answer 兴.
 
 Now using our cycle of puzzles (starting from puzzle 8 = 日), the updated answer
-is 6甲, which was normalized to 六甲. Propagating backwards, we can now get an
-alternate solution to the lavendar puzzle.
+to 庚 is 6甲, which was normalized to 六甲. Propagating backwards, we can now get an
+alternate solution to the lavender puzzle.
 
-![Lavendar last](/public/pnku3-zhong/lavendar_last.png)
+![Lavender last](/public/pnku3-zhong/lavendar_last.png)
 {: .centered }
 
 Our new solution is 三. When overlaid,
@@ -1099,7 +1203,7 @@ tricks with boxes, and the idea of cycles of 7 is repeated multiple times.
 Once you go back to the rules text, and hit the "puzzles have more than one
 answer moment", you're then funneled into a puzzle where you know the backsolve,
 but aren't allowed to backsolve without another forward solve. And finally, the
-answer that cascades out of the alternate answer *modifies the lavendar puzzle
+answer that cascades out of the alternate answer *modifies the lavender puzzle
 that sent you on this journey in the first place*. It felt like we had taken
 an entire Hero's Journey, returning with our gift from the goddess (the power of
 三) to escape this interconnected web forever.
@@ -1115,8 +1219,7 @@ agree.
 However, our solve experience was not done yet. We still had two more rounds
 to do.
 
-私立科学馆 (Translation: Private Science Museum)
------------------------------------------------------------
+# 私立科学馆 (Translation: Private Science Museum)
 
 I mentioned that I thought Web was one of the highlight rounds. This was the other.
 That may be because it was dense with interactives and I spent the most time on
@@ -1517,7 +1620,7 @@ TO BREAK THE LONG BOX IN HALF, THEN I CAN PUSH ONE HALF DOWN TO START A BRIDGE-"
 There are levels in it I'm still not sure how to beat despite putting
 in what I'd guess is about 8-10 hours of time into the game. Maybe I am
 just Sokoban skill issuing, I don't know, but for a single puzzle within a
-larger puzzlehunt, there's no reason it had to go this hard.
+larger puzzlehunt, it's insane how elaborate it was.
 
 The reward for the Sokoban puzzle was to unlock a clock on the museum map.
 However, we couldn't interact with it until we reached the 2nd floor of
@@ -1697,6 +1800,8 @@ classical Chinese elements. Personally, my max "wtf" moment was the puzzle
 based on playing a 2048 clone, except the combinations were themed after
 stellar nucleosynthesis.
 
+ADD FIRE PUZZLE HERE.
+
 This culminates into the final capstone of the round, 四大皆空.
 There is no puzzle, because the puzzle is *the device itself*. The title,
 translating to "All four are empty", tells us we need to put the device
@@ -1718,8 +1823,7 @@ it impossible to manipulate things anymore.
 {: .centered }
 
 
-岩心新城一期 (Translation: Yanxin New Town Phase I)
-------------------------------
+# 岩心新城一期 (Translation: Yanxin New Town Phase I)
 
 Unfortunately, I will have much less to say about the rest of hunt.
 Our solving had extended through the workweek into next weekend, and ran up
@@ -1933,8 +2037,8 @@ both the 地下 and 地上 metas.
 
 *The 地上 meta*
 
-Finale
-------------------------------------------------------------
+
+# Finale
 
 Finishing all rounds unlocked the extended endgame for the hunt.
 
@@ -1994,8 +2098,7 @@ Using the power of the butterfly effect, Yu Die flaps her wings...and changes
 the entire hunt.
 
 
-Finale 2
-------------------------------------
+## Finale 2
 
 The Butterfly Effect unlocked *three more rounds*. Or, to be specific, it unlocked
 *alternate versions* of three existing rounds: Pupa,
@@ -2053,8 +2156,7 @@ Translation:
 > way to alter the course of everything?
 
 
-True Ending
-------------------------------------
+## True Ending
 
 There is one more butterfly effect to try: the addition of another pre-meta,
 Pre-meta 4.
@@ -2133,8 +2235,7 @@ Translation:
 The full resolution will come in P&KU3 (下).
 
 
-Thoughts
------------------------------------------------------------
+# Thoughts
 
 This hunt was much, much bigger than I expected it to be.
 P&KU3 (上) was around 40 puzzles. P&KU3 (中) was more like 100-200 puzzles,
@@ -2172,3 +2273,7 @@ I am not sure P&KU3 (下) is coming anytime soon, given how long P&KU3（中）t
 to construct,
 but it's safe to say that I am invested in seeing where it goes. Can enough
 illiterate Chinese eventually solve a Chinese puzzlehunt? We will see.
+
+# Thanks
+
+Annie CHECK, Patrick, Diyang, Mona
