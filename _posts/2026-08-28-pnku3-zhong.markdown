@@ -1879,10 +1879,10 @@ a hypothetical record of all events that have ever occurred. For hunt mechanics 
 the three displays correspond exactly to the 3 other feeders of the round. One
 is based on a hailstorm, one is a 2048 clone whose combinations were themed
 after the fusion sequence of elements in stars, and the last was based around
-constructing physics equations character by character. Each requires a different
-trick of the device to solve.
+constructing physics equations character by character.
 
-This culminates into the final capstone of the round, 四大皆空.
+Each of these feeders teaches a different trick you can do with the device,
+culminating into the final capstone of the round, 四大皆空.
 There is no puzzle, because the puzzle is *the device itself*. The title,
 translating to "All four are empty", tells us we need to put the device
 into a state where it does nothing.
@@ -1939,7 +1939,7 @@ friendly example, 五子连珠 (translate: Five-in-a-row).
 ![Five in a row 2](/public/pnku3-zhong/five_in_a_row_2.webp)
 
 Given the title, we were pretty sure the middle image would be used, since it had five red circles.
-On doing some clue solving on the last image, we found they could be solved to phrases that could be arranged into the given grid, 1 character per circle. The 5 red circles gave the answer. The puzzle could be solved entirely ignoring the first image.
+After solving the clues in the last image, we found they could be solved to phrases that could be arranged into the given grid, 1 character per circle. The 5 red circles gave the answer. The puzzle could be solved entirely ignoring the first image.
 
 A meaner example would be 变形术引论 (translation: Introduction to Transfiguration).
 
@@ -1960,7 +1960,7 @@ is that as presented, both red and green were based on pronunciation, which
 would be a bit inelegant. The intended break-in is that the red mechanic just
 doesn't solve any other part of the puzzle.
 I think this would have worked better if we'd figured out
-what blue was - with that unknown, we thought all 3 were pronunciation based.=
+what blue was - with that unknown, we thought all 3 were pronunciation based.
 
 The true red mechanic
 needed to be derived from 0 examples, using Chinese language intuition to come
@@ -2122,13 +2122,13 @@ leave only one valid answer.
 At this point, my direct work with hunt ended, but the few people still working
 on the hunt decided to go into full hint buying mode. We had saved up hint points
 with the philosophy of "we're bottlenecked by work, not a-has, and want to see
-the puzzles". With an ending so close in sight, they decided to go full rush.
+the puzzles". With an ending so close in sight, they decided to go full rush mode.
 They took a 10000 point round structure hint, which told us that every
 地上 puzzle was made of the extra parts of two 地下 puzzles. They took 3000 point
 hints in every 地下 puzzle, which gave exactly which sections should be deleted
-from each. They took hints on what the pairs were for 地上. None of this trivialized
+from each. They took hints on how to pair 地下 puzzles for each 地上 puzzle, None of this trivialized
 the solves, but it made it much faster. At speed, they were able to unlock and solve
-both the 地下 and 地上 metas.
+the 地下 and 地上 metas, which both used minimal shells.
 
 ![di xia meta](/public/pnku3-zhong/dixia_meta.png)
 {: .centered }
@@ -2168,12 +2168,14 @@ achievements had puzzle content!
 The achievements needed to solve the meta were story based ones tied to round
 completion, to guarantee you had them. The three pre-metas were red, blue, and
 green, and their answers could be written on the achievement wheel, 1 per space.
+This associated a letter to each achievement.
 
-You could associate a letter to each achivement
-from the 3 pre-meta answers, then associate a Chinese character to each
-achievement based on the achievement icon. (The heart giving 心, the 1 giving 一, and
-so on.) When combined with other information given by the meta, this gave
-the final answer, BATTLE FOR LIFE.
+The key a-ha was that each achievement icon could be associated to a Chinese
+character.
+The heart giving 心, the 1 giving 一, and
+so on. The rest of the meta's shell solves to specific Chinese characters, and
+when cross referenced with the character <-> letter mapping from the achievement
+wheel, this gives the final answer, BATTLE FOR LIFE.
 
 This gave Ending 1 of the hunt. This
 is the bad ending. I'm not sure of the translation, but I believe in this ending,
@@ -2203,7 +2205,7 @@ Using the power of the butterfly effect, Yu Die flaps her wings...and changes
 the entire hunt.
 
 
-## Finale 2
+# 🦋Finale🦋
 
 The Butterfly Effect unlocked *three more rounds*. Or, to be specific, it unlocked
 *alternate versions* of three existing rounds: Pupa,
@@ -2212,11 +2214,15 @@ could evolve into larger changes.
 
 In the Pupa round, one puzzle is *added* to two subrounds.
 To emphasize, the original puzzles are left identical to how they were before.
-However, their answers could now be entirely different, as the new puzzle cascades
+However, their answers could now be entirely different, as the added puzzle cascades
 constraints into the originals. For example, there was the catch-22 subround,
-where 4 metas took each other meta as a feeder. Now it had 5 metas.
+where 4 metas took each other meta as a feeder. Now it had 5 metas, which caused
+all the other answers to change.
 
 ![New meta](/public/pnku3-zhong/new_meta.png)
+{: .centered }
+
+*The added 5th meta*
 {: .centered }
 
 In the Preacher's Valley round, one puzzle is *removed* from the round, and
@@ -2235,13 +2241,16 @@ I think this is conceptually just a really neat idea, to set up this
 thematically relevant endgame
 structure reveal across the entire hunt. With the caveat that it does need to
 play a little loose to make everything work, it's a nice payoff for all the
-accumulated weirdness during the forward solve of hunt. Unfortunately, it did extend
-endgame a lot, and our team ran out of time in the middle of the resolving.
+accumulated weirdness during the forward solve of hunt.
+Unfortunately, it did extend
+endgame a lot. Our team ran out of time near the end of this re-solving.
 
-If, however, you were on a team that did have time, your reward was a
-different set of answers for the finale pre-metas and final meta. Reusing the
-same shells, you could get a different answer for each pre-meta. Feeding into
-the final meta, you solve it with the new inputs to get...BATTLE FOR LIFE (again).
+The puzzles with modified answers were part of Yu Die's List of Spoils, meaning
+the answers to each pre-meta in the Finale had changed, and they could be
+solved again to get new answers for the final meta.
+Feeding the new pre-meta
+answers into the
+final meta, you could re-solve it with the new inputs to get...BATTLE FOR LIFE (again).
 
 This unlocks Ending 2.
 
@@ -2261,7 +2270,7 @@ Translation:
 > way to alter the course of everything?
 
 
-## True Ending
+# True Ending
 
 There is one more butterfly effect to try: the addition of another pre-meta,
 Pre-meta 4.
@@ -2269,8 +2278,9 @@ Pre-meta 4.
 ![Locator](/public/pnku3-zhong/locator.png)
 {: .centered }
 
-![Target](/public/pnku3-zhong/target.png)
-{: .centered }
+<p class="centered">
+<img style="max-width:45%;" src="/public/pnku3-zhong/target.png" alt="Target">
+</p>
 
 在上图的圆环中间放上下方的图片，且下方的图片一直在绕着中心旋转
 
@@ -2286,17 +2296,17 @@ it causes Chinese characters to appear under each box.
 {: .centered }
 
 The last step is a callback to a mechanic from Hanging Spider Web. Each arrow
-connects the start and end of a two-word Chinese phrase. (Think Before & After
+connects the start and end of a two-word Chinese phrase. (Think the Before & After category
 from *Wheel of Fortune*.)
 For each rotation, there's only one character that works for all arrows.
 
-Going back to the final metameta once more, this 4th meta can be used to modify
-the extraction of the finale. This concludes the hunt with two answers: END OF NIGHT
+Going back to the final metameta once more, this 4th meta modifies the extraction
+in the finale, concluding the hunt with two answers: END OF NIGHT
 (in the world where the Butterfly Effect wasn't applied), and END OF FIGHT
-(for the world with the Butterfly Effect).
+(in the world with the Butterfly Effect).
 
 This finally gives the true ending. Yu Die discovers that although most versions
-of the story end poorly, she has the power and the window to stop that
+of the story end poorly, she has the power and the window of opportunity to stop that
 from happening.
 
 > 对师父收养自己的感恩，对此后共同生活与一次次任务中逐渐生长出来的依恋，以及那种她始终没有说出口、也不敢承认其名字的心意——明明只要被表达出来，就足以改变因果的走向，使一切不再导向师父死亡的结局。
@@ -2343,7 +2353,7 @@ The full resolution will come in P&KU3 (下).
 # Thoughts
 
 This hunt was much, much bigger than I expected it to be.
-P&KU3 (上) was around 40 puzzles. P&KU3 (中) was more like 100-200 puzzles,
+P&KU3 (上) was around 40 puzzles. P&KU3 (中) was more like 200-300 puzzles,
 depending how you want to count things. Each puzzle was easier, but there were
 a lot of them. It was a pretty big drag on my free time, but I enjoyed a lot of
 it.
@@ -2360,6 +2370,15 @@ There were many
 puzzles where I went, "why would you try to construct this, are you insane",
 and then they made it.
 
+The experience of learning an entirely new toolset for Chinese puzzles was
+interesting as well. To quote a teammate, it was like discovering nutrimatic
+for the first time. As someone who has no qualms about aggressively taking hints
+to avoid progress stalls on online hunts, I also appreciated the more relaxed
+hinting policy. As for LLMs, although we got a lot of use out of them, I fear
+their days in even Chinese hunts are numbered. They were more like helpful
+tools during out P&KU3 (中) solve, but I suspect they'll have crossed the threshold
+of doing too much work for you by P&KU3 (下).
+
 In the (long) time it took me to write this post, I've been wondering why it is
 I kept working on it. I had a good time, and wanted to
 write more hunt retros, but it really did take a while to put this together.
@@ -2373,12 +2392,10 @@ puzzles and Chinese puzzles.
 I hope this was entertaining, or informative, or convinces
 non-native people to try solving future Chinese hunts. The scene's been around long
 enough that there's good stuff there, as long as you have the time and the
-mindset. (I have still yet to do any CCBC puzzles.)
+mindset. (I have still yet to do any CCBC puzzles, which I've also heard is good.)
 I am not sure P&KU3 (下) is coming anytime soon, given how long P&KU3（中）took
 to construct,
 but it's safe to say that I am invested in seeing where it goes. Can enough
 illiterate Chinese eventually solve a Chinese puzzlehunt? We will see.
 
-# Thanks
-
-Annie CHECK, Patrick, Diyang, Mona
+*Thanks to Annie, Diyang, Mona, and Patrick for giving feedback on this post.*
