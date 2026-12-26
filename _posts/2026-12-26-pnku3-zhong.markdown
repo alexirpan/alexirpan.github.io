@@ -2407,7 +2407,7 @@ and then they made it.
 The experience of learning an entirely new toolset for Chinese puzzles was
 interesting as well. To quote a teammate, it was like discovering nutrimatic
 for the first time. As someone who has no qualms about aggressively taking hints
-to avoid progress stalls on online hunts, I also appreciated the more relaxed
+to keep progress going in online hunts, I also appreciated the more relaxed
 hinting policy. As for LLMs, although we got a lot of use out of them, I fear
 their days in even Chinese hunts are numbered. They were more like helpful
 tools during out P&KU3 (中) solve, but I suspect they'll have crossed the threshold
