@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "\"Oh No, I'm Illiterate\" - The P&KU3（中）Experience"
-date:   2026-08-18 00:43:01 -0700
+date:   2026-12-26 11:40:01 -0800
 ---
 
 I'm an ABC, meaning an American-born Chinese. On one hand, this is a technical
